@@ -1,4 +1,4 @@
-# source: CI 2026-11-15
+# source: CI 2026-11-23
 llvm		not built here (slow)
 coreutils	ok	
 libxml2	ok	
@@ -68,7 +68,7 @@ blake3	ok
 c-ares	ok	
 ccache	ok	
 cppzmq	ok	
-dialog	fail	
+dialog	ok	
 eigen	ok	
 faad2	ok	
 grep	ok	
