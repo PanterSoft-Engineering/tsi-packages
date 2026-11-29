@@ -1,4 +1,4 @@
-# source: CI 2026-11-23
+# source: CI 2026-11-29
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -329,7 +329,7 @@ unixodbc	ok
 unzip	skipped	needs coreutils
 utf8proc	skipped	needs cmake
 valgrind	ok	
-valkey	ok	
+valkey	fail	
 vim	skipped	needs coreutils
 wavpack	ok	
 wdiff	ok	
