@@ -1,4 +1,4 @@
-# source: CI 2026-11-29
+# source: CI 2026-12-06
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -240,7 +240,7 @@ mpfr	ok
 mpg123	ok	
 ms-gsl	ok	
 msgpack	ok	
-nano	ok	
+nano	fail	
 nanoflann	ok	
 nanomsg	ok	
 ncdu	ok	

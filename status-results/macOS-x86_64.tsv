@@ -1,4 +1,4 @@
-# source: CI 2026-11-29
+# source: CI 2026-12-06
 llvm		not built here (slow)
 coreutils	ok	
 libxml2	ok	
@@ -199,6 +199,38 @@ iperf3	ok
 jo	ok	
 lame	ok	
 libaec	ok	
+libass	ok	
+libccd	ok	
+libebur128	ok	
+libgcrypt	ok	
+libheif	fail	
+libmicrohttpd	ok	
+libpcap	ok	
+libserialport	ok	
+libssh	ok	
+libunistring	ok	
+libvpx	ok	
+libyaml	ok	
+lzfse	ok	
+mbedtls	ok	
+mpc	ok	
+nghttp2	ok	
+openh264	ok	
+paho-mqtt-c	ok	
+pigz	ok	
+proj	ok	
+qpdf	ok	
+readline	ok	
+ruby	ok	
+socat	ok	
+sshpass	ok	
+tar	ok	
+tinyxml2	ok	
+tree-sitter	ok	
+unzip	ok	
+wdiff	fail	
+yaml-cpp	ok	
+zxing-cpp	ok	
 gcc		not built here (slow)
 rust		not built here (slow)
 advancecomp	ok	
