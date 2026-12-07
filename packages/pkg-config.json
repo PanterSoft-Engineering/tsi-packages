@@ -23,6 +23,6 @@
     "make install"
   ],
   "env": {
-    "CFLAGS": "-Wno-int-conversion -D_DARWIN_C_SOURCE -DHAVE_FDOPEN"
+    "CFLAGS": "-O2 -g -std=gnu17 -Wno-int-conversion -D_DARWIN_C_SOURCE -DHAVE_FDOPEN"
   }
 }

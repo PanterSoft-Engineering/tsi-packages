@@ -14,5 +14,7 @@
     "--disable-static",
     "--disable-examples"
   ],
-  "env": {}
+  "env": {
+    "CFLAGS": "-O2 -g -std=gnu17"
+  }
 }

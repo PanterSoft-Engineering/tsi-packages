@@ -17,5 +17,7 @@
     "--enable-overwrite",
     "--enable-pc-files"
   ],
-  "env": {}
+  "env": {
+    "CFLAGS": "-O2 -g -std=gnu17"
+  }
 }

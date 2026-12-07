@@ -18,5 +18,7 @@
     "cd build_unix && make",
     "cd build_unix && make install_lib install_include install_utilities"
   ],
-  "env": {}
+  "env": {
+    "CC": "cc -std=gnu17"
+  }
 }

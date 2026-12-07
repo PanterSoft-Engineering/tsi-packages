@@ -97,7 +97,12 @@ jobs:
             platform: Linux-x86_64
           - runner: ubuntu-24.04-arm
             platform: Linux-aarch64
-          - runner: macos-14
+          # Pinned older release: ubuntu-latest moves forward, and package
+          # fixes for the newest GCC must still build on the previous LTS.
+          # Test-only; the status table stays one column per OS and CPU.
+          - runner: ubuntu-24.04
+            platform: Linux-x86_64-ubuntu-24.04
+          - runner: macos-15
             platform: macOS-aarch64
           - runner: macos-15-intel
             platform: macOS-x86_64

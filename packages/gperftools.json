@@ -1,17 +1,85 @@
 {
   "name": "gperftools",
-  "version": "2.16",
-  "description": "Fast multi-threaded malloc and performance analysis tools",
-  "source": {
-    "type": "tarball",
-    "url": "https://github.com/gperftools/gperftools/releases/download/gperftools-2.16/gperftools-2.16.tar.gz",
-    "sha256": "f12624af5c5987f2cc830ee534f754c3c5961eec08004c26a8b80de015cf056f"
-  },
-  "dependencies": [],
-  "build_dependencies": [],
-  "build_system": "autotools",
-  "configure_args": [
-    "--disable-static"
-  ],
-  "env": {}
+  "versions": [
+    {
+      "version": "2.19.3",
+      "description": "Fast multi-threaded malloc and performance analysis tools",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/gperftools/gperftools/releases/download/gperftools-2.19.3/gperftools-2.19.3.tar.gz",
+        "sha256": "7c8112efa6f7afb51d3ef0f4d5f307f16e8acd670bc63a88abf8260775d3eead"
+      },
+      "dependencies": [],
+      "build_dependencies": [],
+      "build_system": "autotools",
+      "configure_args": [
+        "--disable-static"
+      ],
+      "env": {}
+    },
+    {
+      "version": "2.19.2",
+      "description": "Fast multi-threaded malloc and performance analysis tools",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/gperftools/gperftools/releases/download/gperftools-2.19.2/gperftools-2.19.2.tar.gz",
+        "sha256": "48a127fa4cf2cf9f2764dddd9340f158245f53b9fe6ab4fbf007ecaf304d8e1a"
+      },
+      "dependencies": [],
+      "build_dependencies": [],
+      "build_system": "autotools",
+      "configure_args": [
+        "--disable-static"
+      ],
+      "env": {}
+    },
+    {
+      "version": "2.19.1",
+      "description": "Fast multi-threaded malloc and performance analysis tools",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/gperftools/gperftools/releases/download/gperftools-2.19.1/gperftools-2.19.1.tar.gz",
+        "sha256": "4b0ac7a3803868685caa0ca4c190100ad8a302af6eb10b3e7482d36367f97309"
+      },
+      "dependencies": [],
+      "build_dependencies": [],
+      "build_system": "autotools",
+      "configure_args": [
+        "--disable-static"
+      ],
+      "env": {}
+    },
+    {
+      "version": "2.18.91",
+      "description": "Fast multi-threaded malloc and performance analysis tools",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/gperftools/gperftools/releases/download/gperftools-2.18.91/gperftools-2.18.91.tar.gz",
+        "sha256": "48e348afe1c09edc60888f8d01f6f5c21bdc87d2d1b50ac276a80936bd263181"
+      },
+      "dependencies": [],
+      "build_dependencies": [],
+      "build_system": "autotools",
+      "configure_args": [
+        "--disable-static"
+      ],
+      "env": {}
+    },
+    {
+      "version": "2.16",
+      "description": "Fast multi-threaded malloc and performance analysis tools",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/gperftools/gperftools/releases/download/gperftools-2.16/gperftools-2.16.tar.gz",
+        "sha256": "f12624af5c5987f2cc830ee534f754c3c5961eec08004c26a8b80de015cf056f"
+      },
+      "dependencies": [],
+      "build_dependencies": [],
+      "build_system": "autotools",
+      "configure_args": [
+        "--disable-static"
+      ],
+      "env": {}
+    }
+  ]
 }

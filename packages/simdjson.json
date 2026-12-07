@@ -1,23 +1,115 @@
 {
   "name": "simdjson",
-  "version": "4.6.11",
-  "description": "Parsing gigabytes of JSON per second",
-  "source": {
-    "type": "tarball",
-    "url": "https://github.com/simdjson/simdjson/archive/refs/tags/v4.6.11.tar.gz",
-    "sha256": "61d948fc24f0d793829ad658058e7597d064988a89b4607ea02e401a82df98ff"
-  },
-  "dependencies": [],
-  "build_dependencies": [
-    "cmake",
-    "make",
-    "coreutils"
-  ],
-  "build_system": "cmake",
-  "cmake_args": [
-    "-DCMAKE_BUILD_TYPE=Release",
-    "-DBUILD_SHARED_LIBS=ON",
-    "-DSIMDJSON_DEVELOPER_MODE=OFF"
-  ],
-  "env": {}
+  "versions": [
+    {
+      "version": "5.1.1",
+      "description": "Parsing gigabytes of JSON per second",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/simdjson/simdjson/archive/refs/tags/v5.1.1.tar.gz",
+        "sha256": "d669fa399613c20bbf7705f057a72984331b223cd5e8d20666ef063dbf97f3e6"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DSIMDJSON_DEVELOPER_MODE=OFF"
+      ],
+      "env": {}
+    },
+    {
+      "version": "5.0.5",
+      "description": "Parsing gigabytes of JSON per second",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/simdjson/simdjson/archive/refs/tags/v5.0.5.tar.gz",
+        "sha256": "50bb17769e1054ff1bfcd5dbbfcf33544c77f6ebdb31a318436ea0e47f78f571"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DSIMDJSON_DEVELOPER_MODE=OFF"
+      ],
+      "env": {}
+    },
+    {
+      "version": "5.0.3",
+      "description": "Parsing gigabytes of JSON per second",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/simdjson/simdjson/archive/refs/tags/v5.0.3.tar.gz",
+        "sha256": "295e96d96d6d55face58e99b47ddc1f6c7c1a302f2ce5edf2c1ba7518972f0ed"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DSIMDJSON_DEVELOPER_MODE=OFF"
+      ],
+      "env": {}
+    },
+    {
+      "version": "5.0.2",
+      "description": "Parsing gigabytes of JSON per second",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/simdjson/simdjson/archive/refs/tags/v5.0.2.tar.gz",
+        "sha256": "09de4289a26d3a0453569901a3837450b5b98a5c317d635eeee8e2a82b1ebe6b"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DSIMDJSON_DEVELOPER_MODE=OFF"
+      ],
+      "env": {}
+    },
+    {
+      "version": "4.6.11",
+      "description": "Parsing gigabytes of JSON per second",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/simdjson/simdjson/archive/refs/tags/v4.6.11.tar.gz",
+        "sha256": "61d948fc24f0d793829ad658058e7597d064988a89b4607ea02e401a82df98ff"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DSIMDJSON_DEVELOPER_MODE=OFF"
+      ],
+      "env": {}
+    }
+  ]
 }

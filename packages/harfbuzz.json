@@ -2,6 +2,90 @@
   "name": "harfbuzz",
   "versions": [
     {
+      "version": "15.0.0",
+      "description": "Text shaping library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/15.0.0/harfbuzz-15.0.0.tar.xz",
+        "sha256": "968536e9abd782f07f7954044c0c4020199fcdd39b41d221ec42d2a3be4a44df"
+      },
+      "dependencies": [
+        "freetype",
+        "glib"
+      ],
+      "build_dependencies": [
+        "pkg-config",
+        "meson",
+        "ninja",
+        "coreutils"
+      ],
+      "build_system": "meson",
+      "configure_args": [
+        "-Dintrospection=disabled"
+      ],
+      "env": {},
+      "configure_args_darwin": [
+        "-Dcoretext=enabled",
+        "-Dintrospection=disabled"
+      ]
+    },
+    {
+      "version": "14.6.0",
+      "description": "Text shaping library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/14.6.0/harfbuzz-14.6.0.tar.xz",
+        "sha256": "d07a007327277708a2a73ae437887cdbaf282937f6d03ca5467723e9099af586"
+      },
+      "dependencies": [
+        "freetype",
+        "glib"
+      ],
+      "build_dependencies": [
+        "pkg-config",
+        "meson",
+        "ninja",
+        "coreutils"
+      ],
+      "build_system": "meson",
+      "configure_args": [
+        "-Dintrospection=disabled"
+      ],
+      "env": {},
+      "configure_args_darwin": [
+        "-Dcoretext=enabled",
+        "-Dintrospection=disabled"
+      ]
+    },
+    {
+      "version": "14.5.1",
+      "description": "Text shaping library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/14.5.1/harfbuzz-14.5.1.tar.xz",
+        "sha256": "7e2fa4e8c7c98e8d8140671f5772542afaaa6acccfbd746506886b6d85f7f8d6"
+      },
+      "dependencies": [
+        "freetype",
+        "glib"
+      ],
+      "build_dependencies": [
+        "pkg-config",
+        "meson",
+        "ninja",
+        "coreutils"
+      ],
+      "build_system": "meson",
+      "configure_args": [
+        "-Dintrospection=disabled"
+      ],
+      "env": {},
+      "configure_args_darwin": [
+        "-Dcoretext=enabled",
+        "-Dintrospection=disabled"
+      ]
+    },
+    {
       "version": "14.5.0",
       "description": "Text shaping library",
       "source": {
