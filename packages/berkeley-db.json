@@ -19,6 +19,6 @@
     "cd build_unix && make install_lib install_include install_utilities"
   ],
   "env": {
-    "CFLAGS": "-O2 -g -std=gnu17"
+    "CC": "cc -std=gnu17"
   }
 }
