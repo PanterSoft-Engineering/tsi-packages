@@ -52,6 +52,9 @@ jobs:
     timeout-minutes: 360
     strategy:
       fail-fast: false
+      # macOS runners are scarce (5 at once on the free plan). Capping this job
+      # and slow-macos at 3 leaves some for pull requests during the weekly run.
+      max-parallel: 3
       matrix:
         # shard K/N builds every Nth package from K. The Intel macOS runner is
         # several times slower than the rest: the whole catalogue did not fit in
@@ -165,17 +168,13 @@ jobs:
       fail-fast: false
       matrix:
         package: ${{ fromJSON(needs.slow-list.outputs.packages) }}
-        runner: [ubuntu-latest, ubuntu-24.04-arm, macos-15, macos-15-intel]
+        runner: [ubuntu-latest, ubuntu-24.04-arm]
         include:
           - runner: ubuntu-latest
             platform: Linux-x86_64
           - runner: ubuntu-24.04-arm
             platform: Linux-aarch64
-          - runner: macos-15
-            platform: macOS-aarch64
-          - runner: macos-15-intel
-            platform: macOS-x86_64
-    steps:
+    steps: &slow_steps
       - uses: actions/checkout@v5.0.1
 
       - name: Install build essentials (Linux)
@@ -229,9 +228,30 @@ jobs:
           PLATFORM: ${{ matrix.platform }}
         run: bash scripts/failure-details.sh .build-logs "$PLATFORM"
 
+  # Same build as `slow`, separate so only macOS is throttled. Waits for
+  # `validate`, so the two never add up to more than 3 macOS runners.
+  slow-macos:
+    name: Slow (${{ matrix.package }}, ${{ matrix.platform }})
+    needs: [slow-list, validate]
+    if: ${{ !cancelled() && needs.slow-list.result == 'success' && (github.event_name == 'schedule' || inputs.include_slow) }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        package: ${{ fromJSON(needs.slow-list.outputs.packages) }}
+        runner: [macos-15, macos-15-intel]
+        include:
+          - runner: macos-15
+            platform: macOS-aarch64
+          - runner: macos-15-intel
+            platform: macOS-x86_64
+    steps: *slow_steps
+
   report:
     name: Merge status table
-    needs: [validate, slow]
+    needs: [validate, slow, slow-macos]
     if: always()
     runs-on: ubuntu-latest
     permissions:
