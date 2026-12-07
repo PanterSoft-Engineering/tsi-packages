@@ -14,5 +14,7 @@
   ],
   "build_system": "autotools",
   "configure_args": [],
-  "env": {}
+  "env": {
+    "CFLAGS": "-O2 -g -include sys/file.h"
+  }
 }

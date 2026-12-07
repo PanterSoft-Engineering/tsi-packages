@@ -38,7 +38,8 @@
         "-DWITH_ZLIB=ON",
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
-        "-DROCKSDB_BUILD_SHARED=OFF"
+        "-DROCKSDB_BUILD_SHARED=OFF",
+        "-DFAIL_ON_WARNINGS=OFF"
       ],
       "env": {}
     },
