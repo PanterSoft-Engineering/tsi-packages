@@ -220,3 +220,14 @@ Inspection only — `ldd` on Linux, `otool -L` on macOS — so it never executes
 
 Self-check: `bash scripts/test_check_linkage.sh`.
 
+
+## test-changed-local.sh
+
+Builds the packages a branch changes on this machine, into a temporary prefix. Use it before pushing, above all for macOS, where CI runners can be queued for hours.
+
+```bash
+./test-changed-local.sh --list      # only show what would be built
+./test-changed-local.sh             # build everything changed since origin/main
+```
+
+It covers only this machine's OS, OS version and CPU.
