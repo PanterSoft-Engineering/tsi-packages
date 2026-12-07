@@ -2,6 +2,23 @@
   "name": "xz",
   "versions": [
     {
+      "version": "5.8.5",
+      "description": "XZ compression library and utilities - needed for extracting .tar.xz archives",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.xz",
+        "sha256": "753b33d20371fc0765e202763ef7771000b255fcb0b73951cf8c2baa86be47d2"
+      },
+      "dependencies": [],
+      "build_dependencies": [],
+      "build_system": "autotools",
+      "configure_args": [
+        "--disable-debug",
+        "--disable-dependency-tracking"
+      ],
+      "env": {}
+    },
+    {
       "version": "5.8.4",
       "description": "XZ compression library and utilities - needed for extracting .tar.xz archives",
       "source": {
