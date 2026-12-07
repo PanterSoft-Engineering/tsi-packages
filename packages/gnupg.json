@@ -34,5 +34,7 @@
     "--with-bzip2=$TSI_INSTALL_DIR",
     "--with-readline=$TSI_INSTALL_DIR"
   ],
-  "env": {}
+  "env": {
+    "CFLAGS": "-O2 -g -std=gnu17"
+  }
 }

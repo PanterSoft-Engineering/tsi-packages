@@ -12,7 +12,7 @@
   "build_system": "autotools",
   "configure_args": [],
   "env": {
-    "CFLAGS": "-O2 -g"
+    "CFLAGS": "-O2 -g -std=gnu17"
   },
   "env_darwin": {
     "CFLAGS": "-O2 -g -Wno-format-nonliteral -Wno-error=format-nonliteral -Wno-error"

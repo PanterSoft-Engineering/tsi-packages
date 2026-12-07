@@ -1,11 +1,11 @@
 {
   "name": "texinfo",
-  "version": "7.1",
+  "version": "7.3",
   "description": "GNU Texinfo - documentation system for producing info, HTML, and printed documentation",
   "source": {
     "type": "tarball",
-    "url": "https://ftp.gnu.org/gnu/texinfo/texinfo-7.1.tar.xz",
-    "sha256": "deeec9f19f159e046fdf8ad22231981806dac332cc372f1c763504ad82b30953"
+    "url": "https://ftp.gnu.org/gnu/texinfo/texinfo-7.3.tar.xz",
+    "sha256": "51f74eb0f51cfa9873b85264dfdd5d46e8957ec95b88f0fb762f63d9e164c72e"
   },
   "dependencies": [],
   "build_dependencies": [
