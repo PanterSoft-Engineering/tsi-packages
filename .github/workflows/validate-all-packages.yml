@@ -174,7 +174,7 @@ jobs:
             platform: Linux-x86_64
           - runner: ubuntu-24.04-arm
             platform: Linux-aarch64
-    steps: &slow_steps
+    steps:
       - uses: actions/checkout@v5.0.1
 
       - name: Install build essentials (Linux)
@@ -228,7 +228,8 @@ jobs:
           PLATFORM: ${{ matrix.platform }}
         run: bash scripts/failure-details.sh .build-logs "$PLATFORM"
 
-  # Same build as `slow`, separate so only macOS is throttled. Waits for
+  # Same build as `slow` (keep the steps in step: actionlint rejects YAML
+  # anchors), separate so only macOS is throttled. Waits for
   # `validate`, so the two never add up to more than 3 macOS runners.
   slow-macos:
     name: Slow (${{ matrix.package }}, ${{ matrix.platform }})
@@ -247,7 +248,59 @@ jobs:
             platform: macOS-aarch64
           - runner: macos-15-intel
             platform: macOS-x86_64
-    steps: *slow_steps
+    steps:
+      - uses: actions/checkout@v5.0.1
+
+      - name: Install build essentials (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y build-essential curl git
+
+      # The big C++ builds (llvm, mongodb, ...) need more disk than a fresh
+      # Linux runner leaves free.
+      - name: Free disk space (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      # tsi_ref lets a package change be validated against a TSI change that has
+      # not reached TheSourceInstaller's main yet.
+      - name: Build TSI from source
+        env:
+          TSI_REF: ${{ inputs.tsi_ref || 'main' }}
+        run: |
+          git clone --depth 1 --branch "$TSI_REF" https://github.com/PanterSoft/TheSourceInstaller.git /tmp/tsi
+          cargo build --release --manifest-path /tmp/tsi/Cargo.toml
+          echo "/tmp/tsi/target/release" >> "$GITHUB_PATH"
+
+      - name: Build ${{ matrix.package }}
+        continue-on-error: true
+        env:
+          TSI_PREFIX: ${{ github.workspace }}/.tsi-install
+          PKG: ${{ matrix.package }}
+        run: |
+          tsi update --local "$PWD/packages" --prefix "$TSI_PREFIX"
+          bash scripts/build-all-packages.sh --prefix "$TSI_PREFIX" "$PKG"
+
+      - name: Upload result
+        if: always()
+        uses: actions/upload-artifact@v6.0.0
+        with:
+          name: slow-${{ matrix.platform }}-${{ matrix.package }}
+          path: .build-logs/
+          if-no-files-found: error
+          include-hidden-files: true
+
+      # Last, so it sits at the end of the job log where it can be read
+      # without paging through a whole catalogue's build output: the reason
+      # each failed package failed.
+      - name: Failure details
+        if: always()
+        env:
+          PLATFORM: ${{ matrix.platform }}
+        run: bash scripts/failure-details.sh .build-logs "$PLATFORM"
 
   report:
     name: Merge status table
