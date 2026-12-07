@@ -13,8 +13,8 @@
       "build_dependencies": [],
       "build_system": "custom",
       "build_commands": [
-        "make",
-        "make install PREFIX=$TSI_INSTALL_DIR"
+        "make MALLOC=libc",
+        "make MALLOC=libc install PREFIX=$TSI_INSTALL_DIR"
       ],
       "env": {}
     },

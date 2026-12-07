@@ -18,5 +18,7 @@
   "configure_args": [
     "--with-tcsetpgrp"
   ],
-  "env": {}
+  "env": {
+    "CFLAGS": "-O2 -g -std=gnu17 -DHAVE_BOOLCODES -DHAVE_NUMCODES -DHAVE_STRCODES"
+  }
 }
