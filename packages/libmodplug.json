@@ -17,5 +17,9 @@
   "env_darwin": {
     "LDFLAGS": "-L$TSI_INSTALL_DIR/lib -Wl,-rpath,$TSI_INSTALL_DIR/lib",
     "MACOSX_DEPLOYMENT_TARGET": "11.0"
-  }
+  },
+  "make_args_darwin": [
+    "CXXFLAGS=-g -O2 -fno-exceptions -Wall -ffast-math -fno-common -D_REENTRANT -mmacosx-version-min=11.0 -DSYM_VISIBILITY -fvisibility=hidden",
+    "LDFLAGS=-mmacosx-version-min=11.0"
+  ]
 }
