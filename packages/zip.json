@@ -14,7 +14,7 @@
   ],
   "build_system": "custom",
   "build_commands": [
-    "make -f unix/Makefile generic CC=\"cc -std=gnu89\"",
+    "make -f unix/Makefile generic CC=\"cc -std=gnu89 -Wno-implicit-function-declaration -Wno-implicit-int\"",
     "make -f unix/Makefile install prefix=$TSI_INSTALL_DIR"
   ],
   "env": {}

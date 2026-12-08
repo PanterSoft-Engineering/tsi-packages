@@ -9,7 +9,8 @@
   },
   "dependencies": [
     "hdf5",
-    "zlib"
+    "zlib",
+    "libxml2"
   ],
   "build_dependencies": [
     "pkg-config"
@@ -19,7 +20,6 @@
     "--disable-static",
     "--disable-dap",
     "--disable-byterange",
-    "--disable-libxml2",
     "--disable-nczarr-filters",
     "--disable-plugins",
     "--disable-testsets",

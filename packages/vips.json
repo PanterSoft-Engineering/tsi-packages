@@ -30,6 +30,7 @@
     "-Dexamples=false"
   ],
   "env": {
-    "CFLAGS": "-O2 -g -std=gnu17"
+    "CFLAGS": "-O2 -g -std=gnu17 -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_76",
+    "CXXFLAGS": "-O2 -g -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_76"
   }
 }
