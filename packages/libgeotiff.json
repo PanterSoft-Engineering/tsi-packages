@@ -24,5 +24,7 @@
     "--with-zlib=$TSI_INSTALL_DIR",
     "--with-jpeg=$TSI_INSTALL_DIR"
   ],
-  "env": {}
+  "env": {
+    "CFLAGS": "-O2 -g -std=gnu17"
+  }
 }

@@ -22,7 +22,8 @@
     "--disable-libxml2",
     "--disable-nczarr-filters",
     "--disable-plugins",
-    "--disable-testsets"
+    "--disable-testsets",
+    "--disable-dap4"
   ],
   "env": {}
 }

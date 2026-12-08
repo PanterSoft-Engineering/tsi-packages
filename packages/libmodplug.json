@@ -15,6 +15,7 @@
   ],
   "env": {},
   "env_darwin": {
-    "LDFLAGS": "-L$TSI_INSTALL_DIR/lib -Wl,-rpath,$TSI_INSTALL_DIR/lib -Wl,-ld_classic"
+    "LDFLAGS": "-L$TSI_INSTALL_DIR/lib -Wl,-rpath,$TSI_INSTALL_DIR/lib",
+    "MACOSX_DEPLOYMENT_TARGET": "11.0"
   }
 }
