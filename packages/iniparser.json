@@ -1,0 +1,24 @@
+{
+  "name": "iniparser",
+  "version": "4.2.4",
+  "description": "Stand-alone INI file parser library",
+  "source": {
+    "type": "tarball",
+    "url": "https://gitlab.com/iniparser/iniparser/-/archive/v4.2.4/iniparser-v4.2.4.tar.gz",
+    "sha256": "3b6a6cf85d18727371d7c02f548e9e34fa311a9244c504690f21d508168bd70e"
+  },
+  "dependencies": [],
+  "build_dependencies": [
+    "cmake",
+    "make",
+    "coreutils"
+  ],
+  "build_system": "cmake",
+  "cmake_args": [
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DBUILD_TESTING=OFF",
+    "-DBUILD_DOCS=OFF",
+    "-DBUILD_EXAMPLES=OFF"
+  ],
+  "env": {}
+}

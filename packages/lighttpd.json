@@ -1,0 +1,29 @@
+{
+  "name": "lighttpd",
+  "version": "1.4.76",
+  "description": "Secure, fast, compliant and flexible web server",
+  "source": {
+    "type": "tarball",
+    "url": "https://download.lighttpd.net/lighttpd/releases-1.4.x/lighttpd-1.4.76.tar.xz",
+    "sha256": "8cbf4296e373cfd0cedfe9d978760b5b05c58fdc4048b4e2bcaf0a61ac8f5011"
+  },
+  "dependencies": [
+    "pcre2",
+    "zlib",
+    "openssl"
+  ],
+  "build_dependencies": [
+    "cmake",
+    "make",
+    "coreutils",
+    "pkg-config"
+  ],
+  "build_system": "cmake",
+  "env": {},
+  "cmake_args": [
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DWITH_OPENSSL=ON",
+    "-DWITH_PCRE2=ON",
+    "-DWITH_ZLIB=ON"
+  ]
+}

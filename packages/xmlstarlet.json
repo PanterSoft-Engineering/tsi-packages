@@ -1,0 +1,26 @@
+{
+  "name": "xmlstarlet",
+  "version": "1.6.1",
+  "description": "Command-line toolkit to query, edit and transform XML",
+  "source": {
+    "type": "tarball",
+    "url": "https://downloads.sourceforge.net/project/xmlstar/xmlstarlet/1.6.1/xmlstarlet-1.6.1.tar.gz",
+    "sha256": "15d838c4f3375332fd95554619179b69e4ec91418a3a5296e7c631b7ed19e7ca"
+  },
+  "dependencies": [
+    "libxml2",
+    "libxslt"
+  ],
+  "build_dependencies": [
+    "pkg-config"
+  ],
+  "build_system": "autotools",
+  "configure_args": [
+    "--with-libxml-prefix=$TSI_INSTALL_DIR",
+    "--with-libxslt-prefix=$TSI_INSTALL_DIR"
+  ],
+  "env": {},
+  "env_darwin": {
+    "CFLAGS": "-O2 -Wno-error=incompatible-function-pointer-types"
+  }
+}

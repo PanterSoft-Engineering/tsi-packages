@@ -1,0 +1,27 @@
+{
+  "name": "apr-util",
+  "version": "1.6.3",
+  "description": "Apache Portable Runtime utility library",
+  "source": {
+    "type": "tarball",
+    "url": "https://archive.apache.org/dist/apr/apr-util-1.6.3.tar.bz2",
+    "sha256": "a41076e3710746326c3945042994ad9a4fcac0ce0277dd8fea076fec3c9772b5"
+  },
+  "dependencies": [
+    "apr",
+    "expat"
+  ],
+  "build_dependencies": [],
+  "build_system": "autotools",
+  "configure_args": [
+    "--with-apr=$TSI_INSTALL_DIR",
+    "--with-expat=$TSI_INSTALL_DIR",
+    "--without-berkeley-db",
+    "--without-sqlite3",
+    "--without-pgsql",
+    "--without-mysql",
+    "--without-odbc",
+    "--without-ldap"
+  ],
+  "env": {}
+}

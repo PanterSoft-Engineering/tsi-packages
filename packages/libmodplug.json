@@ -1,0 +1,25 @@
+{
+  "name": "libmodplug",
+  "version": "0.8.9.0",
+  "description": "Library for decoding tracker music module files (MOD, S3M, XM, IT)",
+  "source": {
+    "type": "tarball",
+    "url": "https://downloads.sourceforge.net/project/modplug-xmms/libmodplug/0.8.9.0/libmodplug-0.8.9.0.tar.gz",
+    "sha256": "457ca5a6c179656d66c01505c0d95fafaead4329b9dbaa0f997d00a3508ad9de"
+  },
+  "dependencies": [],
+  "build_dependencies": [],
+  "build_system": "autotools",
+  "configure_args": [
+    "--disable-static"
+  ],
+  "env": {},
+  "env_darwin": {
+    "LDFLAGS": "-L$TSI_INSTALL_DIR/lib -Wl,-rpath,$TSI_INSTALL_DIR/lib",
+    "MACOSX_DEPLOYMENT_TARGET": "11.0"
+  },
+  "make_args_darwin": [
+    "CXXFLAGS=-g -O2 -fno-exceptions -Wall -ffast-math -fno-common -D_REENTRANT -mmacosx-version-min=11.0 -DSYM_VISIBILITY -fvisibility=hidden",
+    "LDFLAGS=-mmacosx-version-min=11.0"
+  ]
+}

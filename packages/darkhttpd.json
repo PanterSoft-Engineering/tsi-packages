@@ -1,0 +1,19 @@
+{
+  "name": "darkhttpd",
+  "version": "1.16",
+  "description": "Simple, static, single-binary web server",
+  "source": {
+    "type": "tarball",
+    "url": "https://github.com/emikulic/darkhttpd/archive/refs/tags/v1.16.tar.gz",
+    "sha256": "ab97ea3404654af765f78282aa09cfe4226cb007d2fcc59fe1a475ba0fef1981"
+  },
+  "dependencies": [],
+  "build_dependencies": [],
+  "build_system": "custom",
+  "build_commands": [
+    "make",
+    "mkdir -p $TSI_INSTALL_DIR/bin",
+    "cp darkhttpd $TSI_INSTALL_DIR/bin/"
+  ],
+  "env": {}
+}
