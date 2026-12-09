@@ -30,7 +30,7 @@
         "-DgRPC_ABSL_PROVIDER=package"
       ],
       "env": {
-        "CXXFLAGS": "-O2 -g -include string"
+        "CXXFLAGS": "-O2 -g -include string -include limits -include algorithm -include cstdint"
       }
     },
     {
