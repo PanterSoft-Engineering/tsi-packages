@@ -177,7 +177,7 @@ jobs:
       # Hosted runners need sudo; the container legs run as root and start
       # bare, so they also get what the hosted image has preinstalled and
       # packages lean on without declaring it: OpenSSL (cmake), zlib, ncurses,
-      # and a Go toolchain to bootstrap go. Results then match hosted runners.
+      # yacc (tmux) and a Go toolchain to bootstrap go. Results then match hosted runners.
       - name: Install build essentials (Linux)
         if: runner.os == 'Linux'
         env:
@@ -186,7 +186,7 @@ jobs:
           SUDO=sudo; [ "$(id -u)" = 0 ] && SUDO=
           $SUDO apt-get update
           $SUDO apt-get install -y build-essential curl ca-certificates git python3 file xz-utils bzip2 unzip \
-            libssl-dev zlib1g-dev libncurses-dev golang-go
+            libssl-dev zlib1g-dev libncurses-dev golang-go bison
 
       - uses: dtolnay/rust-toolchain@stable
 
