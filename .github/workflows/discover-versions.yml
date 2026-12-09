@@ -150,6 +150,10 @@ jobs:
     # (hosted for fork pull requests); the rest on the hosted runner named.
     runs-on: ${{ (matrix.image && !github.event.pull_request.head.repo.fork) && fromJSON('["self-hosted","Linux","X64"]') || matrix.runner }}
     container: ${{ matrix.image }}
+    env:
+      # The container legs build as root; GNU configure scripts (tar, ...)
+      # refuse that unless told it is intended.
+      FORCE_UNSAFE_CONFIGURE: 1
     timeout-minutes: 180
     strategy:
       fail-fast: false
@@ -171,7 +175,9 @@ jobs:
           path: .
 
       # Hosted runners need sudo; the container legs run as root and start
-      # bare, so they also get the tools a hosted image has preinstalled.
+      # bare, so they also get what the hosted image has preinstalled and
+      # packages lean on without declaring it: OpenSSL (cmake), zlib, ncurses,
+      # and a Go toolchain to bootstrap go. Results then match hosted runners.
       - name: Install build essentials (Linux)
         if: runner.os == 'Linux'
         env:
@@ -179,7 +185,8 @@ jobs:
         run: |
           SUDO=sudo; [ "$(id -u)" = 0 ] && SUDO=
           $SUDO apt-get update
-          $SUDO apt-get install -y build-essential curl ca-certificates git python3 file xz-utils bzip2 unzip
+          $SUDO apt-get install -y build-essential curl ca-certificates git python3 file xz-utils bzip2 unzip \
+            libssl-dev zlib1g-dev libncurses-dev golang-go
 
       - uses: dtolnay/rust-toolchain@stable
 
