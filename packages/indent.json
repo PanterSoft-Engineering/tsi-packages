@@ -15,7 +15,9 @@
   "configure_args": [
     "--disable-nls"
   ],
-  "env": {},
+  "env": {
+    "MAKEINFO": "true"
+  },
   "env_darwin": {
     "CFLAGS": "-O2 -include string.h",
     "LIBS": "-lintl"

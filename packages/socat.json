@@ -14,5 +14,7 @@
   "build_dependencies": [],
   "build_system": "autotools",
   "configure_args": [],
-  "env": {}
+  "env": {
+    "CFLAGS": "-O2 -g -std=gnu17"
+  }
 }

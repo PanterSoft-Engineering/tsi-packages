@@ -20,5 +20,7 @@
     "--without-directfb",
     "--without-libevent"
   ],
-  "env": {}
+  "env": {
+    "CFLAGS": "-O2 -g -std=gnu17"
+  }
 }
