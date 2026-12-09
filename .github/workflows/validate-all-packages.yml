@@ -48,7 +48,10 @@ jobs:
 
   validate:
     name: Validate (${{ matrix.platform }}, part ${{ matrix.part }})
-    runs-on: ${{ matrix.runner }}
+    # Legs with an image run in that container on the self-hosted Linux runner
+    # (hosted for fork pull requests); the rest on the hosted runner named.
+    runs-on: ${{ (matrix.image && !github.event.pull_request.head.repo.fork) && fromJSON('["self-hosted","Linux","X64"]') || matrix.runner }}
+    container: ${{ matrix.image }}
     timeout-minutes: 360
     strategy:
       fail-fast: false
@@ -61,6 +64,7 @@ jobs:
         # six hours, nor did a third of it, so it gets six parts. The others need one.
         include:
           - runner: ubuntu-latest
+            image: ubuntu:latest
             platform: Linux-x86_64
             shard: 0/1
             part: 1of1
@@ -99,9 +103,16 @@ jobs:
     steps:
       - uses: actions/checkout@v5.0.1
 
+      # Hosted runners need sudo; the container legs run as root and start
+      # bare, so they also get the tools a hosted image has preinstalled.
       - name: Install build essentials (Linux)
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y build-essential curl git
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          SUDO=sudo; [ "$(id -u)" = 0 ] && SUDO=
+          $SUDO apt-get update
+          $SUDO apt-get install -y build-essential curl ca-certificates git python3 file xz-utils bzip2 unzip
 
       - uses: dtolnay/rust-toolchain@stable
 
@@ -111,7 +122,7 @@ jobs:
         env:
           TSI_REF: ${{ inputs.tsi_ref || 'main' }}
         run: |
-          git clone --depth 1 --branch "$TSI_REF" https://github.com/PanterSoft/TheSourceInstaller.git /tmp/tsi
+          git clone --depth 1 --branch "$TSI_REF" https://github.com/PanterSoft-Engineering/TheSourceInstaller.git /tmp/tsi
           cargo build --release --manifest-path /tmp/tsi/Cargo.toml
           echo "/tmp/tsi/target/release" >> "$GITHUB_PATH"
 
@@ -162,7 +173,10 @@ jobs:
     name: Slow (${{ matrix.package }}, ${{ matrix.platform }})
     needs: slow-list
     if: github.event_name == 'schedule' || inputs.include_slow
-    runs-on: ${{ matrix.runner }}
+    # Legs with an image run in that container on the self-hosted Linux runner
+    # (hosted for fork pull requests); the rest on the hosted runner named.
+    runs-on: ${{ (matrix.image && !github.event.pull_request.head.repo.fork) && fromJSON('["self-hosted","Linux","X64"]') || matrix.runner }}
+    container: ${{ matrix.image }}
     timeout-minutes: 360
     strategy:
       fail-fast: false
@@ -171,20 +185,30 @@ jobs:
         runner: [ubuntu-latest, ubuntu-24.04-arm]
         include:
           - runner: ubuntu-latest
+            image: ubuntu:latest
             platform: Linux-x86_64
           - runner: ubuntu-24.04-arm
             platform: Linux-aarch64
     steps:
       - uses: actions/checkout@v5.0.1
 
+      # Hosted runners need sudo; the container legs run as root and start
+      # bare, so they also get the tools a hosted image has preinstalled.
       - name: Install build essentials (Linux)
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y build-essential curl git
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          SUDO=sudo; [ "$(id -u)" = 0 ] && SUDO=
+          $SUDO apt-get update
+          $SUDO apt-get install -y build-essential curl ca-certificates git python3 file xz-utils bzip2 unzip
 
       # The big C++ builds (llvm, mongodb, ...) need more disk than a fresh
       # Linux runner leaves free.
+      # Hosted VM only: on the self-hosted runner this would delete the
+      # machine's own files.
       - name: Free disk space (Linux)
-        if: runner.os == 'Linux'
+        if: runner.os == 'Linux' && runner.environment == 'github-hosted' && !matrix.image
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           df -h /
@@ -197,7 +221,7 @@ jobs:
         env:
           TSI_REF: ${{ inputs.tsi_ref || 'main' }}
         run: |
-          git clone --depth 1 --branch "$TSI_REF" https://github.com/PanterSoft/TheSourceInstaller.git /tmp/tsi
+          git clone --depth 1 --branch "$TSI_REF" https://github.com/PanterSoft-Engineering/TheSourceInstaller.git /tmp/tsi
           cargo build --release --manifest-path /tmp/tsi/Cargo.toml
           echo "/tmp/tsi/target/release" >> "$GITHUB_PATH"
 
@@ -271,7 +295,7 @@ jobs:
         env:
           TSI_REF: ${{ inputs.tsi_ref || 'main' }}
         run: |
-          git clone --depth 1 --branch "$TSI_REF" https://github.com/PanterSoft/TheSourceInstaller.git /tmp/tsi
+          git clone --depth 1 --branch "$TSI_REF" https://github.com/PanterSoft-Engineering/TheSourceInstaller.git /tmp/tsi
           cargo build --release --manifest-path /tmp/tsi/Cargo.toml
           echo "/tmp/tsi/target/release" >> "$GITHUB_PATH"
 

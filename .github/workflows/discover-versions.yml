@@ -146,13 +146,17 @@ jobs:
     name: Build (${{ matrix.platform }})
     needs: discover
     if: needs.discover.outputs.count != '0'
-    runs-on: ${{ matrix.runner }}
+    # Legs with an image run in that container on the self-hosted Linux runner
+    # (hosted for fork pull requests); the rest on the hosted runner named.
+    runs-on: ${{ (matrix.image && !github.event.pull_request.head.repo.fork) && fromJSON('["self-hosted","Linux","X64"]') || matrix.runner }}
+    container: ${{ matrix.image }}
     timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
         include:
           - runner: ubuntu-latest
+            image: ubuntu:latest
             platform: Linux-x86_64
           - runner: ubuntu-24.04-arm
             platform: Linux-aarch64
@@ -166,15 +170,22 @@ jobs:
           name: discovered
           path: .
 
+      # Hosted runners need sudo; the container legs run as root and start
+      # bare, so they also get the tools a hosted image has preinstalled.
       - name: Install build essentials (Linux)
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y build-essential curl git
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          SUDO=sudo; [ "$(id -u)" = 0 ] && SUDO=
+          $SUDO apt-get update
+          $SUDO apt-get install -y build-essential curl ca-certificates git python3 file xz-utils bzip2 unzip
 
       - uses: dtolnay/rust-toolchain@stable
 
       - name: Build TSI from source
         run: |
-          git clone --depth 1 https://github.com/PanterSoft/TheSourceInstaller.git /tmp/tsi
+          git clone --depth 1 https://github.com/PanterSoft-Engineering/TheSourceInstaller.git /tmp/tsi
           cargo build --release --manifest-path /tmp/tsi/Cargo.toml
           echo "/tmp/tsi/target/release" >> "$GITHUB_PATH"
 
