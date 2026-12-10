@@ -8,10 +8,14 @@
     "sha256": "79c9b91d7f109515a25fc3ecdaad125d67e6bdb54f6d4d98580f46799caea321"
   },
   "dependencies": [],
-  "build_dependencies": [],
+  "build_dependencies": [
+    "curl"
+  ],
   "build_system": "custom",
   "build_commands": [
-    "cd src && ./make.bash",
+    "case \"$(uname -s)-$(uname -m)\" in Linux-x86_64) f=go1.20.14.linux-amd64.tar.gz h=ff445e48af27f93f66bd949ae060d97991c83e11289009d311f25426258f9c44;; Linux-aarch64|Linux-arm64) f=go1.20.14.linux-arm64.tar.gz h=2096507509a98782850d1f0669786c09727053e9fe3c92b03c0d96f48700282b;; Darwin-x86_64) f=go1.20.14.darwin-amd64.tar.gz h=754363489e2244e72cb49b4ec6ddfd6a2c60b0700f8c4876e11befb1913b11c5;; Darwin-arm64) f=go1.20.14.darwin-arm64.tar.gz h=6da3f76164b215053daf730a9b8f1d673dbbaa4c61031374a6744b75cb728641;; *) echo \"go: no bootstrap toolchain for $(uname -sm)\" >&2; exit 1;; esac; curl -fsSL --retry 3 -o go-bootstrap.tar.gz \"https://go.dev/dl/$f\" && if command -v sha256sum >/dev/null; then echo \"$h  go-bootstrap.tar.gz\" | sha256sum -c -; else echo \"$h  go-bootstrap.tar.gz\" | shasum -a 256 -c -; fi && mkdir go-bootstrap && tar -xzf go-bootstrap.tar.gz -C go-bootstrap --strip-components=1",
+    "cd src && GOROOT_BOOTSTRAP=\"$(cd .. && pwd)/go-bootstrap\" ./make.bash",
+    "rm -rf go-bootstrap go-bootstrap.tar.gz",
     "mkdir -p $TSI_INSTALL_DIR/lib/go $TSI_INSTALL_DIR/bin",
     "cp -R . $TSI_INSTALL_DIR/lib/go/",
     "ln -sf ../lib/go/bin/go $TSI_INSTALL_DIR/bin/go",
