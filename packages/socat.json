@@ -12,9 +12,12 @@
     "readline"
   ],
   "build_dependencies": [],
-  "build_system": "autotools",
-  "configure_args": [],
-  "env": {
-    "CFLAGS": "-O2 -g -std=gnu17"
-  }
+  "build_system": "custom",
+  "env": {},
+  "build_commands": [
+    "sed -i.orig 's/strchr(/(strchr)(/g' filan.c",
+    "./configure --prefix=$TSI_INSTALL_DIR",
+    "make",
+    "make install"
+  ]
 }
