@@ -14,11 +14,12 @@
   "build_dependencies": [
     "pkg-config"
   ],
-  "build_system": "autotools",
-  "configure_args": [
-    "--without-x",
-    "--without-directfb",
-    "--without-libevent"
-  ],
-  "env": {}
+  "build_system": "custom",
+  "env": {},
+  "build_commands": [
+    "sed -i.orig 's/strchr(/(strchr)(/g' ftp.c",
+    "./configure --prefix=$TSI_INSTALL_DIR --without-x --without-directfb --without-libevent",
+    "make",
+    "make install"
+  ]
 }

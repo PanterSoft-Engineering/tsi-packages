@@ -29,7 +29,9 @@
         "-DgRPC_ZLIB_PROVIDER=package",
         "-DgRPC_ABSL_PROVIDER=package"
       ],
-      "env": {}
+      "env": {
+        "CXXFLAGS": "-O2 -g -include string -include limits -include algorithm -include cstdint"
+      }
     },
     {
       "version": "1.76.0-pre1",

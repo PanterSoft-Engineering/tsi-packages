@@ -11,13 +11,17 @@
     "gettext"
   ],
   "build_dependencies": [],
-  "build_system": "autotools",
-  "configure_args": [
-    "--disable-nls"
-  ],
-  "env": {},
+  "build_system": "custom",
+  "env": {
+    "MAKEINFO": "true"
+  },
   "env_darwin": {
     "CFLAGS": "-O2 -include string.h",
     "LIBS": "-lintl"
-  }
+  },
+  "build_commands": [
+    "./configure --prefix=$TSI_INSTALL_DIR --disable-nls",
+    "make MAKEINFO=true",
+    "make -C src install"
+  ]
 }
