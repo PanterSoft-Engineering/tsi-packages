@@ -9,7 +9,9 @@
         "url": "https://github.com/google/re2/archive/2025-11-05.tar.gz",
         "sha256": "87f6029d2f6de8aa023654240a03ada90e876ce9a4676e258dd01ea4c26ffd67"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -29,7 +31,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2025-08-12.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -49,7 +53,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2025-08-05.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -69,7 +75,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2025-07-22.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -89,7 +97,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2025-07-17.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -109,7 +119,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2024-07-02.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -129,7 +141,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2024-07-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -149,7 +163,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2024-06-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -169,7 +185,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2024-05-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -189,7 +207,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2024-04-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -209,7 +229,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2024-03-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -229,7 +251,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2024-02-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -249,7 +273,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2023-11-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -269,7 +295,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2023-09-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -289,7 +317,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2023-08-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -309,7 +339,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2023-07-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -329,7 +361,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2023-06-02.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",
@@ -349,7 +383,9 @@
         "type": "tarball",
         "url": "https://github.com/google/re2/archive/2023-06-01.tar.gz"
       },
-      "dependencies": [],
+      "dependencies": [
+        "abseil-cpp"
+      ],
       "build_dependencies": [
         "cmake",
         "make",

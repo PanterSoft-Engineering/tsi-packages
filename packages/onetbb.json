@@ -22,7 +22,14 @@
         "-DTBB_EXAMPLES=OFF",
         "-DTBB_STRICT=OFF"
       ],
-      "env": {}
+      "env": {},
+      "cmake_args_darwin": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DTBB_TEST=OFF",
+        "-DTBB_EXAMPLES=OFF",
+        "-DTBB_STRICT=OFF",
+        "-DTCM_BUILD=OFF"
+      ]
     },
     {
       "version": "2023.1.0",
@@ -45,7 +52,14 @@
         "-DTBB_EXAMPLES=OFF",
         "-DTBB_STRICT=OFF"
       ],
-      "env": {}
+      "env": {},
+      "cmake_args_darwin": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DTBB_TEST=OFF",
+        "-DTBB_EXAMPLES=OFF",
+        "-DTBB_STRICT=OFF",
+        "-DTCM_BUILD=OFF"
+      ]
     },
     {
       "version": "2022.1.0",
