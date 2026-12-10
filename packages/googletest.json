@@ -21,7 +21,9 @@
         "-DBUILD_SHARED_LIBS=ON",
         "-DBUILD_GMOCK=ON"
       ],
-      "env": {}
+      "env": {
+        "CPPFLAGS": ""
+      }
     },
     {
       "version": "1.15.2",
@@ -43,7 +45,9 @@
         "-DBUILD_SHARED_LIBS=ON",
         "-DBUILD_GMOCK=ON"
       ],
-      "env": {}
+      "env": {
+        "CPPFLAGS": ""
+      }
     }
   ]
 }
