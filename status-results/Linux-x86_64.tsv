@@ -1,4 +1,4 @@
-# source: CI 2026-12-06
+# source: CI 2026-12-11
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -10,349 +10,407 @@ mysql		not built here (slow)
 node		not built here (slow)
 ros2		not built here (slow)
 rust		not built here (slow)
-coreutils	fail	
-make	skipped	needs coreutils
-cmake	skipped	needs coreutils
-abseil-cpp	skipped	needs cmake
+coreutils	ok	
+make	ok	
+openssl	ok	
+cmake	ok	
+abseil-cpp	ok	
 advancecomp	ok	
+apr	ok	
+apr-util	ok	
 argon2	ok	
-libxml2	skipped	needs coreutils
-openssl	skipped	needs coreutils
-pkg-config	skipped	needs coreutils
+libxml2	ok	
+pkg-config	ok	
 zlib	ok	
-aria2	skipped	needs coreutils
+aria2	ok	
 asio	ok	
-assimp	skipped	needs cmake
-autoconf	skipped	needs coreutils
-automake	skipped	needs autoconf
+assimp	ok	
+autoconf	ok	
+automake	ok	
 autossh	ok	
-autotools	skipped	needs autoconf
-avro	skipped	needs cmake
-axel	skipped	needs openssl
-bash	fail	
-bc	fail	
-benchmark	skipped	needs cmake
-berkeley-db	skipped	needs coreutils
-binutils	skipped	needs bash
-bison	skipped	needs coreutils
-blake3	skipped	needs cmake
-box2d	skipped	needs cmake
-brotli	skipped	needs cmake
+autotools	ok	
+avro	ok	
+axel	ok	
+bash	ok	
+bc	ok	
+benchmark	ok	
+berkeley-db	ok	
+binutils	ok	
+bison	ok	
+blake3	ok	
+box2d	ok	
+brotli	ok	
 btop	ok	
+bvi	ok	
 bzip2	ok	
-c-ares	skipped	needs cmake
-c-blosc	skipped	needs cmake
-cairo	skipped	needs coreutils
-capnproto	skipped	needs cmake
-catch2	skipped	needs cmake
+c-ares	ok	
+c-blosc	ok	
+cairo	ok	
+capnproto	ok	
+catch2	ok	
 zstd	ok	
-ccache	skipped	needs cmake
-cereal	skipped	needs cmake
-fftw	skipped	needs coreutils
-chromaprint	skipped	needs cmake
-cjson	skipped	needs cmake
-cli11	skipped	needs cmake
-cmocka	skipped	needs cmake
-concurrentqueue	skipped	needs cmake
-cpio	fail	
-cpp-httplib	skipped	needs cmake
-cppzmq	skipped	needs cmake
-curl	skipped	needs coreutils
-cxxopts	skipped	needs cmake
+ccache	ok	
+cereal	ok	
+cfitsio	ok	
+cflow	ok	
+check	ok	
+fftw	ok	
+chromaprint	ok	
+cjson	ok	
+cli11	ok	
+cmark	ok	
+cmocka	ok	
+concurrentqueue	ok	
+cpio	ok	
+cpp-httplib	ok	
+cppzmq	ok	
+curl	ok	
+cxxopts	ok	
+czmq	ok	
+darkhttpd	ok	
 dash	ok	
 datamash	ok	
-dav1d	skipped	needs pkg-config
-dialog	fail	
-diffutils	skipped	needs coreutils
-doctest	skipped	needs cmake
+dav1d	ok	
+dialog	ok	
+diffutils	ok	
+djvulibre	ok	
+doctest	ok	
 dos2unix	ok	
-double-conversion	skipped	needs cmake
-doxygen	skipped	needs bison
-eigen	skipped	needs cmake
+double-conversion	ok	
+doxygen	ok	
+dropbear	ok	
+eigen	ok	
 entr	ok	
-entt	skipped	needs cmake
-exiv2	skipped	needs cmake
-expat	skipped	needs coreutils
-faad2	skipped	needs cmake
-fast-float	skipped	needs cmake
-ffmpeg	skipped	needs pkg-config
-findutils	skipped	needs coreutils
-ncurses	fail	
-gawk	skipped	needs coreutils
-grep	skipped	needs coreutils
-sed	skipped	needs coreutils
-pcre2	skipped	needs bash
-fish	skipped	needs cmake
+entt	ok	
+exiv2	ok	
+expat	ok	
+faad2	ok	
+fast-float	ok	
+ffmpeg	ok	
+findutils	ok	
+ncurses	ok	
+gawk	ok	
+grep	ok	
+sed	ok	
+pcre2	ok	
+fish	ok	
 flac	ok	
-flatbuffers	skipped	needs cmake
-flex	skipped	needs coreutils
-fmt	skipped	needs cmake
-fontconfig	skipped	needs coreutils
+flatbuffers	ok	
+flex	ok	
+fmt	ok	
+fontconfig	ok	
 fping	ok	
-freetype	skipped	needs coreutils
-python	skipped	needs coreutils
-meson	skipped	needs coreutils
-ninja	skipped	needs cmake
-fribidi	skipped	needs coreutils
-gdbm	skipped	needs coreutils
-gdk-pixbuf	skipped	needs coreutils
-geos	skipped	needs cmake
-gettext	skipped	needs coreutils
-gflags	skipped	needs cmake
+freetype	ok	
+python	ok	
+meson	ok	
+ninja	ok	
+fribidi	ok	
+gdbm	ok	
+gdk-pixbuf	ok	
+gengetopt	ok	
+geos	ok	
+gettext	ok	
+gflags	ok	
 gifsicle	ok	
-git	skipped	needs coreutils
-glib	skipped	needs coreutils
-glm	skipped	needs cmake
-glog	skipped	needs cmake
-gmp	skipped	needs coreutils
-gnupg	fail	
-gnutls	skipped	needs gmp
+git	ok	
+glib	ok	
+glm	ok	
+glog	ok	
+glpk	ok	
+gmp	ok	
+gnupg	ok	
+gnutls	ok	
 go	ok	
-gobject-introspection	skipped	needs coreutils
-googletest	skipped	needs cmake
-gperf	skipped	needs coreutils
+gobject-introspection	ok	
+googletest	ok	
+gperf	ok	
 gperftools	ok	
-protobuf	skipped	needs abseil-cpp
-grpc	skipped	needs abseil-cpp
-gsl	skipped	needs coreutils
-gzip	skipped	needs coreutils
-h3	skipped	needs cmake
-harfbuzz	skipped	needs coreutils
-hdf5	skipped	needs cmake
-help2man	skipped	needs bash
-highway	skipped	needs cmake
-hiredis	skipped	needs coreutils
-htop	skipped	needs coreutils
-hwloc	skipped	needs pkg-config
+graphicsmagick	ok	
+graphite2	ok	
+protobuf	ok	
+grpc	ok	
+gsl	ok	
+gzip	ok	
+h3	ok	
+harfbuzz	ok	
+hdf5	ok	
+help2man	ok	
+highway	ok	
+hiredis	ok	
+htop	ok	
+hunspell	ok	
+hwloc	ok	
 icu	ok	
-imath	skipped	needs cmake
-indent	skipped	needs gettext
-inih	skipped	needs meson
-iperf3	skipped	needs openssl
-jansson	skipped	needs coreutils
-libjpeg-turbo	skipped	needs cmake
-jasper	skipped	needs cmake
-jbig2dec	skipped	needs pkg-config
+imath	ok	
+indent	ok	
+inih	ok	
+iniparser	ok	
+iperf3	ok	
+jansson	ok	
+libjpeg-turbo	ok	
+jasper	ok	
+jbig2dec	ok	
 jemalloc	ok	
-jo	skipped	needs pkg-config
-joe	skipped	needs ncurses
-jpegoptim	skipped	needs libjpeg-turbo
+jo	ok	
+joe	ok	
+jpegoptim	ok	
 jq	ok	
-json-c	skipped	needs cmake
-jsoncpp	skipped	needs cmake
-lame	ok	
+json-c	ok	
+jsoncpp	ok	
+lame	fail	
 lcms2	ok	
-ldns	skipped	needs openssl
-less	skipped	needs ncurses
-snappy	skipped	needs cmake
-leveldb	skipped	needs cmake
-libaec	skipped	needs cmake
-libaom	skipped	needs cmake
+ldns	ok	
+less	ok	
+snappy	ok	
+leveldb	ok	
+libaec	ok	
+libaom	ok	
 lz4	ok	
 xz	ok	
-libarchive	skipped	needs coreutils
+libarchive	ok	
 nasm	ok	
-libass	skipped	needs fontconfig
+libass	ok	
 libassuan	ok	
-libpng	skipped	needs coreutils
-libavif	skipped	needs cmake
+libpng	ok	
+libavif	ok	
+libb2	ok	
 libcap	ok	
-libcbor	skipped	needs cmake
-libccd	skipped	needs cmake
-libconfig	fail	
+libcbor	ok	
+libccd	ok	
+libcdio	ok	
+libconfig	ok	
 libconfuse	ok	
-libcue	skipped	needs bison
-libde265	skipped	needs cmake
-libdeflate	skipped	needs cmake
-libebur128	skipped	needs cmake
-libedit	skipped	needs coreutils
-libev	skipped	needs coreutils
-libevent	skipped	needs coreutils
+libcue	ok	
+libdatrie	ok	
+libde265	ok	
+libdeflate	ok	
+libdvdnav	ok	
+libdvdread	ok	
+libebml	ok	
+libebur128	ok	
+libedit	ok	
+libestr	ok	
+libev	ok	
+libevent	ok	
 libexif	ok	
-libffi	skipped	needs coreutils
+libfastjson	ok	
+libffi	ok	
 libgcrypt	ok	
-libgd	skipped	needs freetype
+libgd	ok	
+libgeotiff	ok	
 libgif	ok	
-libssh2	skipped	needs cmake
-libgit2	skipped	needs cmake
+libssh2	ok	
+libgit2	ok	
 libgpg-error	ok	
-libheif	skipped	needs cmake
+libharu	ok	
+libheif	ok	
+libical	ok	
+libid3tag	ok	
 libidn	ok	
 libidn2	ok	
 libksba	ok	
-libmagic	skipped	needs coreutils
+libmad	ok	
+libmagic	ok	
+libmatroska	ok	
 libmaxminddb	ok	
 libmicrohttpd	ok	
 libmnl	ok	
-libmodbus	skipped	needs coreutils
-libnftnl	skipped	needs pkg-config
-libnl	skipped	needs bison
+libmodbus	ok	
+libmodplug	ok	
+libmpdclient	ok	
+libnet	ok	
+libnftnl	ok	
+libnl	ok	
 libogg	ok	
-libpcap	skipped	needs bison
-libpqxx	skipped	needs cmake
+libpcap	ok	
+libpqxx	ok	
 libpsl	ok	
-libraw	skipped	needs libjpeg-turbo
+libraqm	ok	
+libraw	ok	
 libsamplerate	ok	
-libseccomp	skipped	needs coreutils
+libseccomp	ok	
 libserialport	ok	
-libsigcplusplus	skipped	needs meson
-libsndfile	skipped	needs cmake
-libsodium	skipped	needs coreutils
-libspatialindex	skipped	needs cmake
-libspng	skipped	needs cmake
-libssh	skipped	needs cmake
+libsigcplusplus	ok	
+libsndfile	ok	
+libsodium	ok	
+libspatialindex	ok	
+libspng	ok	
+libsrtp	ok	
+libssh	ok	
 libtasn1	ok	
-libtiff	skipped	needs coreutils
-libtommath	skipped	needs cmake
-libtool	skipped	needs bash
+libthai	ok	
+libtiff	ok	
+libtommath	ok	
+libtool	ok	
 libunibreak	ok	
 libunistring	ok	
-liburing	skipped	needs coreutils
+liburing	ok	
 libusb	ok	
-libuuid	skipped	needs coreutils
-libuv	skipped	needs cmake
-libvorbis	skipped	needs cmake
+libuuid	ok	
+libuv	ok	
+libvorbis	ok	
 libvpx	ok	
-libwebp	skipped	needs coreutils
-libwebsockets	skipped	needs cmake
+libwebp	ok	
+libwebsockets	ok	
 libxcrypt	ok	
+libxlsxwriter	ok	
 libxmp	ok	
-libxslt	skipped	needs coreutils
-libyaml	skipped	needs coreutils
-libzip	skipped	needs cmake
-links	skipped	needs openssl
+libxslt	ok	
+libyaml	ok	
+libzip	ok	
+lighttpd	ok	
+links	ok	
 lmdb	ok	
 lua	ok	
-lynx	skipped	needs ncurses
-lzfse	skipped	needs cmake
+lynx	ok	
+lzfse	ok	
 lzip	ok	
 lzo	ok	
-m4	fail	
-magic-enum	skipped	needs cmake
-mbedtls	skipped	needs cmake
-memcached	skipped	needs libevent
-mimalloc	skipped	needs cmake
-mongo-c-driver	skipped	needs cmake
-mosquitto	skipped	needs cjson
-mpc	skipped	needs coreutils
+m4	ok	
+magic-enum	ok	
+mbedtls	ok	
+md4c	ok	
+memcached	ok	
+mimalloc	ok	
+mongo-c-driver	ok	
+mosquitto	ok	
+mpc	ok	
 mpdecimal	ok	
-mpfr	skipped	needs coreutils
-mpg123	skipped	needs pkg-config
-ms-gsl	skipped	needs cmake
-msgpack	skipped	needs cmake
-nano	skipped	needs coreutils
-nanoflann	skipped	needs cmake
-nanomsg	skipped	needs cmake
-ncdu	skipped	needs ncurses
-nettle	skipped	needs gmp
-nghttp2	skipped	needs coreutils
+mpfr	ok	
+mpg123	ok	
+ms-gsl	ok	
+msgpack	ok	
+muparser	ok	
+nano	ok	
+nanoflann	ok	
+nanomsg	ok	
+ncdu	ok	
+netcdf-c	ok	
+nettle	ok	
+nghttp2	ok	
 nghttp3	ok	
-nginx	skipped	needs openssl
-nlohmann-json	skipped	needs cmake
-nng	skipped	needs cmake
-nnn	skipped	needs ncurses
+nginx	ok	
+nlohmann-json	ok	
+nlopt	ok	
+nng	ok	
+nnn	ok	
 npth	ok	
-onetbb	skipped	needs cmake
-oniguruma	skipped	needs coreutils
+onetbb	ok	
+oniguruma	ok	
 openblas	ok	
-openexr	skipped	needs cmake
+openexr	ok	
 openh264	ok	
-openjpeg	skipped	needs cmake
-openssh	skipped	needs openssl
-optipng	skipped	needs libpng
-opus	skipped	needs cmake
-opusfile	skipped	needs opus
-paho-mqtt-c	skipped	needs cmake
-pango	skipped	needs cairo
-parallel	fail	
-patch	skipped	needs coreutils
+openjpeg	ok	
+openssh	ok	
+optipng	ok	
+opus	ok	
+opusfile	ok	
+p11-kit	ok	
+paho-mqtt-c	ok	
+pango	ok	
+parallel	ok	
+patch	ok	
 patchelf	ok	
-perl	skipped	needs coreutils
+perl	ok	
 pigz	ok	
-pixman	skipped	needs coreutils
+pixman	ok	
+poco	ok	
+poppler	ok	
 popt	ok	
-portaudio	skipped	needs cmake
-postgresql	skipped	needs coreutils
+portaudio	ok	
+postgresql	ok	
 potrace	ok	
-proj	skipped	needs cmake
-pugixml	skipped	needs cmake
+proj	ok	
+protobuf-c	ok	
+pugixml	ok	
 pv	ok	
 python-packaging	ok	
 python-setuptools	ok	
-qhull	skipped	needs cmake
-qpdf	skipped	needs cmake
-qrencode	skipped	needs cmake
-range-v3	skipped	needs cmake
-rapidjson	skipped	needs cmake
-re2	skipped	needs cmake
+qhull	ok	
+qpdf	ok	
+qrencode	ok	
+range-v3	ok	
+rapidjson	ok	
+re2	ok	
 re2c	ok	
-readline	skipped	needs coreutils
+readline	ok	
 redis	ok	
-rlwrap	skipped	needs readline
-rocksdb	skipped	needs cmake
-rsync	skipped	needs coreutils
-ruby	skipped	needs coreutils
-screen	skipped	needs ncurses
-sdl2	skipped	needs cmake
-simdjson	skipped	needs cmake
+rlwrap	ok	
+rocksdb	ok	
+rsync	ok	
+rubberband	ok	
+ruby	ok	
+screen	ok	
+sdl2	ok	
+simdjson	ok	
 slang	ok	
-socat	skipped	needs openssl
-soxr	skipped	needs cmake
-spdlog	skipped	needs cmake
-speex	skipped	needs pkg-config
-speexdsp	skipped	needs pkg-config
-sqlite	skipped	needs coreutils
+socat	ok	
+soxr	ok	
+spdlog	ok	
+speex	ok	
+speexdsp	ok	
+sqlite	ok	
 sshpass	ok	
-stow	skipped	needs perl
+stow	ok	
 strace	ok	
-swig	skipped	needs bison
-utfcpp	skipped	needs cmake
-taglib	skipped	needs cmake
-tar	skipped	needs coreutils
+stunnel	ok	
+swig	ok	
+utfcpp	ok	
+taglib	ok	
+tar	ok	
 tcl	ok	
-tcpdump	skipped	needs libpcap
-texinfo	skipped	needs coreutils
-tig	skipped	needs ncurses
-time	fail	
-tinyxml2	skipped	needs cmake
-tl-expected	skipped	needs cmake
-tmux	skipped	needs coreutils
-toml11	skipped	needs cmake
-tomlplusplus	skipped	needs cmake
+tcpdump	ok	
+texinfo	ok	
+tidy-html5	ok	
+tig	ok	
+time	ok	
+tinyproxy	ok	
+tinyxml2	ok	
+tl-expected	ok	
+tmux	ok	
+toml11	ok	
+tomlplusplus	ok	
 tree	ok	
 tree-sitter	ok	
-twolame	skipped	needs pkg-config
-unbound	skipped	needs bison
-units	skipped	needs ncurses
+twolame	ok	
+uchardet	ok	
+ugrep	ok	
+unbound	ok	
+units	ok	
 universal-ctags	ok	
 unixodbc	ok	
-unzip	skipped	needs coreutils
-utf8proc	skipped	needs cmake
+unzip	ok	
+utf8proc	ok	
 valgrind	ok	
-valkey	fail	
-vim	skipped	needs coreutils
+valkey	ok	
+vim	ok	
+vips	ok	
+vnstat	ok	
 wavpack	ok	
 wdiff	ok	
-wget	skipped	needs bash
+wget	ok	
 which	ok	
-wolfssl	skipped	needs cmake
+wolfssl	ok	
+x265	ok	
+xmlsec1	ok	
+xmlstarlet	ok	
 xxhash	ok	
-yajl	skipped	needs cmake
-yaml-cpp	skipped	needs cmake
-yyjson	skipped	needs cmake
-zeromq	skipped	needs coreutils
-zlib-ng	skipped	needs cmake
-zopfli	skipped	needs cmake
-zsh	skipped	needs coreutils
-zxing-cpp	skipped	needs cmake
+yajl	ok	
+yaml-cpp	ok	
+yyjson	ok	
+zeromq	ok	
+zip	ok	
+zlib-ng	ok	
+zopfli	ok	
+zsh	ok	
+zxing-cpp	ok	
 boost	ok	
-clang	fail	
-emacs	fail	
+clang	ok	
+emacs	ok	
 gcc	fail	
-llvm	fail	
-mariadb	fail	
+mariadb	ok	
 mongodb	fail	
 mysql	fail	
-node	fail	
+node	ok	
 ros2	fail	
 rust	fail	
