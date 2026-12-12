@@ -17,7 +17,7 @@
     "./configure --prefix=$TSI_INSTALL_DIR --with-shared --with-termlib --enable-widec --enable-overwrite --enable-pc-files --with-pkg-config-libdir=$TSI_INSTALL_DIR/lib/pkgconfig",
     "make -j$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1)",
     "make install",
-    "cd $TSI_INSTALL_DIR/lib && for l in ncurses form panel menu tinfo; do for e in so a dylib; do [ -e lib${l}w.$e ] && ln -sf lib${l}w.$e lib${l}.$e; done; done; for e in so a dylib; do [ -e libncursesw.$e ] && ln -sf libncursesw.$e libcurses.$e; done; true",
-    "cd $TSI_INSTALL_DIR/lib/pkgconfig && for l in ncurses form panel menu tinfo; do [ -e ${l}w.pc ] && ln -sf ${l}w.pc ${l}.pc; done; true"
+    "[ \"$(uname -s)\" = Darwin ] || { cd $TSI_INSTALL_DIR/lib && for l in form panel menu tinfo; do for e in so a; do [ -e lib${l}w.$e ] && ln -sf lib${l}w.$e lib${l}.$e; done; done; for n in ncurses curses; do printf 'INPUT(-lncursesw -ltinfow)\\n' > lib$n.so; ln -sf libncursesw.a lib$n.a; done; }; true",
+    "[ \"$(uname -s)\" = Darwin ] || { cd $TSI_INSTALL_DIR/lib/pkgconfig && for l in ncurses form panel menu tinfo; do [ -e ${l}w.pc ] && ln -sf ${l}w.pc ${l}.pc; done; }; true"
   ]
 }
