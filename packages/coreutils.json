@@ -4,7 +4,7 @@
   "description": "GNU Core Utilities - basic file, shell and text manipulation utilities (cat, expr, ls, dirname, date, tee, rm, etc.)",
   "source": {
     "type": "tarball",
-    "url": "https://ftp.gnu.org/gnu/coreutils/coreutils-9.12.tar.xz",
+    "url": "https://ftpmirror.gnu.org/gnu/coreutils/coreutils-9.12.tar.xz",
     "sha256": "a480198559733e9b3da999e90543ac6f888a2caa544d8d664c5a1f17e528e210"
   },
   "dependencies": [],
