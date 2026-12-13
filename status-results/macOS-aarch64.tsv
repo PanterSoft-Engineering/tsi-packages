@@ -1,4 +1,4 @@
-# source: CI 2026-12-11
+# source: CI 2026-12-13
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -41,7 +41,7 @@ blake3	ok
 box2d	ok	
 brotli	ok	
 btop	ok	
-bvi	fail	
+bvi	ok	
 bzip2	ok	
 c-ares	ok	
 c-blosc	ok	
@@ -157,7 +157,7 @@ jpegoptim	ok
 jq	ok	
 json-c	ok	
 jsoncpp	ok	
-lame	fail	
+lame	ok	
 lcms2	ok	
 ldns	ok	
 less	ok	
@@ -402,12 +402,16 @@ zeromq	ok
 zip	ok	
 zlib-ng	ok	
 zopfli	ok	
-zsh	fail	
+zsh	ok	
 zxing-cpp	ok	
 boost	ok	
 clang	ok	
+emacs	ok	
 gcc	fail	
 llvm	ok	
+mariadb	ok	
 mongodb	fail	
 mysql	fail	
+node	ok	
+ros2	fail	
 rust	ok	

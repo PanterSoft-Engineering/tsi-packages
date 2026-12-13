@@ -1,4 +1,4 @@
-# source: CI 2026-12-11
+# source: CI 2026-12-13
 llvm		not built here (slow)
 ros2		not built here (slow)
 coreutils	ok	
@@ -134,75 +134,75 @@ unixodbc	ok
 vips	ok	
 wolfssl	ok	
 yaml-cpp	ok	
-zsh	fail	
+zsh	ok	
 mysql		not built here (slow)
-openssl	ok	
+openssl	fail	
 argon2	ok	
-assimp	ok	
-axel	ok	
-bison	ok	
+assimp	fail	
+axel	skipped	needs openssl
+bison	fail	
 bvi	fail	
-catch2	ok	
-check	ok	
-cli11	ok	
-cppzmq	ok	
-datamash	ok	
+catch2	fail	
+check	fail	
+cli11	fail	
+cppzmq	fail	
+datamash	fail	
 dos2unix	ok	
 entr	ok	
-ffmpeg	ok	
-pcre2	ok	
-fontconfig	ok	
-fribidi	ok	
-gettext	ok	
-glog	ok	
-gobject-introspection	ok	
-protobuf	ok	
-hdf5	ok	
-hwloc	ok	
-iperf3	ok	
-jo	ok	
-lame	fail	
-libaec	ok	
-libass	ok	
-libcbor	ok	
-libdatrie	ok	
-libebur128	ok	
+ffmpeg	fail	
+pcre2	fail	
+fontconfig	fail	
+fribidi	fail	
+gettext	fail	
+glog	fail	
+gobject-introspection	fail	
+protobuf	fail	
+hdf5	fail	
+hwloc	fail	
+iperf3	skipped	needs openssl
+jo	fail	
+lame	ok	
+libaec	fail	
+libass	skipped	needs fontconfig
+libcbor	fail	
+libdatrie	fail	
+libebur128	fail	
 libfastjson	ok	
-libssh2	ok	
-libid3tag	ok	
-libmatroska	ok	
-libmpdclient	ok	
-libpqxx	ok	
+libssh2	skipped	needs openssl
+libid3tag	fail	
+libmatroska	fail	
+libmpdclient	fail	
+libpqxx	fail	
 libserialport	ok	
-libsrtp	ok	
-libtool	ok	
-libuv	ok	
-libxlsxwriter	ok	
-links	ok	
+libsrtp	fail	
+libtool	fail	
+libuv	fail	
+libxlsxwriter	fail	
+links	skipped	needs openssl
 lzo	ok	
-memcached	ok	
+memcached	fail	
 mpdecimal	ok	
-nettle	ok	
-nng	ok	
+nettle	fail	
+nng	fail	
 openblas	fail	
-opus	ok	
-patch	ok	
-poppler	ok	
-protobuf-c	ok	
-qpdf	ok	
-readline	ok	
-rubberband	ok	
+opus	fail	
+patch	fail	
+poppler	skipped	needs fontconfig
+protobuf-c	fail	
+qpdf	skipped	needs openssl
+readline	fail	
+rubberband	fail	
 slang	ok	
-sqlite	ok	
-utfcpp	ok	
-tidy-html5	ok	
-tmux	ok	
-uchardet	ok	
-unzip	ok	
-vnstat	ok	
-x265	ok	
-yyjson	ok	
-zxing-cpp	ok	
+sqlite	fail	
+utfcpp	fail	
+tidy-html5	fail	
+tmux	skipped	needs bison
+uchardet	fail	
+unzip	fail	
+vnstat	skipped	needs sqlite
+x265	fail	
+yyjson	fail	
+zxing-cpp	fail	
 gcc		not built here (slow)
 cmake	ok	
 libxml2	ok	
@@ -273,70 +273,70 @@ zeromq	ok
 boost		not built here (slow)
 node		not built here (slow)
 rust		not built here (slow)
-abseil-cpp	fail	
-pkg-config	fail	
-automake	fail	
-bc	fail	
-c-ares	fail	
-ccache	fail	
-chromaprint	fail	
-cmocka	fail	
-cxxopts	fail	
-dialog	fail	
-doxygen	fail	
-exiv2	fail	
-ncurses	fail	
+abseil-cpp	ok	
+pkg-config	ok	
+automake	ok	
+bc	ok	
+c-ares	ok	
+ccache	ok	
+chromaprint	ok	
+cmocka	ok	
+cxxopts	ok	
+dialog	ok	
+doxygen	ok	
+exiv2	ok	
+ncurses	ok	
 flac	ok	
-freetype	skipped	needs pkg-config
-gdbm	fail	
+freetype	ok	
+gdbm	ok	
 gifsicle	ok	
-gmp	fail	
-gperf	fail	
-gsl	fail	
-highway	fail	
-imath	fail	
-libjpeg-turbo	fail	
-jpegoptim	skipped	needs libjpeg-turbo
-ldns	fail	
+gmp	ok	
+gperf	ok	
+gsl	ok	
+highway	ok	
+imath	ok	
+libjpeg-turbo	ok	
+jpegoptim	ok	
+ldns	ok	
 lz4	ok	
-libpng	skipped	needs pkg-config
-libcdio	skipped	needs pkg-config
-libdeflate	fail	
+libpng	ok	
+libcdio	ok	
+libdeflate	ok	
 libestr	ok	
 libgcrypt	ok	
 libgpg-error	ok	
-libidn2	fail	
-libmicrohttpd	fail	
+libidn2	ok	
+libmicrohttpd	ok	
 libnftnl	unsupported	linux-only
-libraqm	skipped	needs freetype
-libsndfile	fail	
-libtasn1	fail	
-libunistring	fail	
+libraqm	ok	
+libsndfile	ok	
+libtasn1	ok	
+libunistring	ok	
 libvpx	ok	
-libxslt	skipped	needs pkg-config
+libxslt	ok	
 lua	ok	
-magic-enum	fail	
-mongo-c-driver	fail	
-mpg123	skipped	needs pkg-config
-nanoflann	fail	
+magic-enum	ok	
+mongo-c-driver	ok	
+mpg123	ok	
+nanoflann	ok	
 nghttp3	ok	
 openh264	ok	
-p11-kit	skipped	needs libtasn1
-perl	fail	
-portaudio	skipped	needs pkg-config
+p11-kit	ok	
+perl	ok	
+portaudio	ok	
 pv	ok	
-range-v3	fail	
-rlwrap	fail	
-soxr	fail	
-stow	skipped	needs perl
-tar	fail	
-time	fail	
-tomlplusplus	fail	
-unbound	fail	
+range-v3	ok	
+rlwrap	ok	
+soxr	ok	
+stow	ok	
+tar	ok	
+time	ok	
+tomlplusplus	ok	
+unbound	ok	
 valgrind	unsupported	linux-only
-wdiff	fail	
-xmlstarlet	skipped	needs libxslt
-zip	fail	
+wdiff	ok	
+xmlstarlet	ok	
+zip	ok	
 mariadb		not built here (slow)
 mongodb		not built here (slow)
 advancecomp	ok	
@@ -406,6 +406,12 @@ xxhash	ok
 zlib-ng	ok	
 boost	ok	
 clang	ok	
+emacs	ok	
 gcc	fail	
 llvm	ok	
+mariadb	ok	
 mongodb	fail	
+mysql	fail	
+node	ok	
+ros2	fail	
+rust	ok	

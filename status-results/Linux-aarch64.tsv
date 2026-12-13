@@ -1,4 +1,4 @@
-# source: CI 2026-12-11
+# source: CI 2026-12-13
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -157,7 +157,7 @@ jpegoptim	ok
 jq	ok	
 json-c	ok	
 jsoncpp	ok	
-lame	fail	
+lame	ok	
 lcms2	ok	
 ldns	ok	
 less	ok	
