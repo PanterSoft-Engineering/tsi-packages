@@ -4,7 +4,7 @@
   "description": "GNU awk - pattern scanning and processing language",
   "source": {
     "type": "tarball",
-    "url": "https://ftpmirror.gnu.org/gnu/gawk/gawk-5.4.2.tar.xz",
+    "url": "https://mirrors.kernel.org/gnu/gawk/gawk-5.4.2.tar.xz",
     "sha256": "b95e4909533b5f988c6b5e5539b3b3ddf76e7d7df02ca2e5b5b7d6f62db78e6a"
   },
   "dependencies": [

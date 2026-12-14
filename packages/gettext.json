@@ -6,7 +6,7 @@
       "description": "GNU internationalization (i18n) and localization (l10n) library and tools",
       "source": {
         "type": "tarball",
-        "url": "https://ftpmirror.gnu.org/gnu/gettext/gettext-0.22.5.tar.gz",
+        "url": "https://mirrors.kernel.org/gnu/gettext/gettext-0.22.5.tar.gz",
         "sha256": "ec1705b1e969b83a9f073144ec806151db88127f5e40fe5a94cb6c8fa48996a0"
       },
       "dependencies": [],
