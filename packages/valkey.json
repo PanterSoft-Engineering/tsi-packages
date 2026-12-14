@@ -2,6 +2,23 @@
   "name": "valkey",
   "versions": [
     {
+      "version": "9.2.2",
+      "description": "High-performance key/value datastore (open-source Redis fork)",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/valkey-io/valkey/archive/refs/tags/9.2.2.tar.gz",
+        "sha256": "3f9c5968701a17f16497f77396e2d1ea658c65533a455a0584d7d93fb6c072c8"
+      },
+      "dependencies": [],
+      "build_dependencies": [],
+      "build_system": "custom",
+      "build_commands": [
+        "make MALLOC=libc",
+        "make MALLOC=libc install PREFIX=$TSI_INSTALL_DIR"
+      ],
+      "env": {}
+    },
+    {
       "version": "9.2.1",
       "description": "High-performance key/value datastore (open-source Redis fork)",
       "source": {
