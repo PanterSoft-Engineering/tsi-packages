@@ -21,6 +21,11 @@ on:
         description: 'Packages to build, space- or comma-separated (leave empty to build all changed packages)'
         required: false
         type: string
+      with_dependents:
+        description: 'Also build everything that depends on the listed packages (what a change can break)'
+        required: false
+        default: false
+        type: boolean
       tsi_ref:
         description: 'TheSourceInstaller branch or tag to build TSI from'
         required: false
@@ -47,13 +52,19 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           PACKAGES: ${{ github.event.inputs.package }}
+          WITH_DEPENDENTS: ${{ github.event.inputs.with_dependents }}
           BASE_REF: ${{ github.base_ref }}
           # The commit the branch pointed at before this push, so a push of
           # several commits builds what all of them changed, not just the last.
           BEFORE: ${{ github.event.before }}
         run: |
           if [ "$EVENT" = workflow_dispatch ] && [ -n "$PACKAGES" ]; then
-            echo "$PACKAGES" | tr ' ,' '\n\n' | sed '/^$/d'
+            list=$(echo "$PACKAGES" | tr ' ,' '\n\n' | sed '/^$/d')
+            if [ "$WITH_DEPENDENTS" = true ]; then
+              python3 -I scripts/dependents.py $list
+            else
+              echo "$list"
+            fi
           elif [ "$EVENT" = pull_request ]; then
             bash scripts/changed-packages.sh "origin/$BASE_REF" packages/
           elif [ -n "$BEFORE" ] && git rev-parse --verify -q "$BEFORE^{commit}" >/dev/null; then
