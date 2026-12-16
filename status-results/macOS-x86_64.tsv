@@ -1,4 +1,4 @@
-# source: CI 2026-12-13
+# source: CI 2026-12-16
 llvm		not built here (slow)
 ros2		not built here (slow)
 coreutils	ok	
@@ -136,73 +136,73 @@ wolfssl	ok
 yaml-cpp	ok	
 zsh	ok	
 mysql		not built here (slow)
-openssl	fail	
+openssl	ok	
 argon2	ok	
-assimp	fail	
-axel	skipped	needs openssl
-bison	fail	
-bvi	fail	
-catch2	fail	
-check	fail	
-cli11	fail	
-cppzmq	fail	
-datamash	fail	
+assimp	ok	
+axel	ok	
+bison	ok	
+bvi	ok	
+catch2	ok	
+check	ok	
+cli11	ok	
+cppzmq	ok	
+datamash	ok	
 dos2unix	ok	
 entr	ok	
-ffmpeg	fail	
-pcre2	fail	
-fontconfig	fail	
-fribidi	fail	
-gettext	fail	
-glog	fail	
-gobject-introspection	fail	
-protobuf	fail	
-hdf5	fail	
-hwloc	fail	
-iperf3	skipped	needs openssl
-jo	fail	
+ffmpeg	ok	
+pcre2	ok	
+fontconfig	ok	
+fribidi	ok	
+gettext	ok	
+glog	ok	
+gobject-introspection	ok	
+protobuf	ok	
+hdf5	ok	
+hwloc	ok	
+iperf3	ok	
+jo	ok	
 lame	ok	
-libaec	fail	
-libass	skipped	needs fontconfig
-libcbor	fail	
-libdatrie	fail	
-libebur128	fail	
+libaec	ok	
+libass	ok	
+libcbor	ok	
+libdatrie	ok	
+libebur128	ok	
 libfastjson	ok	
-libssh2	skipped	needs openssl
-libid3tag	fail	
-libmatroska	fail	
-libmpdclient	fail	
-libpqxx	fail	
+libssh2	ok	
+libid3tag	ok	
+libmatroska	ok	
+libmpdclient	ok	
+libpqxx	ok	
 libserialport	ok	
-libsrtp	fail	
-libtool	fail	
-libuv	fail	
-libxlsxwriter	fail	
-links	skipped	needs openssl
+libsrtp	ok	
+libtool	ok	
+libuv	ok	
+libxlsxwriter	ok	
+links	ok	
 lzo	ok	
-memcached	fail	
+memcached	ok	
 mpdecimal	ok	
-nettle	fail	
-nng	fail	
+nettle	ok	
+nng	ok	
 openblas	fail	
-opus	fail	
-patch	fail	
-poppler	skipped	needs fontconfig
-protobuf-c	fail	
-qpdf	skipped	needs openssl
-readline	fail	
-rubberband	fail	
+opus	ok	
+patch	ok	
+poppler	ok	
+protobuf-c	ok	
+qpdf	ok	
+readline	ok	
+rubberband	ok	
 slang	ok	
-sqlite	fail	
-utfcpp	fail	
-tidy-html5	fail	
-tmux	skipped	needs bison
-uchardet	fail	
-unzip	fail	
-vnstat	skipped	needs sqlite
-x265	fail	
-yyjson	fail	
-zxing-cpp	fail	
+sqlite	ok	
+utfcpp	ok	
+tidy-html5	ok	
+tmux	ok	
+uchardet	ok	
+unzip	ok	
+vnstat	ok	
+x265	ok	
+yyjson	ok	
+zxing-cpp	ok	
 gcc		not built here (slow)
 cmake	ok	
 libxml2	ok	
@@ -412,6 +412,5 @@ llvm	ok
 mariadb	ok	
 mongodb	fail	
 mysql	fail	
-node	ok	
 ros2	fail	
 rust	ok	

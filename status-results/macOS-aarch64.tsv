@@ -1,4 +1,4 @@
-# source: CI 2026-12-13
+# source: CI 2026-12-16
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -204,7 +204,7 @@ libgit2	ok
 libgpg-error	ok	
 libharu	ok	
 libheif	fail	
-libical	fail	
+libical	ok	
 libid3tag	ok	
 libidn	ok	
 libidn2	ok	
@@ -406,7 +406,6 @@ zsh	ok
 zxing-cpp	ok	
 boost	ok	
 clang	ok	
-emacs	ok	
 gcc	fail	
 llvm	ok	
 mariadb	ok	
