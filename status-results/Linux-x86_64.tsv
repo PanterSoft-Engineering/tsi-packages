@@ -1,4 +1,4 @@
-# source: CI 2026-12-16
+# source: CI 2026-12-20
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -308,8 +308,8 @@ opusfile	ok
 p11-kit	ok	
 paho-mqtt-c	ok	
 pango	ok	
-parallel	ok	
-patch	ok	
+parallel	fail	
+patch	fail	
 patchelf	ok	
 perl	ok	
 pigz	ok	
@@ -357,13 +357,13 @@ stunnel	ok
 swig	ok	
 utfcpp	ok	
 taglib	ok	
-tar	ok	
+tar	fail	
 tcl	ok	
 tcpdump	ok	
 texinfo	ok	
 tidy-html5	ok	
 tig	ok	
-time	ok	
+time	fail	
 tinyproxy	ok	
 tinyxml2	ok	
 tl-expected	ok	
@@ -387,7 +387,7 @@ vim	ok
 vips	ok	
 vnstat	ok	
 wavpack	ok	
-wdiff	ok	
+wdiff	fail	
 wget	ok	
 which	ok	
 wolfssl	ok	

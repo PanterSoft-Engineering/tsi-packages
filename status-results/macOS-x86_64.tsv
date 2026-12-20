@@ -1,29 +1,29 @@
-# source: CI 2026-12-16
+# source: CI 2026-12-20
 llvm		not built here (slow)
 ros2		not built here (slow)
 coreutils	ok	
 apr	ok	
-aria2	ok	
-autotools	ok	
-berkeley-db	ok	
-brotli	ok	
-cairo	ok	
+aria2	fail	
+autotools	fail	
+berkeley-db	fail	
+brotli	fail	
+cairo	fail	
 cfitsio	ok	
 cpio	ok	
 darkhttpd	ok	
-djvulibre	ok	
-eigen	ok	
-faad2	ok	
+djvulibre	fail	
+eigen	fail	
+faad2	fail	
 grep	ok	
 flex	ok	
-meson	ok	
+meson	fail	
 gengetopt	ok	
-glib	ok	
+glib	skipped	needs meson
 gnutls	ok	
 graphicsmagick	ok	
 h3	ok	
 htop	ok	
-inih	ok	
+inih	skipped	needs meson
 jbig2dec	ok	
 json-c	ok	
 snappy	ok	
@@ -51,8 +51,8 @@ ncdu	ok
 nlohmann-json	ok	
 onetbb	ok	
 openssh	ok	
-pango	ok	
-pixman	ok	
+pango	skipped	needs cairo
+pixman	skipped	needs meson
 potrace	ok	
 python-setuptools	ok	
 re2	ok	
@@ -69,97 +69,97 @@ yajl	ok
 zopfli	ok	
 clang		not built here (slow)
 emacs		not built here (slow)
-make	ok	
+make	fail	
 apr-util	ok	
 asio	ok	
-avro	ok	
-binutils	ok	
+avro	skipped	needs make
+binutils	skipped	needs make
 btop	ok	
-capnproto	ok	
+capnproto	skipped	needs make
 cflow	ok	
-cpp-httplib	ok	
+cpp-httplib	skipped	needs make
 dash	ok	
-doctest	ok	
-fast-float	ok	
+doctest	skipped	needs make
+fast-float	skipped	needs make
 sed	ok	
-fmt	ok	
-ninja	ok	
-geos	ok	
-glm	ok	
-go	ok	
-graphite2	ok	
-harfbuzz	ok	
+fmt	skipped	needs make
+ninja	skipped	needs make
+geos	skipped	needs make
+glm	skipped	needs make
+go	fail	
+graphite2	skipped	needs make
+harfbuzz	skipped	needs ninja
 hunspell	ok	
-iniparser	ok	
+iniparser	skipped	needs make
 jemalloc	ok	
-jsoncpp	ok	
-leveldb	ok	
+jsoncpp	skipped	needs make
+leveldb	skipped	needs make
 nasm	ok	
 libcap	unsupported	linux-only
-libcue	ok	
-libebml	ok	
+libcue	skipped	needs make
+libebml	skipped	needs make
 libexif	ok	
 libgif	ok	
-libical	ok	
-libmagic	ok	
+libical	skipped	needs make
+libmagic	skipped	needs make
 libmodplug	ok	
-libpcap	ok	
+libpcap	skipped	needs make
 libseccomp	unsupported	linux-only
-libspng	ok	
-libtommath	ok	
-libuuid	ok	
+libspng	skipped	needs make
+libtommath	skipped	needs make
+libuuid	skipped	needs make
 libxcrypt	ok	
-lighttpd	ok	
+lighttpd	skipped	needs make
 lzip	ok	
-md4c	ok	
-mpc	ok	
-muparser	ok	
-netcdf-c	ok	
-nlopt	ok	
-oniguruma	ok	
-optipng	ok	
+md4c	skipped	needs make
+mpc	skipped	needs make
+muparser	skipped	needs make
+netcdf-c	fail	
+nlopt	skipped	needs make
+oniguruma	skipped	needs make
+optipng	fail	
 parallel	ok	
-poco	ok	
-proj	ok	
-qhull	ok	
+poco	skipped	needs make
+proj	skipped	needs make
+qhull	skipped	needs make
 re2c	ok	
-rsync	ok	
-simdjson	ok	
+rsync	skipped	needs make
+simdjson	skipped	needs make
 speexdsp	ok	
-swig	ok	
-texinfo	ok	
-tl-expected	ok	
+swig	skipped	needs make
+texinfo	skipped	needs make
+tl-expected	skipped	needs make
 twolame	ok	
 unixodbc	ok	
-vips	ok	
-wolfssl	ok	
-yaml-cpp	ok	
-zsh	ok	
+vips	skipped	needs ninja
+wolfssl	skipped	needs make
+yaml-cpp	skipped	needs make
+zsh	skipped	needs make
 mysql		not built here (slow)
-openssl	ok	
+openssl	fail	
 argon2	ok	
-assimp	ok	
-axel	ok	
-bison	ok	
+assimp	fail	
+axel	skipped	needs openssl
+bison	fail	
 bvi	ok	
-catch2	ok	
+catch2	fail	
 check	ok	
 cli11	ok	
 cppzmq	ok	
-datamash	ok	
+datamash	fail	
 dos2unix	ok	
 entr	ok	
 ffmpeg	ok	
 pcre2	ok	
 fontconfig	ok	
 fribidi	ok	
-gettext	ok	
+gettext	fail	
 glog	ok	
-gobject-introspection	ok	
+gobject-introspection	fail	
 protobuf	ok	
 hdf5	ok	
 hwloc	ok	
-iperf3	ok	
+iperf3	skipped	needs openssl
 jo	ok	
 lame	ok	
 libaec	ok	
@@ -168,7 +168,7 @@ libcbor	ok
 libdatrie	ok	
 libebur128	ok	
 libfastjson	ok	
-libssh2	ok	
+libssh2	skipped	needs openssl
 libid3tag	ok	
 libmatroska	ok	
 libmpdclient	ok	
@@ -178,25 +178,25 @@ libsrtp	ok
 libtool	ok	
 libuv	ok	
 libxlsxwriter	ok	
-links	ok	
+links	skipped	needs openssl
 lzo	ok	
 memcached	ok	
 mpdecimal	ok	
-nettle	ok	
+nettle	fail	
 nng	ok	
 openblas	fail	
 opus	ok	
-patch	ok	
+patch	fail	
 poppler	ok	
 protobuf-c	ok	
-qpdf	ok	
+qpdf	skipped	needs openssl
 readline	ok	
 rubberband	ok	
 slang	ok	
 sqlite	ok	
 utfcpp	ok	
 tidy-html5	ok	
-tmux	ok	
+tmux	skipped	needs bison
 uchardet	ok	
 unzip	ok	
 vnstat	ok	
@@ -204,79 +204,79 @@ x265	ok
 yyjson	ok	
 zxing-cpp	ok	
 gcc		not built here (slow)
-cmake	ok	
-libxml2	ok	
-autoconf	ok	
+cmake	fail	
+libxml2	fail	
+autoconf	fail	
 bash	ok	
-blake3	ok	
+blake3	skipped	needs cmake
 bzip2	ok	
 zstd	ok	
 fftw	ok	
-cmark	ok	
-curl	ok	
-dav1d	ok	
-double-conversion	ok	
-entt	ok	
+cmark	skipped	needs cmake
+curl	fail	
+dav1d	fail	
+double-conversion	skipped	needs cmake
+entt	skipped	needs cmake
 findutils	ok	
-fish	ok	
+fish	skipped	needs cmake
 fping	ok	
-gflags	ok	
+gflags	skipped	needs cmake
 glpk	ok	
-googletest	ok	
-grpc	ok	
+googletest	skipped	needs cmake
+grpc	skipped	needs cmake
 help2man	ok	
 icu	ok	
 jansson	ok	
 joe	ok	
 lcms2	ok	
-libaom	ok	
+libaom	skipped	needs cmake
 libassuan	ok	
-libccd	ok	
-libde265	ok	
+libccd	skipped	needs cmake
+libde265	skipped	needs cmake
 libedit	ok	
 libffi	ok	
-libgit2	ok	
+libgit2	skipped	needs cmake
 libidn	ok	
 libmaxminddb	ok	
 libnet	ok	
 libpsl	ok	
-libsigcplusplus	ok	
-libssh	ok	
+libsigcplusplus	fail	
+libssh	skipped	needs cmake
 libunibreak	ok	
-libvorbis	ok	
+libvorbis	skipped	needs cmake
 libxmp	ok	
 lmdb	ok	
 m4	ok	
-mimalloc	ok	
+mimalloc	skipped	needs cmake
 mpfr	ok	
 nano	ok	
 nghttp2	ok	
 nnn	ok	
-openexr	ok	
-opusfile	ok	
+openexr	skipped	needs cmake
+opusfile	fail	
 patchelf	ok	
 popt	ok	
-pugixml	ok	
-qrencode	ok	
+pugixml	skipped	needs cmake
+qrencode	skipped	needs cmake
 redis	ok	
 ruby	ok	
 socat	ok	
 sshpass	ok	
-taglib	ok	
+taglib	skipped	needs cmake
 tig	ok	
-toml11	ok	
-ugrep	ok	
-utf8proc	ok	
+toml11	skipped	needs cmake
+ugrep	fail	
+utf8proc	skipped	needs cmake
 wavpack	ok	
-xmlsec1	ok	
+xmlsec1	skipped	needs libxml2
 zeromq	ok	
 boost		not built here (slow)
 node		not built here (slow)
 rust		not built here (slow)
-abseil-cpp	ok	
-pkg-config	ok	
-automake	ok	
-bc	ok	
+abseil-cpp	fail	
+pkg-config	fail	
+automake	fail	
+bc	fail	
 c-ares	ok	
 ccache	ok	
 chromaprint	ok	
@@ -287,7 +287,7 @@ doxygen	ok
 exiv2	ok	
 ncurses	ok	
 flac	ok	
-freetype	ok	
+freetype	skipped	needs pkg-config
 gdbm	ok	
 gifsicle	ok	
 gmp	ok	
@@ -299,51 +299,51 @@ libjpeg-turbo	ok
 jpegoptim	ok	
 ldns	ok	
 lz4	ok	
-libpng	ok	
-libcdio	ok	
+libpng	skipped	needs pkg-config
+libcdio	skipped	needs pkg-config
 libdeflate	ok	
 libestr	ok	
 libgcrypt	ok	
 libgpg-error	ok	
-libidn2	ok	
+libidn2	fail	
 libmicrohttpd	ok	
 libnftnl	unsupported	linux-only
-libraqm	ok	
+libraqm	skipped	needs freetype
 libsndfile	ok	
 libtasn1	ok	
 libunistring	ok	
 libvpx	ok	
-libxslt	ok	
+libxslt	skipped	needs pkg-config
 lua	ok	
 magic-enum	ok	
 mongo-c-driver	ok	
-mpg123	ok	
+mpg123	skipped	needs pkg-config
 nanoflann	ok	
 nghttp3	ok	
 openh264	ok	
-p11-kit	ok	
+p11-kit	skipped	needs pkg-config
 perl	ok	
-portaudio	ok	
+portaudio	skipped	needs pkg-config
 pv	ok	
 range-v3	ok	
 rlwrap	ok	
 soxr	ok	
 stow	ok	
-tar	ok	
-time	ok	
+tar	fail	
+time	fail	
 tomlplusplus	ok	
 unbound	ok	
 valgrind	unsupported	linux-only
-wdiff	ok	
-xmlstarlet	ok	
+wdiff	fail	
+xmlstarlet	skipped	needs libxslt
 zip	ok	
 mariadb		not built here (slow)
 mongodb		not built here (slow)
 advancecomp	ok	
 zlib	ok	
 autossh	ok	
-benchmark	ok	
-box2d	ok	
+benchmark	fail	
+box2d	fail	
 c-blosc	ok	
 cereal	ok	
 cjson	ok	
@@ -359,7 +359,7 @@ gdk-pixbuf	ok
 git	ok	
 gnupg	ok	
 gperftools	ok	
-gzip	ok	
+gzip	fail	
 hiredis	ok	
 indent	ok	
 jasper	ok	
@@ -393,7 +393,7 @@ postgresql	ok
 python-packaging	ok	
 rapidjson	ok	
 rocksdb	ok	
-screen	ok	
+screen	fail	
 spdlog	ok	
 strace	unsupported	linux-only
 tcl	ok	
@@ -405,12 +405,13 @@ wget	ok
 xxhash	ok	
 zlib-ng	ok	
 boost	ok	
-clang	ok	
-emacs	ok	
+clang	fail	
+emacs	fail	
 gcc	fail	
-llvm	ok	
-mariadb	ok	
+llvm	fail	
+mariadb	fail	
 mongodb	fail	
 mysql	fail	
+node	fail	
 ros2	fail	
-rust	ok	
+rust	fail	

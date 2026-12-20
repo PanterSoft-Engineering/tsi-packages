@@ -1,4 +1,4 @@
-# source: CI 2026-12-16
+# source: CI 2026-12-20
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -351,7 +351,7 @@ speex	ok
 speexdsp	ok	
 sqlite	ok	
 sshpass	ok	
-stow	ok	
+stow	fail	
 strace	unsupported	linux-only
 stunnel	ok	
 swig	ok	
@@ -376,7 +376,7 @@ twolame	ok
 uchardet	ok	
 ugrep	ok	
 unbound	ok	
-units	ok	
+units	fail	
 universal-ctags	ok	
 unixodbc	ok	
 unzip	ok	
@@ -387,9 +387,9 @@ vim	ok
 vips	ok	
 vnstat	ok	
 wavpack	ok	
-wdiff	ok	
+wdiff	fail	
 wget	ok	
-which	ok	
+which	fail	
 wolfssl	ok	
 x265	ok	
 xmlsec1	ok	
@@ -405,12 +405,13 @@ zopfli	ok
 zsh	ok	
 zxing-cpp	ok	
 boost	ok	
-clang	ok	
+clang	fail	
+emacs	fail	
 gcc	fail	
-llvm	ok	
-mariadb	ok	
+llvm	fail	
+mariadb	fail	
 mongodb	fail	
 mysql	fail	
-node	ok	
+node	fail	
 ros2	fail	
-rust	ok	
+rust	fail	

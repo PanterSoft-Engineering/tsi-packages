@@ -1,4 +1,4 @@
-# source: CI 2026-12-16
+# source: CI 2026-12-20
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -406,7 +406,7 @@ zsh	ok
 zxing-cpp	ok	
 boost	ok	
 clang	ok	
-emacs	fail	
+emacs	ok	
 gcc	ok	
 llvm	ok	
 mariadb	ok	
