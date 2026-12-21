@@ -2,6 +2,23 @@
   "name": "hiredis",
   "versions": [
     {
+      "version": "1.5.1",
+      "description": "Minimalistic C client library for Redis",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/redis/hiredis/archive/refs/tags/v1.5.1.tar.gz",
+        "sha256": "f5ec19151c0f4f15ca018c22b17b6f6739a672a4fc0c085b692aef69a154ebef"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "make",
+        "coreutils"
+      ],
+      "build_system": "make",
+      "make_args": [],
+      "env": {}
+    },
+    {
       "version": "1.5.0",
       "description": "Minimalistic C client library for Redis",
       "source": {

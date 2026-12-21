@@ -1,24 +1,51 @@
 {
   "name": "muparser",
-  "version": "2.3.4",
-  "description": "Fast math expression parser library",
-  "source": {
-    "type": "tarball",
-    "url": "https://github.com/beltoforion/muparser/archive/refs/tags/v2.3.4.tar.gz",
-    "sha256": "0c3fa54a3ebf36dda0ed3e7cd5451c964afbb15102bdbcba08aafb359a290121"
-  },
-  "dependencies": [],
-  "build_dependencies": [
-    "cmake",
-    "make",
-    "coreutils"
-  ],
-  "build_system": "cmake",
-  "cmake_args": [
-    "-DCMAKE_BUILD_TYPE=Release",
-    "-DENABLE_OPENMP=OFF",
-    "-DENABLE_SAMPLES=OFF",
-    "-DBUILD_SHARED_LIBS=ON"
-  ],
-  "env": {}
+  "versions": [
+    {
+      "version": "2.3.5",
+      "description": "Fast math expression parser library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/beltoforion/muparser/archive/refs/tags/v2.3.5.tar.gz",
+        "sha256": "20b43cc68c655665db83711906f01b20c51909368973116dfc8d7b3c4ddb5dd4"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DENABLE_OPENMP=OFF",
+        "-DENABLE_SAMPLES=OFF",
+        "-DBUILD_SHARED_LIBS=ON"
+      ],
+      "env": {}
+    },
+    {
+      "version": "2.3.4",
+      "description": "Fast math expression parser library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/beltoforion/muparser/archive/refs/tags/v2.3.4.tar.gz",
+        "sha256": "0c3fa54a3ebf36dda0ed3e7cd5451c964afbb15102bdbcba08aafb359a290121"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DENABLE_OPENMP=OFF",
+        "-DENABLE_SAMPLES=OFF",
+        "-DBUILD_SHARED_LIBS=ON"
+      ],
+      "env": {}
+    }
+  ]
 }

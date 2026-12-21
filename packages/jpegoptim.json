@@ -2,6 +2,22 @@
   "name": "jpegoptim",
   "versions": [
     {
+      "version": "1.5.7",
+      "description": "Utility to optimize and compress JPEG files",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/tjko/jpegoptim/archive/refs/tags/v1.5.7.tar.gz",
+        "sha256": "2a445c03ec6cd9d0b2474ae2db039ff0a54554ebcf44e69e41d86c3e821dae92"
+      },
+      "dependencies": [
+        "libjpeg-turbo"
+      ],
+      "build_dependencies": [],
+      "build_system": "autotools",
+      "configure_args": [],
+      "env": {}
+    },
+    {
       "version": "1.5.6",
       "description": "Utility to optimize and compress JPEG files",
       "source": {

@@ -2,6 +2,29 @@
   "name": "meson",
   "versions": [
     {
+      "version": "1.13.0",
+      "description": "Build system",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz",
+        "sha256": "9c689a80a73bd51d98868f463f3554a64e4def838a609c2bfd223f048b0c2d02"
+      },
+      "dependencies": [
+        "python"
+      ],
+      "build_dependencies": [
+        "coreutils"
+      ],
+      "build_system": "custom",
+      "build_commands": [
+        "mkdir -p $TSI_INSTALL_DIR/share/meson $TSI_INSTALL_DIR/bin",
+        "cp -R mesonbuild meson.py $TSI_INSTALL_DIR/share/meson/",
+        "printf '#!/bin/sh\\nexec python3 \"$TSI_INSTALL_DIR/share/meson/meson.py\" \"$@\"\\n' > $TSI_INSTALL_DIR/bin/meson",
+        "chmod +x $TSI_INSTALL_DIR/bin/meson"
+      ],
+      "env": {}
+    },
+    {
       "version": "1.12.1",
       "description": "Build system",
       "source": {

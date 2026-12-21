@@ -2,6 +2,35 @@
   "name": "openexr",
   "versions": [
     {
+      "version": "3.5.5",
+      "description": "High dynamic-range (HDR) image file format library and tools",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/AcademySoftwareFoundation/openexr/archive/refs/tags/v3.5.5.tar.gz",
+        "sha256": "c31d62f76cec06f738d4521f4062b51977e3cf6fb2644a1d505de3d291d78e2d"
+      },
+      "dependencies": [
+        "imath",
+        "libdeflate"
+      ],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils",
+        "pkg-config"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_TESTING=OFF",
+        "-DOPENEXR_BUILD_EXAMPLES=OFF",
+        "-DOPENEXR_INSTALL_EXAMPLES=OFF",
+        "-DOPENEXR_FORCE_INTERNAL_DEFLATE=OFF",
+        "-DOPENEXR_FORCE_INTERNAL_IMATH=OFF"
+      ],
+      "env": {}
+    },
+    {
       "version": "3.5.3",
       "description": "High dynamic-range (HDR) image file format library and tools",
       "source": {

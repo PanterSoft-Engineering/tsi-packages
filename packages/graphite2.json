@@ -1,25 +1,53 @@
 {
   "name": "graphite2",
-  "version": "1.3.14",
-  "description": "SIL Graphite smart-font rendering engine",
-  "source": {
-    "type": "tarball",
-    "url": "https://github.com/silnrsi/graphite/releases/download/1.3.14/graphite2-1.3.14.tgz",
-    "sha256": "f99d1c13aa5fa296898a181dff9b82fb25f6cc0933dbaa7a475d8109bd54209d"
-  },
-  "dependencies": [],
-  "build_dependencies": [
-    "cmake",
-    "make",
-    "coreutils"
-  ],
-  "build_system": "cmake",
-  "cmake_args": [
-    "-DCMAKE_BUILD_TYPE=Release",
-    "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
-    "-DCMAKE_C_FLAGS=-std=gnu17"
-  ],
-  "env": {
-    "CXXFLAGS": "-O2 -g -include cstdint"
-  }
+  "versions": [
+    {
+      "version": "1.3.15",
+      "description": "SIL Graphite smart-font rendering engine",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/silnrsi/graphite/releases/download/1.3.15/graphite2-1.3.15.tgz",
+        "sha256": "c6bc8b4252724665297f7cad0c55897285c673f9b8e6db3522ace833593fe0b1"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_FLAGS=-std=gnu17"
+      ],
+      "env": {
+        "CXXFLAGS": "-O2 -g -include cstdint"
+      }
+    },
+    {
+      "version": "1.3.14",
+      "description": "SIL Graphite smart-font rendering engine",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/silnrsi/graphite/releases/download/1.3.14/graphite2-1.3.14.tgz",
+        "sha256": "f99d1c13aa5fa296898a181dff9b82fb25f6cc0933dbaa7a475d8109bd54209d"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+        "-DCMAKE_C_FLAGS=-std=gnu17"
+      ],
+      "env": {
+        "CXXFLAGS": "-O2 -g -include cstdint"
+      }
+    }
+  ]
 }

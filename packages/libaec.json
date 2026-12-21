@@ -2,6 +2,27 @@
   "name": "libaec",
   "versions": [
     {
+      "version": "1.1.8",
+      "description": "Adaptive Entropy Coding library (CCSDS lossless compression, SZIP replacement)",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/MathisRosenhauer/libaec/releases/download/v1.1.8/libaec-1.1.8.tar.gz",
+        "sha256": "660dc7cef65e1749a773439e39b25a7a6cee8f4c6d9739409dea037fac8ff4c7"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DBUILD_TESTING=OFF"
+      ],
+      "env": {}
+    },
+    {
       "version": "1.1.7",
       "description": "Adaptive Entropy Coding library (CCSDS lossless compression, SZIP replacement)",
       "source": {

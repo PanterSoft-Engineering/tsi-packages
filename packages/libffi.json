@@ -2,6 +2,25 @@
   "name": "libffi",
   "versions": [
     {
+      "version": "3.8.3",
+      "description": "Foreign Function Interface library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz",
+        "sha256": "ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "make",
+        "coreutils"
+      ],
+      "build_system": "autotools",
+      "configure_args": [
+        "--enable-static",
+        "--enable-shared"
+      ]
+    },
+    {
       "version": "3.8.0",
       "description": "Foreign Function Interface library",
       "source": {

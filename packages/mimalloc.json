@@ -2,6 +2,28 @@
   "name": "mimalloc",
   "versions": [
     {
+      "version": "3.7.2",
+      "description": "Compact general-purpose allocator with excellent performance",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/microsoft/mimalloc/archive/refs/tags/v3.7.2.tar.gz",
+        "sha256": "17dc88504eeb6afd06608fb3ee9ded73e1b482a8a606fbccf195a0fd3200b7eb"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DMI_BUILD_TESTS=OFF",
+        "-DMI_BUILD_OBJECT=OFF"
+      ],
+      "env": {}
+    },
+    {
       "version": "3.6.1",
       "description": "Compact general-purpose allocator with excellent performance",
       "source": {

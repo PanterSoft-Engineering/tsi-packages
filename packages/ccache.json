@@ -2,6 +2,31 @@
   "name": "ccache",
   "versions": [
     {
+      "version": "4.14.4",
+      "description": "Compiler cache that speeds up recompilation",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/ccache/ccache/releases/download/v4.14.4/ccache-4.14.4.tar.xz",
+        "sha256": "0f07db5da857f9aec867069799f643c8c44f11318521bfcaeb5633159f57310b"
+      },
+      "dependencies": [
+        "zstd"
+      ],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DENABLE_TESTING=OFF",
+        "-DENABLE_DOCUMENTATION=OFF",
+        "-DREDIS_STORAGE_BACKEND=OFF"
+      ],
+      "env": {}
+    },
+    {
       "version": "4.14.2",
       "description": "Compiler cache that speeds up recompilation",
       "source": {

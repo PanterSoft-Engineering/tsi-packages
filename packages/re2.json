@@ -2,6 +2,29 @@
   "name": "re2",
   "versions": [
     {
+      "version": "2026-12-08",
+      "description": "Fast, safe, thread-friendly regular expression library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/google/re2/archive/2026-12-08.tar.gz",
+        "sha256": "d1f900f69d85bf46f5c3245b447d19f1830cc0d965bc8a5554545489d5244e0e"
+      },
+      "dependencies": [
+        "abseil-cpp"
+      ],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DRE2_BUILD_TESTING=OFF"
+      ],
+      "env": {}
+    },
+    {
       "version": "2025-11-05",
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {

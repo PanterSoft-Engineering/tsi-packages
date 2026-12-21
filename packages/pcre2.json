@@ -2,6 +2,32 @@
   "name": "pcre2",
   "versions": [
     {
+      "version": "10.50",
+      "description": "Perl Compatible Regular Expressions library (version 2)",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.gz",
+        "sha256": "6b82c13aec938cc8187e31d067277160ebd2262524c3ecd2dbf392511d623e4d"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "make",
+        "coreutils",
+        "sed",
+        "grep",
+        "gawk",
+        "bash"
+      ],
+      "build_system": "autotools",
+      "configure_args": [
+        "--enable-static",
+        "--enable-shared",
+        "--enable-unicode",
+        "--enable-pcre2-16",
+        "--enable-pcre2-32"
+      ]
+    },
+    {
       "version": "10.49",
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {

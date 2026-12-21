@@ -2,6 +2,38 @@
   "name": "mongo-c-driver",
   "versions": [
     {
+      "version": "2.6.1",
+      "description": "MongoDB C driver (libmongoc and libbson)",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/mongodb/mongo-c-driver/releases/download/2.6.1/mongo-c-driver-2.6.1.tar.gz",
+        "sha256": "3bf874a0c3070c5fb2790182cf556404244f51f77290f936618ac18cd99383b0"
+      },
+      "dependencies": [
+        "openssl",
+        "zlib",
+        "zstd"
+      ],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DENABLE_TESTS=OFF",
+        "-DENABLE_EXAMPLES=OFF",
+        "-DENABLE_SASL=OFF",
+        "-DENABLE_SNAPPY=OFF",
+        "-DENABLE_ZSTD=ON",
+        "-DENABLE_SSL=OPENSSL",
+        "-DENABLE_UNINSTALL=OFF",
+        "-DENABLE_STATIC=OFF"
+      ],
+      "env": {}
+    },
+    {
       "version": "2.5.7",
       "description": "MongoDB C driver (libmongoc and libbson)",
       "source": {

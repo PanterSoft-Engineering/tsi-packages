@@ -2,6 +2,27 @@
   "name": "fast-float",
   "versions": [
     {
+      "version": "9.0.1",
+      "description": "Fast and exact number parsing for C++ (header-only)",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/fastfloat/fast_float/archive/refs/tags/v9.0.1.tar.gz",
+        "sha256": "d17f29096a4a05562eff5f9480deac1173ba860c39c44e46e974de7536a5ae8c"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DFASTFLOAT_TEST=OFF"
+      ],
+      "env": {}
+    },
+    {
       "version": "8.3.3",
       "description": "Fast and exact number parsing for C++ (header-only)",
       "source": {
