@@ -18,7 +18,7 @@
       ],
       "build_system": "custom",
       "build_commands": [
-        "./bootstrap --prefix=$TSI_INSTALL_DIR --parallel=$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1)",
+        "./bootstrap --prefix=$TSI_INSTALL_DIR --parallel=$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1) -- -DBUILD_CursesDialog=OFF",
         "make -j$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1)",
         "make install"
       ],

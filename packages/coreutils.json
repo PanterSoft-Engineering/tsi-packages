@@ -16,7 +16,9 @@
     "xz"
   ],
   "build_system": "autotools",
-  "configure_args": [],
+  "configure_args": [
+    "--without-openssl"
+  ],
   "env": {
     "FORCE_UNSAFE_CONFIGURE": "1"
   }
