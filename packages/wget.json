@@ -30,7 +30,11 @@
     "--with-ssl=openssl",
     "--with-zlib",
     "--with-pcre",
-    "--disable-nls"
+    "--disable-nls",
+    "--disable-iri",
+    "--without-libpsl",
+    "--without-libuuid",
+    "--with-included-libunistring"
   ],
   "env": {}
 }

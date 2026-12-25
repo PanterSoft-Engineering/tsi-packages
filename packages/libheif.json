@@ -11,7 +11,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -20,7 +22,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -34,7 +47,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -43,7 +58,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -57,7 +83,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -66,7 +94,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -80,7 +119,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -89,7 +130,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -102,7 +154,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -111,7 +165,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -124,7 +189,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -133,7 +200,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -146,7 +224,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -155,7 +235,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -168,7 +259,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -177,7 +270,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -190,7 +294,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -199,7 +305,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -212,7 +329,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -221,7 +340,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -234,7 +364,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -243,7 +375,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -256,7 +399,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -265,7 +410,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -278,7 +434,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -287,7 +445,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -300,7 +469,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -309,7 +480,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -322,7 +504,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -331,7 +515,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -344,7 +539,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -353,7 +550,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -366,7 +574,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -375,7 +585,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -388,7 +609,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -397,7 +620,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -410,7 +644,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -419,7 +655,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -432,7 +679,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -441,7 +690,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -454,7 +714,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -463,7 +725,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -476,7 +749,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -485,7 +760,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -498,7 +784,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -507,7 +795,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -520,7 +819,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -529,7 +830,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -542,7 +854,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -551,7 +865,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -564,7 +889,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -573,7 +900,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -586,7 +924,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -595,7 +935,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -608,7 +959,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -617,7 +970,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -630,7 +994,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -639,7 +1005,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -652,7 +1029,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -661,7 +1040,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -674,7 +1064,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -683,7 +1075,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -696,7 +1099,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -705,7 +1110,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -718,7 +1134,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -727,7 +1145,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -740,7 +1169,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -749,7 +1180,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -762,7 +1204,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -771,7 +1215,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -784,7 +1239,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -793,7 +1250,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -806,7 +1274,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -815,7 +1285,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -828,7 +1309,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -837,7 +1320,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -850,7 +1344,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -859,7 +1355,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -872,7 +1379,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -881,7 +1390,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -894,7 +1414,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -903,7 +1425,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -916,7 +1449,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -925,7 +1460,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -938,7 +1484,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -947,7 +1495,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -960,7 +1519,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -969,7 +1530,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -982,7 +1554,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -991,7 +1565,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1004,7 +1589,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1013,7 +1600,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1026,7 +1624,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1035,7 +1635,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1048,7 +1659,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1057,7 +1670,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1070,7 +1694,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1079,7 +1705,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1092,7 +1729,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1101,7 +1740,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1114,7 +1764,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1123,7 +1775,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1136,7 +1799,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1145,7 +1810,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1158,7 +1834,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1167,7 +1845,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1180,7 +1869,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1189,7 +1880,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     }

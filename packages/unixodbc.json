@@ -7,12 +7,15 @@
     "url": "https://www.unixodbc.org/unixODBC-2.3.12.tar.gz",
     "sha256": "f210501445ce21bf607ba51ef8c125e10e22dffdffec377646462df5f01915ec"
   },
-  "dependencies": [],
+  "dependencies": [
+    "readline"
+  ],
   "build_dependencies": [],
   "build_system": "autotools",
   "configure_args": [
     "--disable-static",
-    "--enable-gui=no"
+    "--enable-gui=no",
+    "--with-included-ltdl"
   ],
   "env": {}
 }

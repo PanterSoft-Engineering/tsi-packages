@@ -10,7 +10,8 @@
   "dependencies": [
     "openssl",
     "zlib",
-    "zstd"
+    "zstd",
+    "ncurses"
   ],
   "build_dependencies": [
     "cmake",

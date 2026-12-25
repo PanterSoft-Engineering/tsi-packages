@@ -23,7 +23,13 @@
     "--disable-nczarr-filters",
     "--disable-plugins",
     "--disable-testsets",
-    "--disable-dap4"
+    "--disable-dap4",
+    "ac_cv_lib_curl_curl_easy_setopt=no",
+    "ac_cv_lib_blosc_blosc_init=no",
+    "ac_cv_lib_zstd_ZSTD_compress=no",
+    "ac_cv_lib_bz2_BZ2_bzCompress=no",
+    "ac_cv_lib_sz_SZ_BufftoBuffCompress=no",
+    "ac_cv_search_zip_open=no"
   ],
   "env": {}
 }

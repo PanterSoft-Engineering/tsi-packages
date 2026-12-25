@@ -11,7 +11,9 @@
   "build_dependencies": [],
   "build_system": "autotools",
   "configure_args": [
-    "--disable-static"
+    "--disable-static",
+    "--without-jpeg",
+    "--without-tiff"
   ],
   "env": {}
 }

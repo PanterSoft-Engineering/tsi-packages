@@ -21,7 +21,8 @@
   "configure_args": [
     "--disable-static",
     "--disable-docs",
-    "--disable-cache-build"
+    "--disable-cache-build",
+    "--disable-nls"
   ],
   "env": {}
 }

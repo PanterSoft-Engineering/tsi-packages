@@ -179,22 +179,6 @@
       "env": {}
     },
     {
-      "version": "6.9.5_rev1",
-      "description": "Regular expressions library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rev1/onig-6.9.5_rev1.tar.gz"
-      },
-      "dependencies": [],
-      "build_dependencies": [
-        "make",
-        "coreutils"
-      ],
-      "build_system": "autotools",
-      "configure_args": [],
-      "env": {}
-    },
-    {
       "version": "6.9.5",
       "description": "Regular expressions library",
       "source": {
@@ -216,6 +200,22 @@
       "source": {
         "type": "tarball",
         "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rc2/onig-6.9.5_rc2.tar.gz"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "make",
+        "coreutils"
+      ],
+      "build_system": "autotools",
+      "configure_args": [],
+      "env": {}
+    },
+    {
+      "version": "6.9.5_rev1",
+      "description": "Regular expressions library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rev1/onig-6.9.5_rev1.tar.gz"
       },
       "dependencies": [],
       "build_dependencies": [

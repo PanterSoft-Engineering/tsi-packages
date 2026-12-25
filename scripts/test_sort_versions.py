@@ -29,6 +29,10 @@ def main():
         (["1.8.2", "1.9.0-rc1"], "1.9.0-rc1"),
         # Letter suffixes are later releases, not prereleases (tmux 3.6a).
         (["3.6", "3.6a"], "3.6a"),
+        # ...unless a number follows: that is a beta (libspatialindex 2.1.0b1).
+        (["2.1.0b1", "2.1.0"], "2.1.0"),
+        (["3.0.0-preview1", "3.0.0-SNAPSHOT", "3.0.0"], "3.0.0"),
+        (["5.9.4", "5.9.4-stable"], "5.9.4-stable"),
         # Date-style versions.
         (["2024-07-02", "2025-11-05"], "2025-11-05"),
         # Real regressions this script exists to prevent.

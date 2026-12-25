@@ -1,0 +1,28 @@
+--- a/configure
++++ b/configure
+@@ -20937,6 +20937,25 @@
+ fi
+ 
+ 
++# macOS 27 kills a process that calls sandbox_init(), and its SDK no longer declares
++# the profiles. Use the Darwin sandbox only where it still works.
++if test "x$ac_cv_func_sandbox_init" = "xyes" && test "$cross_compiling" != "yes"; then
++	cat >conftest.c <<_TSIEOF
++#include <sandbox.h>
++int main(void) {
++	char *err;
++	return sandbox_init(kSBXProfilePureComputation, SANDBOX_NAMED, &err) != 0;
++}
++_TSIEOF
++	if ($CC -w -o conftest conftest.c && ./conftest) >/dev/null 2>&1; then
++		printf "%s\n" "Darwin sandbox: works"
++	else
++		printf "%s\n" "Darwin sandbox: not usable on this system, building without it"
++		ac_cv_func_sandbox_init=no
++	fi
++	rm -f conftest conftest.c
++fi
++
+ if test "x$sandbox_arg" != "xno"; then
+ # POSIX specifies that poll() "shall fail with EINVAL if the nfds argument
+ # is greater than OPEN_MAX".  On some platforms that includes implementions

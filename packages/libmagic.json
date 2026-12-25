@@ -16,7 +16,11 @@
   ],
   "build_system": "autotools",
   "configure_args": [
-    "--enable-static"
+    "--enable-static",
+    "--disable-bzlib",
+    "--disable-xzlib",
+    "--disable-zstdlib",
+    "--disable-lzlib"
   ],
   "env": {}
 }

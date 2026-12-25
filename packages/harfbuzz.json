@@ -21,12 +21,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -49,12 +57,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -77,12 +93,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -105,12 +129,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -133,12 +165,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -161,12 +201,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -188,7 +236,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -210,7 +263,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -232,7 +290,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -254,7 +317,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -276,7 +344,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -298,7 +371,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -320,7 +398,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -342,7 +425,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -364,7 +452,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -386,7 +479,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -408,7 +506,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -430,7 +533,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -452,7 +560,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -474,7 +587,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -496,7 +614,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -518,7 +641,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -540,7 +668,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -562,7 +695,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -584,7 +722,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -606,7 +749,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -628,7 +776,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -650,7 +803,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -672,7 +830,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -694,7 +857,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -716,7 +884,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -738,7 +911,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -760,7 +938,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -782,7 +965,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -804,7 +992,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -826,7 +1019,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -848,7 +1046,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -870,7 +1073,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -892,7 +1100,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -914,7 +1127,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -936,7 +1154,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -958,7 +1181,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -980,7 +1208,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1002,7 +1235,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1024,7 +1262,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1046,7 +1289,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1068,7 +1316,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1090,7 +1343,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1112,7 +1370,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1134,7 +1397,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1156,7 +1424,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1178,7 +1451,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1200,7 +1478,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1222,7 +1505,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1244,7 +1532,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1266,7 +1559,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1288,7 +1586,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1310,7 +1613,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1332,7 +1640,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1354,7 +1667,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1376,7 +1694,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1398,7 +1721,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1420,7 +1748,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1442,7 +1775,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1464,7 +1802,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1486,7 +1829,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1508,7 +1856,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1530,7 +1883,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1552,7 +1910,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1574,7 +1937,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1596,7 +1964,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1618,7 +1991,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1640,7 +2018,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1662,7 +2045,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1684,7 +2072,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1706,7 +2099,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1728,7 +2126,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1750,7 +2153,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1772,7 +2180,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1794,7 +2207,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1816,7 +2234,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1838,7 +2261,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1860,7 +2288,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1882,7 +2315,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1904,7 +2342,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1926,7 +2369,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1948,7 +2396,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1970,7 +2423,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1992,7 +2450,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2014,7 +2477,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2036,7 +2504,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2058,7 +2531,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2080,7 +2558,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2102,7 +2585,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2124,7 +2612,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2146,7 +2639,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2168,7 +2666,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2190,7 +2693,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2212,7 +2720,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2234,7 +2747,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2256,7 +2774,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2278,7 +2801,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2300,7 +2828,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2322,7 +2855,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2344,7 +2882,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2366,7 +2909,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2388,7 +2936,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2410,7 +2963,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2432,7 +2990,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2454,7 +3017,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2476,7 +3044,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2498,7 +3071,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2520,7 +3098,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2542,7 +3125,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2564,7 +3152,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2586,7 +3179,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2608,7 +3206,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2630,7 +3233,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2652,7 +3260,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2674,7 +3287,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2696,7 +3314,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2718,7 +3341,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2740,7 +3368,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2762,7 +3395,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2784,7 +3422,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2806,7 +3449,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2828,7 +3476,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2850,7 +3503,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2872,7 +3530,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2894,7 +3557,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2916,7 +3584,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2938,7 +3611,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2960,7 +3638,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2982,7 +3665,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3004,7 +3692,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3026,7 +3719,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3048,7 +3746,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3070,7 +3773,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3092,7 +3800,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3114,7 +3827,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3136,7 +3854,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3158,7 +3881,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3180,7 +3908,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3202,7 +3935,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -3224,7 +3962,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     }
   ]

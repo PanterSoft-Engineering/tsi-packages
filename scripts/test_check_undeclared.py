@@ -21,7 +21,7 @@ def main():
         prefix = Path(td).resolve()
         lib = prefix / "install" / "lib"
         lib.mkdir(parents=True)
-        for name in ("zlib", "png", "extra", "app"):
+        for name in ("zlib", "png", "extra", "app", "stdc++"):
             d = prefix / "install" / f"{name}-1" / "lib"
             d.mkdir(parents=True)
             (d / f"lib{name}.so").write_bytes(cu.ELF + b"rest")
@@ -29,11 +29,12 @@ def main():
         (prefix / "db").mkdir()
         (prefix / "db" / "installed.json").write_text(json.dumps({"installed": [
             {"name": n, "version": "1", "install_path": str(prefix / "install" / f"{n}-1")}
-            for n in ("zlib", "png", "extra", "app")]}))
+            for n in ("zlib", "png", "extra", "app", "stdc++")]}))
         defs = {"zlib": {"1": []}, "png": {"1": ["zlib"]}, "extra": {"1": []}, "app": {"1": ["png"]}}
-        links = {"app": ["libpng.so", "libzlib.so", "libextra.so", "libc.so.6"], "png": ["libzlib.so"]}
+        links = {"app": ["libpng.so", "libzlib.so", "libextra.so", "libc.so.6", "libstdc++.so"], "png": ["libzlib.so"]}
         cu.needed = lambda p: links.get(Path(p).stem[3:], [])
-        # zlib comes in through png and is fine; extra was merely installed; libc is the system's.
+        # zlib comes in through png and is fine; extra was merely installed; libc is the
+        # system's and libstdc++ the compiler's.
         assert [(a, b) for a, b, _ in cu.undeclared(prefix, defs)] == [("app", "extra")]
         defs["app"]["1"].append("extra")
         assert cu.undeclared(prefix, defs) == []

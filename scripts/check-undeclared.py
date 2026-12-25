@@ -23,6 +23,8 @@ from pathlib import Path
 
 MACHO = {b"\xcf\xfa\xed\xfe", b"\xce\xfa\xed\xfe", b"\xca\xfe\xba\xbe"}
 ELF = b"\x7fELF"
+# Comes with the compiler; whatever gcc builds uses it and nobody declares gcc.
+COMPILER_RUNTIME = ("libstdc++.", "libgcc_s.", "libgomp.", "libatomic.")
 
 
 def load(packages_dir):
@@ -99,6 +101,8 @@ def undeclared(prefix, defs):
             for lib in needed(b):
                 # A system path that TSI's lib directory also has is still the system's.
                 if lib.startswith(("/usr/lib/", "/System/")):
+                    continue
+                if os.path.basename(lib).startswith(COMPILER_RUNTIME):
                     continue
                 own = owner(lib, install)
                 if own in dirs and dirs[own][0] not in allowed:

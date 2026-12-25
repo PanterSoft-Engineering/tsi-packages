@@ -32,7 +32,8 @@
     "--with-npth-prefix=$TSI_INSTALL_DIR",
     "--with-zlib=$TSI_INSTALL_DIR",
     "--with-bzip2=$TSI_INSTALL_DIR",
-    "--with-readline=$TSI_INSTALL_DIR"
+    "--with-readline=$TSI_INSTALL_DIR",
+    "--disable-nls"
   ],
   "env": {
     "CFLAGS": "-O2 -g -std=gnu17"

@@ -14,7 +14,8 @@
       "build_system": "autotools",
       "configure_args": [
         "--disable-debug",
-        "--disable-dependency-tracking"
+        "--disable-dependency-tracking",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -31,7 +32,8 @@
       "build_system": "autotools",
       "configure_args": [
         "--disable-debug",
-        "--disable-dependency-tracking"
+        "--disable-dependency-tracking",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -48,7 +50,8 @@
       "build_system": "autotools",
       "configure_args": [
         "--disable-debug",
-        "--disable-dependency-tracking"
+        "--disable-dependency-tracking",
+        "--disable-nls"
       ],
       "env": {}
     }

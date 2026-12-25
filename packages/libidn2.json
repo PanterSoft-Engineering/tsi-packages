@@ -19,7 +19,8 @@
   "configure_args": [
     "--disable-static",
     "--disable-doc",
-    "--with-libunistring-prefix=$TSI_INSTALL_DIR"
+    "--with-libunistring-prefix=$TSI_INSTALL_DIR",
+    "--disable-nls"
   ],
   "env": {}
 }

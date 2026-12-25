@@ -25,7 +25,11 @@
         "--enable-http",
         "--enable-https",
         "--enable-ftp",
-        "--enable-file"
+        "--enable-file",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -53,7 +57,11 @@
         "--enable-http",
         "--enable-https",
         "--enable-ftp",
-        "--enable-file"
+        "--enable-file",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -81,7 +89,11 @@
         "--enable-http",
         "--enable-https",
         "--enable-ftp",
-        "--enable-file"
+        "--enable-file",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -109,7 +121,11 @@
         "--enable-http",
         "--enable-https",
         "--enable-ftp",
-        "--enable-file"
+        "--enable-file",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -136,7 +152,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -163,7 +183,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -190,7 +214,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -217,7 +245,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -244,7 +276,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -271,7 +307,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -298,7 +338,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -325,7 +369,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -352,7 +400,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -379,7 +431,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -406,7 +462,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -434,7 +494,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -461,7 +525,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -488,7 +556,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -515,7 +587,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -542,7 +618,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -569,7 +649,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -596,7 +680,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -623,7 +711,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -650,7 +742,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -677,7 +773,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -704,7 +804,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -731,7 +835,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -758,7 +866,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -785,7 +897,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -812,7 +928,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -839,7 +959,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -866,7 +990,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -893,7 +1021,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -920,7 +1052,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -947,7 +1083,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -974,7 +1114,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1001,7 +1145,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1028,7 +1176,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1055,7 +1207,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1082,7 +1238,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1109,7 +1269,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1136,7 +1300,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1163,7 +1331,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1190,7 +1362,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1217,7 +1393,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1244,7 +1424,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1271,7 +1455,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1298,7 +1486,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1325,7 +1517,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1352,7 +1548,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1379,7 +1579,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1406,7 +1610,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1433,7 +1641,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1460,7 +1672,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1487,7 +1703,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1514,7 +1734,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1541,7 +1765,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1568,7 +1796,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1595,7 +1827,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1622,7 +1858,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1649,7 +1889,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1676,7 +1920,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1703,7 +1951,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1730,7 +1982,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1757,7 +2013,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1784,7 +2044,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1811,7 +2075,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1838,7 +2106,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1865,7 +2137,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1892,7 +2168,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1919,7 +2199,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1946,7 +2230,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1973,7 +2261,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2000,7 +2292,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2027,7 +2323,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2054,7 +2354,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2081,7 +2385,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2108,7 +2416,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2135,7 +2447,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2162,7 +2478,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2189,7 +2509,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2216,7 +2540,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2243,7 +2571,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2270,7 +2602,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2297,7 +2633,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2324,7 +2664,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2351,7 +2695,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2378,7 +2726,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2405,7 +2757,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2432,7 +2788,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2459,7 +2819,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2486,7 +2850,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2513,7 +2881,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2540,7 +2912,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2567,7 +2943,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2594,7 +2974,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2621,7 +3005,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2648,7 +3036,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2675,7 +3067,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2702,7 +3098,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2729,7 +3129,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2756,7 +3160,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2783,7 +3191,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2810,7 +3222,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2837,7 +3253,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2864,7 +3284,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2891,7 +3315,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2918,7 +3346,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2945,7 +3377,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2972,7 +3408,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2999,7 +3439,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3026,7 +3470,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3053,7 +3501,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3080,7 +3532,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3107,7 +3563,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3134,7 +3594,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3161,7 +3625,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3188,7 +3656,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3215,7 +3687,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3242,7 +3718,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3269,7 +3749,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3296,7 +3780,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3323,7 +3811,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3350,7 +3842,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3377,7 +3873,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3404,7 +3904,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3431,7 +3935,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3458,7 +3966,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3485,7 +3997,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3512,7 +4028,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3539,7 +4059,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3566,7 +4090,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3593,7 +4121,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3620,7 +4152,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3647,7 +4183,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3674,7 +4214,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3701,7 +4245,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3728,7 +4276,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3755,7 +4307,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3782,7 +4338,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3809,7 +4369,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3836,7 +4400,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3863,7 +4431,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3890,7 +4462,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3917,7 +4493,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3944,7 +4524,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3971,7 +4555,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3998,7 +4586,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4025,7 +4617,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4052,7 +4648,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4079,7 +4679,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4106,7 +4710,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4133,7 +4741,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4160,7 +4772,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4187,7 +4803,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4214,7 +4834,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4241,7 +4865,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4268,7 +4896,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4295,7 +4927,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4322,7 +4958,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4349,7 +4989,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4376,7 +5020,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4403,7 +5051,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4430,7 +5082,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     }

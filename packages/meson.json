@@ -1523,11 +1523,11 @@
       "env": {}
     },
     {
-      "version": "0.63.0.rc2",
+      "version": "0.63.0rc1",
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.63.0.rc2/meson-0.63.0.rc2.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.63.0rc1/meson-0.63.0rc1.tar.gz"
       },
       "dependencies": [
         "python"
@@ -1545,11 +1545,11 @@
       "env": {}
     },
     {
-      "version": "0.63.0rc1",
+      "version": "0.63.0.rc2",
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.63.0rc1/meson-0.63.0rc1.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.63.0.rc2/meson-0.63.0.rc2.tar.gz"
       },
       "dependencies": [
         "python"

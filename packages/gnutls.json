@@ -27,7 +27,9 @@
     "--without-idn",
     "--without-tpm2",
     "--without-brotli",
-    "--without-zstd"
+    "--without-zstd",
+    "--disable-nls",
+    "--disable-libdane"
   ],
   "env": {},
   "env_darwin": {

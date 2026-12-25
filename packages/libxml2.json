@@ -18,7 +18,8 @@
   "build_system": "autotools",
   "configure_args": [
     "--with-zlib",
-    "--without-python"
+    "--without-python",
+    "--without-lzma"
   ],
   "env": {}
 }

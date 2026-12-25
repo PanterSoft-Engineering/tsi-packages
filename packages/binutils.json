@@ -28,10 +28,14 @@
     "--enable-plugins",
     "--enable-shared",
     "--with-system-zlib",
-    "--disable-nls"
+    "--disable-nls",
+    "--without-zstd",
+    "--without-msgpack",
+    "--without-debuginfod"
   ],
   "env": {
-    "ZLIB_NO_FDOPEN_WRAPPER": "1"
+    "ZLIB_NO_FDOPEN_WRAPPER": "1",
+    "ac_cv_lib_lex": "none needed"
   },
   "configure_args_darwin": [
     "--disable-werror",
@@ -41,6 +45,9 @@
     "--disable-gold",
     "--disable-ld",
     "--disable-gprofng",
-    "--disable-nls"
+    "--disable-nls",
+    "--without-zstd",
+    "--without-msgpack",
+    "--without-debuginfod"
   ]
 }

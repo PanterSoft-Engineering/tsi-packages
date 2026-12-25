@@ -17,7 +17,8 @@
   ],
   "build_system": "autotools",
   "configure_args": [
-    "--without-python"
+    "--without-python",
+    "--without-crypto"
   ],
   "env": {}
 }

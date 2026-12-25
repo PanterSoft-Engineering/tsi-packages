@@ -11,7 +11,8 @@
     "openssl",
     "zlib",
     "readline",
-    "libyaml"
+    "libyaml",
+    "libffi"
   ],
   "build_dependencies": [
     "make",
@@ -20,7 +21,8 @@
   "build_system": "autotools",
   "configure_args": [
     "--enable-shared",
-    "--with-openssl-dir=$TSI_INSTALL_DIR"
+    "--with-openssl-dir=$TSI_INSTALL_DIR",
+    "--without-gmp"
   ],
   "env": {}
 }

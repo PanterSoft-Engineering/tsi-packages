@@ -18,7 +18,8 @@
     "--enable-runtime=libidn2",
     "--enable-builtin",
     "--disable-gtk-doc",
-    "--disable-man"
+    "--disable-man",
+    "--disable-nls"
   ],
   "env": {},
   "env_darwin": {

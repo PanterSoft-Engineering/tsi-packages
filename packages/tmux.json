@@ -20,7 +20,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -43,7 +44,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -66,7 +68,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -88,7 +91,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -110,7 +114,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -132,7 +137,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -154,7 +160,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -176,7 +183,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -198,7 +206,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -220,7 +229,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -242,7 +252,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -264,7 +275,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -286,7 +298,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -308,7 +321,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -330,7 +344,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -352,7 +367,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -374,7 +390,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -396,7 +413,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -418,7 +436,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -440,7 +459,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -462,7 +482,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -484,7 +505,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -506,7 +528,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -528,7 +551,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -550,7 +574,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -572,7 +597,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -594,7 +620,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -616,7 +643,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -638,7 +666,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -660,7 +689,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -682,7 +712,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -704,7 +735,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -726,7 +758,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -748,7 +781,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -770,7 +804,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -792,7 +827,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -814,7 +850,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -836,7 +873,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -858,7 +896,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -880,7 +919,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     },
@@ -902,7 +942,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-utf8proc"
+        "--disable-utf8proc",
+        "--disable-jemalloc"
       ],
       "env": {}
     }

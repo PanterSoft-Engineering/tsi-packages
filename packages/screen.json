@@ -12,7 +12,8 @@
     "sha256": "26cef3e3c42571c0d484ad6faf110c5c15091fbf872b06fa7aa4766c7405ac69"
   },
   "dependencies": [
-    "ncurses"
+    "ncurses",
+    "libxcrypt"
   ],
   "build_dependencies": [],
   "build_system": "autotools",

@@ -3901,28 +3901,6 @@
       "env": {}
     },
     {
-      "version": "3.7.0-rc.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-3.7.0-rc.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
       "version": "3.7.0rc2",
       "description": "Protocol Buffers data serialization",
       "source": {
@@ -3950,6 +3928,28 @@
       "source": {
         "type": "tarball",
         "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0rc1/protobuf-3.7.0rc1.tar.gz"
+      },
+      "dependencies": [
+        "zlib"
+      ],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-Dprotobuf_BUILD_TESTS=OFF"
+      ],
+      "env": {}
+    },
+    {
+      "version": "3.7.0-rc.3",
+      "description": "Protocol Buffers data serialization",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-3.7.0-rc.3.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -4297,50 +4297,6 @@
       "env": {}
     },
     {
-      "version": "3.0.0-beta-2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-beta-2/protobuf-3.0.0-beta-2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0-beta-1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-beta-1/protobuf-3.0.0-beta-1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
       "version": "3.0.0-alpha-3",
       "description": "Protocol Buffers data serialization",
       "source": {
@@ -4363,11 +4319,55 @@
       "env": {}
     },
     {
+      "version": "3.0.0-beta-2",
+      "description": "Protocol Buffers data serialization",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-beta-2/protobuf-3.0.0-beta-2.tar.gz"
+      },
+      "dependencies": [
+        "zlib"
+      ],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-Dprotobuf_BUILD_TESTS=OFF"
+      ],
+      "env": {}
+    },
+    {
       "version": "3.0.0-alpha-2",
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
         "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-alpha-2/protobuf-3.0.0-alpha-2.tar.gz"
+      },
+      "dependencies": [
+        "zlib"
+      ],
+      "build_dependencies": [
+        "cmake",
+        "make",
+        "coreutils"
+      ],
+      "build_system": "cmake",
+      "cmake_args": [
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-Dprotobuf_BUILD_TESTS=OFF"
+      ],
+      "env": {}
+    },
+    {
+      "version": "3.0.0-beta-1",
+      "description": "Protocol Buffers data serialization",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-beta-1/protobuf-3.0.0-beta-1.tar.gz"
       },
       "dependencies": [
         "zlib"

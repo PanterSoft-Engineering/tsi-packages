@@ -10,7 +10,8 @@
   "dependencies": [
     "zlib",
     "snappy",
-    "jansson"
+    "jansson",
+    "xz"
   ],
   "build_dependencies": [
     "cmake",

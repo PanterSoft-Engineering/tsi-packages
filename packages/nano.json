@@ -22,7 +22,8 @@
       ],
       "build_system": "autotools",
       "configure_args": [
-        "--disable-nls"
+        "--disable-nls",
+        "--disable-libmagic"
       ],
       "env": {}
     }

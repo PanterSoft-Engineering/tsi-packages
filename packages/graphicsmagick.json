@@ -15,7 +15,8 @@
     "freetype",
     "zlib",
     "xz",
-    "bzip2"
+    "bzip2",
+    "libxml2"
   ],
   "build_dependencies": [
     "pkg-config"
@@ -30,7 +31,12 @@
     "--without-gslib",
     "--without-wmf",
     "--without-jxl",
-    "--without-heif"
+    "--without-heif",
+    "--without-jp2",
+    "--without-libzip",
+    "--without-jbig",
+    "--without-lcms2",
+    "--without-zstd"
   ],
   "env": {}
 }

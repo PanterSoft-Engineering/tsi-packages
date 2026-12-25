@@ -10,7 +10,8 @@
   "dependencies": [
     "openssl",
     "cjson",
-    "sqlite"
+    "sqlite",
+    "argon2"
   ],
   "build_dependencies": [
     "cmake",

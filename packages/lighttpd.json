@@ -10,7 +10,8 @@
   "dependencies": [
     "pcre2",
     "zlib",
-    "openssl"
+    "openssl",
+    "libxcrypt"
   ],
   "build_dependencies": [
     "cmake",

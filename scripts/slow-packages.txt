@@ -21,3 +21,4 @@ mariadb
 ros2
 emacs
 node
+fish

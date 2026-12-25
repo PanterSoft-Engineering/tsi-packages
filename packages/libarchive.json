@@ -29,7 +29,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -61,7 +64,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -93,7 +99,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -125,7 +134,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -156,7 +168,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -187,7 +202,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -218,7 +236,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -249,7 +270,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -280,7 +304,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -311,7 +338,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -342,7 +372,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -373,7 +406,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -404,7 +440,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -435,7 +474,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -466,7 +508,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -497,7 +542,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -528,7 +576,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -559,7 +610,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -590,7 +644,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -621,7 +678,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -652,7 +712,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -683,7 +746,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -714,7 +780,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -745,7 +814,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -776,7 +848,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -807,7 +882,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -838,7 +916,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -869,7 +950,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -900,7 +984,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -931,7 +1018,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -962,7 +1052,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -993,7 +1086,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     },
@@ -1024,7 +1120,10 @@
         "--with-lzma",
         "--with-zstd",
         "--with-lz4",
-        "--with-openssl"
+        "--with-openssl",
+        "--without-xml2",
+        "--without-expat",
+        "--without-libb2"
       ],
       "env": {}
     }

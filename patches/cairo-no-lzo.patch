@@ -1,0 +1,14 @@
+cairo uses lzo whenever it finds it and has no option to turn that off. Only the script interpreter's compressed
+images use it, so it is left out instead of depending on what else is installed.
+
+--- a/meson.build
++++ b/meson.build
+@@ -195,7 +195,7 @@
+   endif
+ endif
+ 
+-lzo_dep = dependency('lzo2', required: false)
++lzo_dep = dependency('', required: false)
+ if lzo_dep.found()
+   conf.set('HAVE_LZO', 1)
+ endif

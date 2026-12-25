@@ -11,7 +11,8 @@
       },
       "dependencies": [
         "imath",
-        "libdeflate"
+        "libdeflate",
+        "zstd"
       ],
       "build_dependencies": [
         "cmake",
@@ -40,7 +41,8 @@
       },
       "dependencies": [
         "imath",
-        "libdeflate"
+        "libdeflate",
+        "zstd"
       ],
       "build_dependencies": [
         "cmake",
@@ -69,7 +71,8 @@
       },
       "dependencies": [
         "imath",
-        "libdeflate"
+        "libdeflate",
+        "zstd"
       ],
       "build_dependencies": [
         "cmake",
@@ -98,7 +101,8 @@
       },
       "dependencies": [
         "imath",
-        "libdeflate"
+        "libdeflate",
+        "zstd"
       ],
       "build_dependencies": [
         "cmake",

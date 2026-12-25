@@ -26,7 +26,10 @@ import re
 import sys
 from pathlib import Path
 
-PRERELEASE = re.compile(r"(rc|alpha|beta|pre)", re.I)
+PRERELEASE = re.compile(r"(rc|alpha|beta|pre|dev)", re.I)
+# Words of their own mark a pre-release ("-preview1", "-SNAPSHOT") unless they say
+# the opposite. TSI orders versions by the same rule (src/core/registry.rs).
+AFTER_RELEASE = {"final", "ga", "p", "patch", "pl", "post", "r", "release", "sp", "stable"}
 
 
 def version_key(version):
@@ -38,11 +41,14 @@ def version_key(version):
     """
     chunks = []
     for token in re.split(r"[.\-_+]", str(version)):
+        # "2.1.0b1" is a beta; "3.6b" is a release after 3.6.
+        token = re.sub(r"(?<=\d)[ab](?=\d)", lambda m: {"a": "alpha", "b": "beta"}[m[0]], token)
         for chunk in re.findall(r"\d+|\D+", token):
             if chunk.isdigit():
                 chunks.append((1, int(chunk), ""))
             else:
-                chunks.append((0, 0, chunk.lower()))
+                word = token.startswith(chunk) and chunk.lower() not in AFTER_RELEASE
+                chunks.append((0, 0, "pre" if word else chunk.lower()))
 
     base, tail, seen_marker = [], [], False
     for kind, num, text in chunks:

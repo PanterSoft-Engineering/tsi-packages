@@ -9,7 +9,8 @@
   },
   "dependencies": [
     "openssl",
-    "zlib"
+    "zlib",
+    "libxcrypt"
   ],
   "build_dependencies": [],
   "build_system": "autotools",
@@ -20,5 +21,8 @@
     "--with-privsep-path=$TSI_INSTALL_DIR/var/empty",
     "--with-pid-dir=$TSI_INSTALL_DIR/var/run"
   ],
-  "env": {}
+  "env": {},
+  "patches": [
+    "openssh-darwin-sandbox.patch"
+  ]
 }

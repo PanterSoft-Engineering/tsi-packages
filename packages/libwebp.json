@@ -17,6 +17,11 @@
     "coreutils"
   ],
   "build_system": "autotools",
-  "configure_args": [],
+  "configure_args": [
+    "--disable-tiff",
+    "--disable-gif",
+    "--disable-gl",
+    "--disable-sdl"
+  ],
   "env": {}
 }

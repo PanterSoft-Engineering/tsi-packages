@@ -22,7 +22,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -47,7 +56,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -71,7 +89,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -95,7 +122,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -119,7 +155,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -143,7 +188,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -167,7 +221,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -191,7 +254,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -215,7 +287,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -239,7 +320,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -263,7 +353,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -287,7 +386,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -311,7 +419,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -335,7 +452,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -359,7 +485,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -383,7 +518,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -407,7 +551,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -431,7 +584,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -455,7 +617,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -479,7 +650,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -503,7 +683,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -527,7 +716,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -551,7 +749,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     },
@@ -575,7 +782,16 @@
       "build_system": "autotools",
       "configure_args": [
         "--with-openssl",
-        "--with-libxml2"
+        "--with-libxml2",
+        "--without-gnutls",
+        "--without-libnettle",
+        "--without-libgmp",
+        "--without-libgcrypt",
+        "--without-sqlite3",
+        "--without-libexpat",
+        "--without-libcares",
+        "--without-libssh2",
+        "--disable-nls"
       ],
       "env": {}
     }
