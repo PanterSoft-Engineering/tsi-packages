@@ -39,7 +39,8 @@
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
         "-DROCKSDB_BUILD_SHARED=OFF",
-        "-DFAIL_ON_WARNINGS=OFF"
+        "-DFAIL_ON_WARNINGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -81,7 +82,8 @@
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
         "-DROCKSDB_BUILD_SHARED=OFF",
-        "-DFAIL_ON_WARNINGS=OFF"
+        "-DFAIL_ON_WARNINGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -122,7 +124,8 @@
         "-DWITH_ZLIB=ON",
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
-        "-DROCKSDB_BUILD_SHARED=OFF"
+        "-DROCKSDB_BUILD_SHARED=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -163,7 +166,8 @@
         "-DWITH_ZLIB=ON",
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
-        "-DROCKSDB_BUILD_SHARED=OFF"
+        "-DROCKSDB_BUILD_SHARED=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -191,7 +195,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -219,7 +224,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -247,7 +253,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -275,7 +282,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -303,7 +311,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -331,7 +340,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -359,7 +369,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -387,7 +398,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -415,7 +427,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -443,7 +456,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -471,7 +485,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -499,7 +514,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -527,7 +543,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -555,7 +572,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -583,7 +601,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -611,7 +630,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -639,7 +659,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -667,7 +688,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -695,7 +717,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -723,7 +746,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -751,7 +775,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -779,7 +804,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -807,7 +833,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -835,7 +862,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -863,7 +891,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -891,7 +920,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -919,7 +949,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -947,7 +978,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -975,7 +1007,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1003,7 +1036,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1031,7 +1065,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1059,7 +1094,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1087,7 +1123,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1115,7 +1152,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1143,7 +1181,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1171,7 +1210,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1199,7 +1239,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1227,7 +1268,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1255,7 +1297,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1283,7 +1326,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1311,7 +1355,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1339,7 +1384,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1367,7 +1413,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1395,7 +1442,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1423,7 +1471,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1451,7 +1500,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1479,7 +1529,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1507,7 +1558,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1535,7 +1587,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1563,7 +1616,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1591,7 +1645,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1619,7 +1674,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1647,7 +1703,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1675,7 +1732,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1703,7 +1761,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1731,7 +1790,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1759,7 +1819,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1787,7 +1848,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1815,7 +1877,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1843,7 +1906,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1871,7 +1935,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1899,7 +1964,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1927,7 +1993,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1955,7 +2022,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1983,7 +2051,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2011,7 +2080,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2039,7 +2109,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2067,7 +2138,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2095,7 +2167,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2123,7 +2196,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2151,7 +2225,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2179,7 +2254,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2207,7 +2283,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2235,7 +2312,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2263,7 +2341,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2291,7 +2370,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2319,7 +2399,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2347,7 +2428,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2375,7 +2457,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2403,7 +2486,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2431,7 +2515,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2459,7 +2544,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2487,7 +2573,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2515,7 +2602,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2543,7 +2631,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2571,7 +2660,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2599,7 +2689,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2627,7 +2718,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2655,7 +2747,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2683,7 +2776,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2711,7 +2805,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2739,7 +2834,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2767,7 +2863,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2795,7 +2892,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2823,7 +2921,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2851,7 +2950,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2879,7 +2979,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2907,7 +3008,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2935,7 +3037,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2963,7 +3066,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2991,7 +3095,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3019,7 +3124,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3047,7 +3153,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3075,7 +3182,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3103,7 +3211,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3131,7 +3240,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3159,7 +3269,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3187,7 +3298,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3215,7 +3327,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3243,7 +3356,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3271,7 +3385,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3299,7 +3414,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3327,7 +3443,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3355,7 +3472,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3383,7 +3501,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3411,7 +3530,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3439,7 +3559,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3467,7 +3588,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3495,7 +3617,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3523,7 +3646,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3551,7 +3675,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3579,7 +3704,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3607,7 +3733,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3635,7 +3762,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3663,7 +3791,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3691,7 +3820,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3719,7 +3849,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3747,7 +3878,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3775,7 +3907,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3803,7 +3936,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3831,7 +3965,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3859,7 +3994,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3887,7 +4023,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3915,7 +4052,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3943,7 +4081,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3971,7 +4110,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3999,7 +4139,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4027,7 +4168,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4055,7 +4197,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4083,7 +4226,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4111,7 +4255,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4139,7 +4284,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4167,7 +4313,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4195,7 +4342,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4223,7 +4371,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4251,7 +4400,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4279,7 +4429,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4307,7 +4458,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4335,7 +4487,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4363,7 +4516,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4391,7 +4545,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4419,7 +4574,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4447,7 +4603,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4475,7 +4632,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4503,7 +4661,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4531,7 +4690,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4559,7 +4719,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4587,7 +4748,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4615,7 +4777,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4643,7 +4806,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4671,7 +4835,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4699,7 +4864,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4727,7 +4893,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4755,7 +4922,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4783,7 +4951,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4811,7 +4980,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4839,7 +5009,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4867,7 +5038,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4895,7 +5067,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4923,7 +5096,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4951,7 +5125,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4979,7 +5154,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5007,7 +5183,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5035,7 +5212,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5063,7 +5241,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5091,7 +5270,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5119,7 +5299,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5147,7 +5328,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5175,7 +5357,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     }
