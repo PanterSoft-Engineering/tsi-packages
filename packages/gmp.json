@@ -20,5 +20,8 @@
   "configure_args": [],
   "env": {
     "CFLAGS": "-O2 -g -std=gnu17"
-  }
+  },
+  "configure_args_x86_64": [
+    "--enable-fat"
+  ]
 }
