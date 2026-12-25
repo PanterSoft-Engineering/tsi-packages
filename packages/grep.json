@@ -11,7 +11,9 @@
     ],
     "sha256": "1db2aedde89d0dea42b16d9528f894c8d15dae4e190b59aecc78f5a951276eab"
   },
-  "dependencies": [],
+  "dependencies": [
+    "pcre2"
+  ],
   "build_dependencies": [
     "coreutils"
   ],

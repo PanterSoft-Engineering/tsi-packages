@@ -15,7 +15,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -32,7 +34,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -49,7 +53,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -65,7 +71,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -81,7 +89,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -97,7 +107,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -113,7 +125,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     }
   ]

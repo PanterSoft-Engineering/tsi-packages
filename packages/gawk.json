@@ -19,7 +19,8 @@
   ],
   "build_system": "autotools",
   "configure_args": [
-    "--disable-nls"
+    "--disable-nls",
+    "--disable-mpfr"
   ],
   "env": {
     "CPPFLAGS": "-I$TSI_INSTALL_DIR/include"

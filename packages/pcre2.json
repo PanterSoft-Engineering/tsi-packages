@@ -12,11 +12,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -38,11 +34,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -64,11 +56,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -90,11 +78,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -115,11 +99,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -140,11 +120,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -165,11 +141,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -190,11 +162,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -215,11 +183,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -240,11 +204,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -265,11 +225,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -290,11 +246,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -315,11 +267,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -340,11 +288,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -365,11 +309,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -390,11 +330,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -415,11 +351,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -440,11 +372,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -465,11 +393,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -490,11 +414,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -515,11 +435,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -540,11 +456,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -565,11 +477,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -590,11 +498,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -615,11 +519,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -640,11 +540,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -665,11 +561,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [

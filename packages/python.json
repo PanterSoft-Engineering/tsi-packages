@@ -16,7 +16,9 @@
     "bzip2",
     "xz",
     "readline",
-    "ncurses"
+    "ncurses",
+    "libb2",
+    "libxcrypt"
   ],
   "build_dependencies": [
     "make",
@@ -26,11 +28,14 @@
   "configure_args": [
     "--enable-optimizations",
     "--with-openssl=$TSI_INSTALL_DIR",
-    "--enable-shared"
+    "--enable-shared",
+    "py_cv_module__gdbm=n/a",
+    "py_cv_module__dbm=n/a"
   ],
   "configure_args_darwin": [
     "--with-openssl=$TSI_INSTALL_DIR",
-    "--enable-shared"
+    "--enable-shared",
+    "py_cv_module__gdbm=n/a"
   ],
   "env": {},
   "env_darwin": {

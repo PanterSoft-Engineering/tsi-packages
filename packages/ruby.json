@@ -12,7 +12,8 @@
     "zlib",
     "readline",
     "libyaml",
-    "libffi"
+    "libffi",
+    "libxcrypt"
   ],
   "build_dependencies": [
     "make",
