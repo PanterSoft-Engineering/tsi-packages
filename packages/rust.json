@@ -18,5 +18,7 @@
     "./x.py build",
     "./x.py install"
   ],
-  "env": {}
+  "env": {
+    "CXXFLAGS": "-include cstdint"
+  }
 }

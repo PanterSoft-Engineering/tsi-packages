@@ -52,6 +52,12 @@ def main():
     assert new["source"]["url"] == (
         "https://github.com/libexpat/libexpat/releases/download/R_2_8_5/expat-2.8.5.tar.xz"), new
 
+    # Mirrors move with the version. One without it would serve the old archive.
+    mirrored = {"version": "1.35", "source": {"type": "tarball", "url": "https://a/tar/tar-1.35.tar.gz",
+                "mirrors": ["https://b/tar/tar-1.35.tar.gz", "https://c/tar/latest.tar.gz"], "sha256": "ab" * 32}}
+    new = dv.generate_version_definition(mirrored, "1.36")
+    assert new["source"]["mirrors"] == ["https://b/tar/tar-1.36.tar.gz"], new
+
     # End to end on a file: one version added, file stays newest-first.
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "pkg.json"

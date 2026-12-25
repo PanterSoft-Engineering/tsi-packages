@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/screen/screen-4.9.1.tar.gz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/screen/screen-4.9.1.tar.gz",
+      "https://ftpmirror.gnu.org/gnu/screen/screen-4.9.1.tar.gz"
+    ],
     "sha256": "26cef3e3c42571c0d484ad6faf110c5c15091fbf872b06fa7aa4766c7405ac69"
   },
   "dependencies": [

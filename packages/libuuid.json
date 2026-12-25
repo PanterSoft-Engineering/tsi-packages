@@ -16,5 +16,8 @@
   "configure_args": [],
   "env": {
     "CFLAGS": "-O2 -g -include sys/file.h"
-  }
+  },
+  "patches": [
+    "libuuid-macos-uuid-string.patch"
+  ]
 }

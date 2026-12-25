@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/wget/wget-1.21.4.tar.gz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/wget/wget-1.21.4.tar.gz",
+      "https://ftpmirror.gnu.org/gnu/wget/wget-1.21.4.tar.gz"
+    ],
     "sha256": "81542f5cefb8faacc39bbbc6c82ded80e3e4a88505ae72ea51df27525bcde04c"
   },
   "dependencies": [

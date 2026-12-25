@@ -17,7 +17,9 @@
     "python",
     "coreutils",
     "python-setuptools",
-    "python-packaging"
+    "python-packaging",
+    "bison",
+    "flex"
   ],
   "build_system": "meson",
   "configure_args": [],

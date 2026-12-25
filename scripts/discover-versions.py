@@ -332,6 +332,21 @@ def generate_version_definition(base_version: Dict, new_version: str) -> Dict:
                         new_def['source']['url'] = re.sub(pattern, replacement, url)
                         break
 
+        # Mirrors hold the same file under the same version. One that does not
+        # spell the version cannot be rewritten and would serve the old archive.
+        mirrors = []
+        for mirror in new_def['source'].get('mirrors') or []:
+            updated = mirror
+            for old, new in spellings:
+                if old:
+                    updated = updated.replace(old, new)
+            if updated != mirror:
+                mirrors.append(updated)
+        if mirrors:
+            new_def['source']['mirrors'] = mirrors
+        else:
+            new_def['source'].pop('mirrors', None)
+
     # Update git tag if present
     if 'source' in new_def and new_def['source'].get('type') == 'git':
         if 'tag' in new_def['source']:

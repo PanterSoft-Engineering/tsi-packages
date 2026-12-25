@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/cflow/cflow-1.7.tar.xz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/cflow/cflow-1.7.tar.xz",
+      "https://ftpmirror.gnu.org/gnu/cflow/cflow-1.7.tar.xz"
+    ],
     "sha256": "9e278b10ea420a1ab7ecccd8335fc31fb1921e91ab99d77e33df0729e19dca3b"
   },
   "dependencies": [],

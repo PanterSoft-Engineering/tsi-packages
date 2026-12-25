@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/gawk/gawk-5.4.2.tar.xz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/gawk/gawk-5.4.2.tar.xz",
+      "https://ftpmirror.gnu.org/gnu/gawk/gawk-5.4.2.tar.xz"
+    ],
     "sha256": "b95e4909533b5f988c6b5e5539b3b3ddf76e7d7df02ca2e5b5b7d6f62db78e6a"
   },
   "dependencies": [

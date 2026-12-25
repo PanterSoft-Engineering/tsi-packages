@@ -1,0 +1,15 @@
+--- a/uuid.h
++++ b/uuid.h
+@@ -44,3 +44,12 @@
+ typedef unsigned char uuid_t[16];
+ 
++/* macOS system headers include <uuid/uuid.h> and expect Apple's
++ * uuid_string_t, also when this copy is found before Apple's. */
++#ifdef __APPLE__
++#ifndef _UUID_STRING_T
++#define _UUID_STRING_T
++typedef __darwin_uuid_string_t uuid_string_t;
++#endif
++#endif
++
+ /* UUID Variant definitions */
