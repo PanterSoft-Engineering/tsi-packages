@@ -13,7 +13,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -29,7 +32,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -44,7 +50,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -59,7 +68,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -74,7 +86,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -89,7 +104,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -104,7 +122,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -119,7 +140,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -134,7 +158,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -149,7 +176,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -164,7 +194,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -179,7 +212,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -194,7 +230,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -209,7 +248,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -224,7 +266,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -239,7 +284,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -254,7 +302,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -269,7 +320,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -284,7 +338,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -299,7 +356,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -314,7 +374,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -329,7 +392,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -344,7 +410,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -359,7 +428,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -374,7 +446,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -389,7 +464,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -404,7 +482,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -419,7 +500,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -434,7 +518,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -449,7 +536,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -464,7 +554,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -479,7 +572,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -494,7 +590,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -509,7 +608,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -524,7 +626,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -539,7 +644,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -554,7 +662,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -569,7 +680,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -584,7 +698,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -599,7 +716,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -614,7 +734,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -629,7 +752,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -644,7 +770,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -659,7 +788,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -674,7 +806,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -689,7 +824,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -704,7 +842,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -719,7 +860,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -734,7 +878,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -749,7 +896,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -764,7 +914,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -779,7 +932,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -794,7 +950,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -809,7 +968,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -824,7 +986,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -839,7 +1004,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -854,7 +1022,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -869,7 +1040,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -884,7 +1058,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -899,7 +1076,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -914,7 +1094,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -929,7 +1112,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -944,7 +1130,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -959,7 +1148,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -974,7 +1166,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -989,7 +1184,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     },
@@ -1004,7 +1202,10 @@
       "build_dependencies": [],
       "build_system": "make",
       "make_args": [
-        "PREFIX=$TSI_INSTALL_DIR"
+        "PREFIX=$TSI_INSTALL_DIR",
+        "HAVE_ZLIB=0",
+        "HAVE_LZMA=0",
+        "HAVE_LZ4=0"
       ],
       "env": {}
     }

@@ -21,7 +21,8 @@
   ],
   "build_system": "autotools",
   "configure_args": [
-    "--disable-nls"
+    "--disable-nls",
+    "ac_cv_libtextstyle=no"
   ],
   "env": {}
 }
