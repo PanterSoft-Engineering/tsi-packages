@@ -35,6 +35,8 @@
   "env": {},
   "env_darwin": {
     "ac_cv_func_uuid_generate_time_safe": "no",
-    "ac_cv_lib_uuid_uuid_generate_time_safe": "no"
+    "ac_cv_lib_uuid_uuid_generate_time_safe": "no",
+    "ac_cv_header_libintl_h": "no",
+    "ac_cv_lib_intl_textdomain": "no"
   }
 }

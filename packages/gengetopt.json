@@ -16,5 +16,8 @@
     "texinfo"
   ],
   "build_system": "autotools",
-  "env": {}
+  "env": {},
+  "configure_args": [
+    "--disable-nls"
+  ]
 }

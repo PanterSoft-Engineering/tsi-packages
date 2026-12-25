@@ -29,7 +29,8 @@
   "configure_args": [
     "--with-ssl=openssl",
     "--with-zlib",
-    "--with-pcre"
+    "--with-pcre",
+    "--disable-nls"
   ],
   "env": {}
 }

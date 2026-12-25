@@ -17,7 +17,9 @@
     "make"
   ],
   "build_system": "autotools",
-  "configure_args": [],
+  "configure_args": [
+    "--disable-nls"
+  ],
   "env": {
     "FORCE_UNSAFE_CONFIGURE": "1"
   },

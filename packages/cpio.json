@@ -14,7 +14,9 @@
   "dependencies": [],
   "build_dependencies": [],
   "build_system": "autotools",
-  "configure_args": [],
+  "configure_args": [
+    "--disable-nls"
+  ],
   "env": {
     "CFLAGS": "-O2 -g -std=gnu17"
   }

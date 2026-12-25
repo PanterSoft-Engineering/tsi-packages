@@ -19,7 +19,8 @@
   "build_system": "autotools",
   "configure_args": [
     "--without-readline",
-    "--disable-tools"
+    "--disable-tools",
+    "--disable-nls"
   ],
   "env": {}
 }

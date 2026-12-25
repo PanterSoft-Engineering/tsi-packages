@@ -27,7 +27,8 @@
     "--enable-ld=default",
     "--enable-plugins",
     "--enable-shared",
-    "--with-system-zlib"
+    "--with-system-zlib",
+    "--disable-nls"
   ],
   "env": {
     "ZLIB_NO_FDOPEN_WRAPPER": "1"
@@ -39,6 +40,7 @@
     "--program-prefix=g",
     "--disable-gold",
     "--disable-ld",
-    "--disable-gprofng"
+    "--disable-gprofng",
+    "--disable-nls"
   ]
 }

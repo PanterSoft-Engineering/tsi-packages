@@ -12,7 +12,9 @@
     "sha256": "34ff698c870c87e6e47a838eeaaae729fa73349139fc8db12211d2a22b78af6b"
   },
   "dependencies": [],
-  "build_dependencies": [],
+  "build_dependencies": [
+    "texinfo"
+  ],
   "build_system": "autotools",
   "configure_args": [
     "--disable-nls"
