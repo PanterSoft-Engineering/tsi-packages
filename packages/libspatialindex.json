@@ -27,7 +27,7 @@
       "description": "C++ spatial indexing library: R*-tree, MVR-tree and TPR-tree",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libspatialindex/libspatialindex/releases/download/2.1.0b1/spatialindex-src-2.1.0b1.tar.bz2"
+        "url": "https://github.com/libspatialindex/libspatialindex/archive/refs/tags/2.1.0b1.tar.gz"
       },
       "dependencies": [],
       "build_dependencies": [

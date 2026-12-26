@@ -1064,7 +1064,7 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.3.1/libarchive-3.3.1.tar.gz"
+        "url": "https://www.libarchive.org/downloads/libarchive-3.3.1.tar.gz"
       },
       "dependencies": [
         "zlib",
@@ -1098,7 +1098,7 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.3.0/libarchive-3.3.0.tar.gz"
+        "url": "https://www.libarchive.org/downloads/libarchive-3.3.0.tar.gz"
       },
       "dependencies": [
         "zlib",

@@ -493,7 +493,7 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.8-esr/libjpeg-turbo-2.0.8-esr.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/archive/refs/tags/2.0.8-esr.tar.gz"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -514,7 +514,7 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.7-esr/libjpeg-turbo-2.0.7-esr.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/archive/refs/tags/2.0.7-esr.tar.gz"
       },
       "dependencies": [],
       "build_dependencies": [

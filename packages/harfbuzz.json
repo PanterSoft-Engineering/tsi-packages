@@ -2247,7 +2247,7 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.0/harfbuzz-2.7.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/archive/refs/tags/2.7.0.tar.gz"
       },
       "dependencies": [
         "freetype",

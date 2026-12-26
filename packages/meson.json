@@ -1549,7 +1549,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.63.0.rc2/meson-0.63.0.rc2.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.63.0.rc2/meson-0.63.0rc2.tar.gz"
       },
       "dependencies": [
         "python"
@@ -1945,7 +1945,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.60.0.rc1/meson-0.60.0.rc1.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.60.0.rc1/meson-0.60.0rc1.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2077,7 +2077,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.59.0.rc2/meson-0.59.0.rc2.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.59.0.rc2/meson-0.59.0rc2.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2099,7 +2099,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.59.0.rc1/meson-0.59.0.rc1.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.59.0.rc1/meson-0.59.0rc1.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2187,7 +2187,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.58.0.rc1/meson-0.58.0.rc1.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.58.0.rc1/meson-0.58.0rc1.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2275,7 +2275,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.57.0.rc1/meson-0.57.0.rc1.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.57.0.rc1/meson-0.57.0rc1.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2363,7 +2363,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.56.0.rc2/meson-0.56.0.rc2.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.56.0.rc2/meson-0.56.0rc2.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2385,7 +2385,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.56.0.rc1/meson-0.56.0.rc1.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.56.0.rc1/meson-0.56.0rc1.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2495,7 +2495,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.55.0.rc2/meson-0.55.0.rc2.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.55.0.rc2/meson-0.55.0rc2.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2517,7 +2517,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.55.0.rc1/meson-0.55.0.rc1.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.55.0.rc1/meson-0.55.0rc1.tar.gz"
       },
       "dependencies": [
         "python"
@@ -2627,7 +2627,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.54.0.rc1/meson-0.54.0.rc1.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/releases/download/0.54.0.rc1/meson-0.54.0rc1.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3661,7 +3661,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.30.0/meson-0.30.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.30.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3705,7 +3705,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.28.0/meson-0.28.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.28.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3727,7 +3727,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.27.0/meson-0.27.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.27.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3749,7 +3749,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.26.0/meson-0.26.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.26.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3771,7 +3771,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.25.0/meson-0.25.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.25.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3793,7 +3793,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.24.0/meson-0.24.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.24.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3815,7 +3815,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.23.0/meson-0.23.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.23.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3837,7 +3837,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.22.0/meson-0.22.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.22.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3859,7 +3859,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.21.0/meson-0.21.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.21.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3881,7 +3881,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.20.0/meson-0.20.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.20.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3903,7 +3903,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.19.0/meson-0.19.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.19.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3925,7 +3925,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.18.0/meson-0.18.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.18.0.tar.gz"
       },
       "dependencies": [
         "python"
@@ -3947,7 +3947,7 @@
       "description": "Build system",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/mesonbuild/meson/releases/download/0.17.0/meson-0.17.0.tar.gz"
+        "url": "https://github.com/mesonbuild/meson/archive/refs/tags/0.17.0.tar.gz"
       },
       "dependencies": [
         "python"

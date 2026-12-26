@@ -1881,7 +1881,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.0-rc2/protobuf-22.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v22.0-rc2.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -1903,7 +1903,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.0-rc1/protobuf-22.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v22.0-rc1.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -1925,7 +1925,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.12/protobuf-21.12.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.12/protobuf-cpp-3.21.12.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -1947,7 +1947,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.11/protobuf-21.11.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.11/protobuf-all-21.11.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -1969,7 +1969,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.10/protobuf-21.10.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.10/protobuf-cpp-3.21.10.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -1991,7 +1991,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.9/protobuf-21.9.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.9/protobuf-cpp-3.21.9.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2013,7 +2013,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.8/protobuf-21.8.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.8/protobuf-cpp-3.21.8.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2035,7 +2035,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.7/protobuf-21.7.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.7/protobuf-cpp-3.21.7.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2057,7 +2057,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.6/protobuf-21.6.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.6/protobuf-cpp-3.21.6.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2079,7 +2079,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.5/protobuf-21.5.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.5/protobuf-cpp-3.21.5.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2101,7 +2101,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.4/protobuf-21.4.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.4/protobuf-cpp-3.21.4.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2123,7 +2123,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.3/protobuf-21.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.3/protobuf-cpp-3.21.3.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2145,7 +2145,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.2/protobuf-21.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.2/protobuf-cpp-3.21.2.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2167,7 +2167,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.1/protobuf-21.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.1/protobuf-cpp-3.21.1.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2189,7 +2189,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0/protobuf-21.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0/protobuf-cpp-3.21.0.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2211,7 +2211,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0-rc2/protobuf-21.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v21.0-rc2.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2233,7 +2233,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0-rc1/protobuf-21.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0-rc1/protobuf-cpp-3.21.0-rc-1.tar.gz"
       },
       "dependencies": [
         "zlib"
@@ -2365,7 +2365,7 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0-rc2/protobuf-3.20.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v3.20.0-rc2.tar.gz"
       },
       "dependencies": [
         "zlib"

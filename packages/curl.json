@@ -3514,7 +3514,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.29.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.29.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3545,7 +3545,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.28.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.28.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3576,7 +3576,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.27.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.27.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3607,7 +3607,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.26.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.26.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3638,7 +3638,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.25.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.25.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3669,7 +3669,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.24.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.24.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3700,7 +3700,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.23.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.23.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3731,7 +3731,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.22.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.22.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3762,7 +3762,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.21.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.21.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3793,7 +3793,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.20.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.20.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3824,7 +3824,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.7.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.7.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3855,7 +3855,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.6.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.6.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3886,7 +3886,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.5.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.5.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3917,7 +3917,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.4.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.4.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3948,7 +3948,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.3.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.3.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -3979,7 +3979,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.2.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4010,7 +4010,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4041,7 +4041,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4072,7 +4072,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.18.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.18.2.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4103,7 +4103,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.18.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.18.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4134,7 +4134,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.18.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.18.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4165,7 +4165,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.17.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.17.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4196,7 +4196,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.17.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.17.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4227,7 +4227,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.4.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.4.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4258,7 +4258,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.3.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.3.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4289,7 +4289,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.2.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4320,7 +4320,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4351,7 +4351,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4382,7 +4382,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.15.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.15.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4413,7 +4413,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.14.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.14.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4444,7 +4444,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.13.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.13.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4475,7 +4475,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.12.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.12.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4506,7 +4506,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.11.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.11.2.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4537,7 +4537,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.11.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.11.0.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4568,7 +4568,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.10.8.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.10.8.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4599,7 +4599,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.10.4.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.10.4.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4630,7 +4630,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.10.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.10.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4661,7 +4661,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.9.8.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.9.8.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4692,7 +4692,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.8.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.8.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4723,7 +4723,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.7.3.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.7.3.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4754,7 +4754,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.7.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.7.2.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4785,7 +4785,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.7.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.7.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4816,7 +4816,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.6.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.6.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4847,7 +4847,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.5.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.5.2.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4878,7 +4878,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.5.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.5.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4909,7 +4909,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.4.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.4.2.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4940,7 +4940,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.4.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.4.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -4971,7 +4971,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.2.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.2.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -5002,7 +5002,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.1.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.1.1.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -5033,7 +5033,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-6.5.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-6.5.2.tar.gz"
       },
       "dependencies": [
         "openssl",
@@ -5064,7 +5064,7 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-6.3.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-6.3.1.tar.gz"
       },
       "dependencies": [
         "openssl",

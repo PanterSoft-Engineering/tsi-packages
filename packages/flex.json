@@ -99,7 +99,7 @@
       "description": "Fast Lexical Analyzer - lexical analyzer generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/westes/flex/releases/download/v2.6.0/flex-2.6.0.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/flex/flex-2.6.0.tar.gz"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -117,7 +117,7 @@
       "description": "Fast Lexical Analyzer - lexical analyzer generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/westes/flex/releases/download/v2.5.39/flex-2.5.39.tar.gz"
+        "url": "https://github.com/westes/flex/releases/download/flex-2.5.39/flex-2.5.39.tar.gz"
       },
       "dependencies": [],
       "build_dependencies": [

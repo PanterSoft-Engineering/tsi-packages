@@ -2699,7 +2699,7 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.6.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/refs/tags/v6.6.4.tar.gz"
       },
       "dependencies": [
         "snappy",

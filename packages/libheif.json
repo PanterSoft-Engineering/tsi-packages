@@ -955,7 +955,7 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.16.0/libheif-1.16.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/archive/refs/tags/v1.16.0.tar.gz"
       },
       "dependencies": [
         "libpng",
