@@ -22,8 +22,8 @@
       "build_system": "custom",
       "build_commands": [
         "./configure --prefix=$TSI_INSTALL_DIR --sysconfdir=$TSI_INSTALL_DIR/etc --disable-docs",
-        "./x.py build",
-        "./x.py install"
+        "OPENSSL_DIR=\"$CMAKE_PREFIX_PATH\" ./x.py build",
+        "OPENSSL_DIR=\"$CMAKE_PREFIX_PATH\" ./x.py install"
       ],
       "env": {
         "CXXFLAGS": "-include cstdint"
@@ -45,8 +45,8 @@
       "build_system": "custom",
       "build_commands": [
         "./configure --prefix=$TSI_INSTALL_DIR --sysconfdir=$TSI_INSTALL_DIR/etc --disable-docs",
-        "./x.py build",
-        "./x.py install"
+        "OPENSSL_DIR=\"$CMAKE_PREFIX_PATH\" ./x.py build",
+        "OPENSSL_DIR=\"$CMAKE_PREFIX_PATH\" ./x.py install"
       ],
       "env": {
         "CXXFLAGS": "-include cstdint"
