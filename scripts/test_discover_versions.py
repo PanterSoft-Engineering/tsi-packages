@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Self-check for discover-versions.py: python3 scripts/test_discover_versions.py"""
+import http.server
 import importlib.util
 import json
 import sys
 import tempfile
+import threading
 from pathlib import Path
 
 spec = importlib.util.spec_from_file_location(
@@ -13,7 +15,29 @@ dv = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(dv)
 
 
+def check_is_missing():
+    """Only a clear "no such file" counts; a server in trouble must not make versions disappear."""
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def do_HEAD(self):
+            self.send_response(int(self.path[1:]))
+            self.end_headers()
+
+        def log_message(self, *args):
+            pass
+
+    server = http.server.HTTPServer(("127.0.0.1", 0), Handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    address = f"http://127.0.0.1:{server.server_port}/"
+    answers = {code: dv.is_missing(f"{address}{code}") for code in (200, 403, 404, 410, 503)}
+    server.shutdown()
+    server.server_close()
+    assert answers == {200: False, 403: False, 404: True, 410: True, 503: False}, answers
+    assert dv.is_missing(f"{address}200") is False  # nobody answers any more
+
+
 def main():
+    check_is_missing()
+    dv.is_missing = lambda url: False  # the made-up addresses below are not looked up
     sel = dv.select_new_versions
 
     # An update is the newest stable release, and only when it is newer.
@@ -72,6 +96,11 @@ def main():
         versions = [v["version"] for v in json.loads(f.read_text())["versions"]]
         assert added == 1, added
         assert versions == ["1.3.0", "1.2.0", "1.1.0"], versions
+
+        # A version whose file is not at the generated address is left out, not recorded with a dead link.
+        dv.is_missing = lambda url: "1.5.0" in url
+        assert dv.add_versions_to_package(f, ["1.5.0", "1.4.0"]) == (1, 1)
+        assert [v["version"] for v in json.loads(f.read_text())["versions"]][0] == "1.4.0"
 
     print("discover-versions self-check passed")
 

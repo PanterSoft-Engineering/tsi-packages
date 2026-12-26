@@ -123,6 +123,20 @@ def fetch_url(url: str, headers: Optional[Dict] = None, token: Optional[str] = N
         return None
 
 
+def is_missing(url: str) -> bool:
+    """True when the server says there is no such file. Any other trouble is not proof of that."""
+    if not url.startswith(('http://', 'https://')):
+        return False
+    try:
+        req = urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'curl/8'})
+        with urllib.request.urlopen(req, timeout=30):
+            return False
+    except urllib.error.HTTPError as e:
+        return e.code in (404, 410)
+    except Exception:
+        return False
+
+
 def discover_github_versions(repo: str, max_versions: Optional[int] = None, token: Optional[str] = None) -> List[str]:
     """
     Discover versions from GitHub releases and tags.
@@ -467,6 +481,12 @@ def add_versions_to_package(package_file: Path, new_versions: List[str], dry_run
 
         # Generate new version definition
         new_def = generate_version_definition(base_version, version)
+        # Projects rename their archives; the newest address does not fit every version.
+        source = new_def.get('source') or {}
+        if source.get('type') != 'git' and is_missing(source.get('url') or ''):
+            print(f"Skipped {version}: no file at {source['url']}")
+            skipped_count += 1
+            continue
         new_version_defs.append(new_def)
         added_count += 1
 
