@@ -8,7 +8,8 @@
     "sha256": "e78936dffc395f2e0db099321d6be659190966b99712b55c530dd0a1822e0a5e"
   },
   "dependencies": [
-    "zlib"
+    "zlib",
+    "libxcrypt"
   ],
   "build_dependencies": [],
   "build_system": "autotools",

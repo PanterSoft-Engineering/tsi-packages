@@ -87,7 +87,9 @@ def get_latest_version_def(pkg: dict) -> Optional[dict]:
 
 def normalize_version_tag(tag: str) -> Optional[str]:
     """Normalize a tag (e.g. v1.2.3 or pkg-1.2.3) to a version string, or None if not version-like."""
-    version = tag.lstrip("v") if tag.startswith("v") else tag
+    # wolfssl tags v5.9.4-stable: a word for "released", not part of the version. The URL already has it.
+    version = re.sub(r"(?i)(?<=\d)[-_.](stable|release|final)$", "", tag)
+    version = version.lstrip("v")
     if "-" in version or "_" in version:
         parts = version.replace("_", "-").split("-")
         if parts and re.match(r"^\d+\.\d+", parts[-1]):

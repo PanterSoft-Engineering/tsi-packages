@@ -58,6 +58,12 @@ def main():
     new = dv.generate_version_definition(mirrored, "1.36")
     assert new["source"]["mirrors"] == ["https://b/tar/tar-1.36.tar.gz"], new
 
+    # A tag's word for "released" is not part of the version: wolfssl got 5.9.4-stable beside its 5.9.4, with
+    # "-stable-stable" in the URL.
+    for tag, want in {"v5.9.4-stable": "5.9.4", "release-2.1.12-stable": "2.1.12", "1.2.0-rc1": "1.2.0-rc1",
+                      "pkg-1.2.3": "1.2.3", "v1.2.3": "1.2.3"}.items():
+        assert dv.normalize_version_tag(tag) == want, (tag, dv.normalize_version_tag(tag))
+
     # End to end on a file: one version added, file stays newest-first.
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "pkg.json"

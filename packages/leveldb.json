@@ -22,7 +22,9 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DBUILD_SHARED_LIBS=ON",
         "-DLEVELDB_BUILD_TESTS=OFF",
-        "-DLEVELDB_BUILD_BENCHMARKS=OFF"
+        "-DLEVELDB_BUILD_BENCHMARKS=OFF",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -45,7 +47,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -67,7 +71,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -89,7 +95,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -111,7 +119,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -133,7 +143,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -155,7 +167,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -177,7 +191,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -199,7 +215,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -221,7 +239,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -243,7 +263,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -265,7 +287,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -287,7 +311,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -309,7 +335,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -331,7 +359,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -353,7 +383,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -375,7 +407,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -397,7 +431,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -419,7 +455,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -441,7 +479,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     },
@@ -463,7 +503,9 @@
       "build_system": "cmake",
       "cmake_args": [
         "-DCMAKE_BUILD_TYPE=Release",
-        "-DBUILD_SHARED_LIBS=ON"
+        "-DBUILD_SHARED_LIBS=ON",
+        "-DHAVE_TCMALLOC=OFF",
+        "-DHAVE_CRC32C=OFF"
       ],
       "env": {}
     }
