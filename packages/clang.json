@@ -1600,7 +1600,7 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-8.0.1/clang-8.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-8.0.1/cfe-8.0.1.src.tar.xz"
       },
       "dependencies": [
         "llvm"
@@ -1622,7 +1622,7 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-7.1.0/clang-7.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-7.1.0/cfe-7.1.0.src.tar.xz"
       },
       "dependencies": [
         "llvm"
