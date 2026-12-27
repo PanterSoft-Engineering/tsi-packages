@@ -27,6 +27,9 @@
       ],
       "env": {
         "CXXFLAGS": "-include cstdint"
+      },
+      "env_linux": {
+        "RUSTFLAGS": "-C link-arg=-Wl,-rpath,$TSI_INSTALL_DIR/lib"
       }
     },
     {
@@ -50,6 +53,9 @@
       ],
       "env": {
         "CXXFLAGS": "-include cstdint"
+      },
+      "env_linux": {
+        "RUSTFLAGS": "-C link-arg=-Wl,-rpath,$TSI_INSTALL_DIR/lib"
       }
     }
   ]
