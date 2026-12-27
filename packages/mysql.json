@@ -21,8 +21,10 @@
   ],
   "build_system": "custom",
   "build_commands": [
+    "sed -e 's,\"/opt/homebrew/opt\",\"/nonexistent/opt\",' -e 's,\"/usr/local/opt\",\"/nonexistent/opt\",' CMakeLists.txt > CMakeLists.tsi && mv CMakeLists.tsi CMakeLists.txt",
+    "for f in int_float sign udt_builtin; do h=boost/boost_1_77_0/boost/numeric/conversion/${f}_mixture_enum.hpp; sed \"s/enum ${f}_mixture_enum/enum ${f}_mixture_enum : int/\" $h > $h.tsi && mv $h.tsi $h || exit 1; done",
     "cmake -S . -B tsi-build -DCMAKE_INSTALL_PREFIX=$TSI_INSTALL_DIR -DCMAKE_BUILD_TYPE=Release -DWITH_SSL=system -DOPENSSL_ROOT_DIR=\"$CMAKE_PREFIX_PATH\" -DWITH_ZLIB=system -DWITH_ZSTD=system -DDOWNLOAD_BOOST=0 -DWITH_BOOST=\"$PWD/boost\" -DWITH_UNIT_TESTS=OFF -DWITHOUT_GROUP_REPLICATION=1 -DWITH_ROUTER=OFF",
-    "cmake --build tsi-build -j \"$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 2)\"",
+    "cmake --build tsi-build -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
     "cmake --install tsi-build"
   ],
   "env": {
