@@ -11,7 +11,9 @@
     "libidn2",
     "libunistring"
   ],
-  "build_dependencies": [],
+  "build_dependencies": [
+    "pkg-config"
+  ],
   "build_system": "autotools",
   "configure_args": [
     "--disable-static",

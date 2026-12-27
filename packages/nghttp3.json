@@ -10,7 +10,9 @@
         "sha256": "f1a1e398cf4351e9f9949165cb8e5051888762e1c69dc0b0d47deb348d1d7864"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "pkg-config"
+      ],
       "build_system": "autotools",
       "configure_args": [
         "--disable-static",
@@ -27,7 +29,9 @@
         "sha256": "228e17f5cc3d4de7bfced9912bd09de30e7f45741cc47503cf88d3fa9209e155"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "pkg-config"
+      ],
       "build_system": "autotools",
       "configure_args": [
         "--disable-static",
@@ -44,7 +48,9 @@
         "sha256": "aad782c23d3f01bd4bb52c8bac7a553b631ef8115fd1612703df6183449fef19"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "pkg-config"
+      ],
       "build_system": "autotools",
       "configure_args": [
         "--disable-static",
