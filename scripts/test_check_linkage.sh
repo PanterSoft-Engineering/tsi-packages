@@ -69,7 +69,7 @@ if [ "$EXT" = dylib ]; then
   cc -dynamiclib -install_name "@rpath/libdep2.$EXT" -o "$GL/libdep2.$EXT" "$TMP/dep.c"
   cc -o "$GB/rp" "$TMP/main.c" -L"$GL" -ldep2 -Wl,-rpath,@loader_path/../../dep-1.0/lib
   bash "$CHECKER" "$G" >"$TMP/out3" 2>&1 || { echo "FAIL: rejected programs that load"; cat "$TMP/out3"; exit 1; }
-  rm "$GL"/*
+  rm "${GL:?}"/*
   if bash "$CHECKER" "$G" >"$TMP/out3" 2>&1; then echo "FAIL: passed programs whose library is gone"; exit 1; fi
   grep -q 'bin/abs' "$TMP/out3" && grep -q 'bin/rp' "$TMP/out3" \
     || { echo "FAIL: did not name both programs"; cat "$TMP/out3"; exit 1; }

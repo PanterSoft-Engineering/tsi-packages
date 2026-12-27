@@ -87,6 +87,18 @@ def main():
     # No archive extension to go by: nothing to check against.
     assert addsums.not_an_archive("https://example.org/download?id=3", page) is None
 
+    # Together the parts are everything, and no package is in two of them.
+    parts = [addsums.shard(f"{i}/3") for i in (1, 2, 3)]
+    names = list("abcdefgh")
+    assert sorted(sum((names[i - 1::n] for i, n in parts), [])) == names
+    for wrong in ("0/3", "4/3", "2", "a/b", ""):
+        try:
+            addsums.shard(wrong)
+        except addsums.argparse.ArgumentTypeError:
+            continue
+        print(f"FAIL: shard {wrong!r} was accepted")
+        return 1
+
     print("add-checksums self-check passed")
     return 0
 

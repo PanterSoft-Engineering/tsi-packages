@@ -70,7 +70,7 @@ fi
 
 if [ -n "$ONLY" ]; then
   for pkg in $ONLY; do
-    if ! echo "$PACKAGES" | grep -qx "$pkg"; then
+    if ! grep -qx "$pkg" <<< "$PACKAGES"; then
       echo "Error: no such package: $pkg" >&2
       exit 1
     fi

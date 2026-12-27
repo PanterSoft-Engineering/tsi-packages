@@ -21,13 +21,58 @@ on:
         required: false
         default: false
         type: boolean
+      record_missing:
+        description: 'Instead: record the missing checksums of all versions, as an artifact to commit'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
 
 jobs:
+  # Downloads every archive that has no checksum yet and records one. The result
+  # is an artifact, not a commit: whoever started the run looks at it first.
+  record:
+    name: Record missing checksums (${{ matrix.part }}/6)
+    if: inputs.record_missing
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v5.0.1
+
+      - name: Record
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -o pipefail
+          # A source that is no archive must not cost the checksums of the others.
+          python3 -u scripts/add-checksums.py --all --all-versions --shard "$PART/6" \
+            | tee "checksums-$PART.log" || echo "::warning::some sources could not be recorded, see the log"
+          mkdir changed
+          git diff --name-only -- packages | xargs -r cp -t changed
+          {
+            echo "### Part $PART"
+            echo "- recorded: $(grep -c '^+' "checksums-$PART.log" || true)"
+            echo "- not an archive: $(grep -c '^❌' "checksums-$PART.log" || true)"
+            echo "- unreachable: $(grep -c '^⚠' "checksums-$PART.log" || true)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v6.0.0
+        if: always()
+        with:
+          name: checksums-${{ matrix.part }}
+          path: |
+            changed/
+            checksums-*.log
+
   verify:
     name: Verify recorded source checksums
+    if: ${{ !inputs.record_missing }}
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:

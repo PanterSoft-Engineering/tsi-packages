@@ -4,7 +4,7 @@ This directory contains utility scripts for TSI package management.
 
 ## changed-packages.sh
 
-Outputs package names (one per line) for `packages/*.json` files changed since a given git ref. Used by the Test Build Packages CI workflow to decide which packages to test-build.
+Outputs the packages (one per line) whose newest version, the one that `tsi install` builds, changed since a given git ref. A change to older versions only, such as a recorded checksum, needs no test build. Used by the Test Build Packages CI workflow to decide which packages to test-build.
 
 ### Usage
 
@@ -26,6 +26,8 @@ Outputs package names (one per line) for `packages/*.json` files changed since a
 # Packages changed in last commit
 ./changed-packages.sh HEAD^
 ```
+
+Self-check: `bash scripts/test_changed_packages.sh`.
 
 ### Integration
 
@@ -199,7 +201,10 @@ python3 scripts/add-checksums.py brotli fmt   # named packages, newest version
 python3 scripts/add-checksums.py --all        # every package, newest version
 python3 scripts/add-checksums.py --all --check  # verify, write nothing
 python3 scripts/add-checksums.py fmt --all-versions
+python3 scripts/add-checksums.py --all --all-versions --shard 2/6  # second of six parts
 ```
+
+For the whole catalogue, start the Verify Sources workflow with `record_missing`: it does the six parts at once and offers the changed files as artifacts.
 
 Existing checksums are left alone unless `--check` is given. Run it whenever a package or a version is added.
 
