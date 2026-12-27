@@ -68,7 +68,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.2.0/fish-4.2.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.2.0/fish-4.2.0.tar.xz",
+        "sha256": "6c43be5a9274963c06ba4cd55a109dfcc4d5d3a8054ed0e0a3666388581ec252"
       },
       "dependencies": [
         "ncurses",
@@ -98,7 +99,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.1.2/fish-4.1.2.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.1.2/fish-4.1.2.tar.xz",
+        "sha256": "52873934fc1ee21a1496e9f4521409013e540f77cbf29142a1b17ab93ffaafac"
       },
       "dependencies": [
         "ncurses",
@@ -128,7 +130,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.1.1/fish-4.1.1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.1.1/fish-4.1.1.tar.xz",
+        "sha256": "aaf567cac98aa92fed9db3280801e2de45306169c8915e0fff1a61c07e56d2c1"
       },
       "dependencies": [
         "ncurses",
@@ -158,7 +161,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.1.0/fish-4.1.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.1.0/fish-4.1.0.tar.xz",
+        "sha256": "07a76c67e161b9edc772e6f1d66ebead85d7056e86631d61577f9f9a529c4d9c"
       },
       "dependencies": [
         "ncurses",
@@ -188,7 +192,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.9/fish-4.0.9.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.9/fish-4.0.9.tar.xz",
+        "sha256": "3decb552c93a2abbba7e43211a33b6c2ec2aeaf285b738fe4b50f9013f8551f6"
       },
       "dependencies": [
         "ncurses",
@@ -218,7 +223,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.8/fish-4.0.8.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.8/fish-4.0.8.tar.xz",
+        "sha256": "7f779d13aa55d2fa3afc17364c61ab9edc16faa1eac5851badeffb4e73692240"
       },
       "dependencies": [
         "ncurses",
@@ -248,7 +254,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.6/fish-4.0.6.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.6/fish-4.0.6.tar.xz",
+        "sha256": "125d9ce0dd8a3704dc0782925df34f0208bffc42af5f34914449d14c34b5dae1"
       },
       "dependencies": [
         "ncurses",
@@ -278,7 +285,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.2/fish-4.0.2.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.2/fish-4.0.2.tar.xz",
+        "sha256": "6e1ecdb164285fc057b2f35acbdc20815c1623099e7bb47bbfc011120adf7e83"
       },
       "dependencies": [
         "ncurses",
@@ -308,7 +316,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.1/fish-4.0.1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.1/fish-4.0.1.tar.xz",
+        "sha256": "4ed63a70207283e15cf21fc5f21db4230421e4f98d4826b5b1c8254d69c762b5"
       },
       "dependencies": [
         "ncurses",
@@ -338,7 +347,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.0/fish-4.0.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0.0/fish-4.0.0.tar.xz",
+        "sha256": "2fda5bd970357064d8d4c896e08285ba59965ca2a8c4829ca8a82bf3b89c69f3"
       },
       "dependencies": [
         "ncurses",
@@ -368,7 +378,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0b1/fish-4.0b1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/4.0b1/fish-4.0b1.tar.xz",
+        "sha256": "534334e10f85722214e9daff82a57cc3501235523f16f8f131c2344e4ec98da7"
       },
       "dependencies": [
         "ncurses",
@@ -398,7 +409,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.7.1/fish-3.7.1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.7.1/fish-3.7.1.tar.xz",
+        "sha256": "614c9f5643cd0799df391395fa6bbc3649427bb839722ce3b114d3bbc1a3b250"
       },
       "dependencies": [
         "ncurses",
@@ -424,7 +436,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.7.0/fish-3.7.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.7.0/fish-3.7.0.tar.xz",
+        "sha256": "df1b7378b714f0690b285ed9e4e58afe270ac98dbc9ca5839589c1afcca33ab1"
       },
       "dependencies": [
         "ncurses",
@@ -450,7 +463,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.4/fish-3.6.4.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.4/fish-3.6.4.tar.xz",
+        "sha256": "0f3f610e580de092fbe882c8aa76623ecf91bb16fdf0543241e6e90d5d4bc393"
       },
       "dependencies": [
         "ncurses",
@@ -476,7 +490,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.3/fish-3.6.3.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.3/fish-3.6.3.tar.xz",
+        "sha256": "55520128c8ef515908a3821423b430db9258527a6c6acb61c7cb95626b5a48d5"
       },
       "dependencies": [
         "ncurses",
@@ -502,7 +517,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.2/fish-3.6.2.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.2/fish-3.6.2.tar.xz",
+        "sha256": "a21a6c986f1f80273895ba7e905fa80ad7e1a262ddb3d979efa443367eaf4863"
       },
       "dependencies": [
         "ncurses",
@@ -528,7 +544,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.1/fish-3.6.1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.1/fish-3.6.1.tar.xz",
+        "sha256": "55402bb47ca6739d8aba25e41780905b5ce1bce0a5e0dd17dca908b5bc0b49b2"
       },
       "dependencies": [
         "ncurses",
@@ -554,7 +571,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.0/fish-3.6.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.6.0/fish-3.6.0.tar.xz",
+        "sha256": "97044d57773ee7ca15634f693d917ed1c3dc0fa7fde1017f1626d60b83ea6181"
       },
       "dependencies": [
         "ncurses",
@@ -580,7 +598,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.5.1/fish-3.5.1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.5.1/fish-3.5.1.tar.xz",
+        "sha256": "a6d45b3dc5a45dd31772e7f8dfdfecabc063986e8f67d60bd7ca60cc81db6928"
       },
       "dependencies": [
         "ncurses",
@@ -606,7 +625,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.5.0/fish-3.5.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.5.0/fish-3.5.0.tar.xz",
+        "sha256": "291e4ec7c6c3fea54dc1aed057ce3d42b356fa6f70865627b2c7dfcecaefd210"
       },
       "dependencies": [
         "ncurses",
@@ -632,7 +652,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.4.1/fish-3.4.1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.4.1/fish-3.4.1.tar.xz",
+        "sha256": "b6f23b3843b04db6b0a90fea1f6f0d0e40cc027b4a732098200863f2864a94ea"
       },
       "dependencies": [
         "ncurses",
@@ -658,7 +679,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.4.0/fish-3.4.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.4.0/fish-3.4.0.tar.xz",
+        "sha256": "b5b48ab8486b19ef716a32f7f46b88b9ea5356155f0e967ee99f4093645413c5"
       },
       "dependencies": [
         "ncurses",
@@ -684,7 +706,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.3.1/fish-3.3.1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.3.1/fish-3.3.1.tar.xz",
+        "sha256": "b5b4ee1a5269762cbbe993a4bd6507e675e4100ce9bbe84214a5eeb2b19fae89"
       },
       "dependencies": [
         "ncurses",
@@ -710,7 +733,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.3.0/fish-3.3.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.3.0/fish-3.3.0.tar.xz",
+        "sha256": "a4215e4cab2a5b101b0b8843720bda3c7eb98e8a14dca0950b8ef17e94282faa"
       },
       "dependencies": [
         "ncurses",
@@ -736,7 +760,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.2.2/fish-3.2.2.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.2.2/fish-3.2.2.tar.xz",
+        "sha256": "5944da1a8893d11b0828a4fd9136ee174549daffb3d0adfdd8917856fe6b4009"
       },
       "dependencies": [
         "ncurses",
@@ -762,7 +787,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.2.1/fish-3.2.1.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.2.1/fish-3.2.1.tar.xz",
+        "sha256": "d8e49f4090d3778df17dd825e4a2a80192015682423cd9dd02b6675d65c3af5b"
       },
       "dependencies": [
         "ncurses",
@@ -788,7 +814,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.2.0/fish-3.2.0.tar.xz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.2.0/fish-3.2.0.tar.xz",
+        "sha256": "4f0293ed9f6a6b77e47d41efabe62f3319e86efc8bf83cc58733044fbc6f9211"
       },
       "dependencies": [
         "ncurses",
@@ -814,7 +841,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.1.2/fish-3.1.2.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.1.2/fish-3.1.2.tar.gz",
+        "sha256": "d5b927203b5ca95da16f514969e2a91a537b2f75bec9b21a584c4cd1c7aa74ed"
       },
       "dependencies": [
         "ncurses",
@@ -837,7 +865,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.1.1/fish-3.1.1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.1.1/fish-3.1.1.tar.gz",
+        "sha256": "07dc78eea3bc4cbd490b2f2a2e19e5771ac9e3b6b1a75893039ad8b34d6122b8"
       },
       "dependencies": [
         "ncurses",
@@ -860,7 +889,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.1.0/fish-3.1.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.1.0/fish-3.1.0.tar.gz",
+        "sha256": "e5db1e6839685c56f172e1000c138e290add4aa521f187df4cd79d4eab294368"
       },
       "dependencies": [
         "ncurses",
@@ -883,7 +913,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.1b1/fish-3.1b1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.1b1/fish-3.1b1.tar.gz",
+        "sha256": "7847cb2777cc6ea2a18f147a0e567de5bdac4febf6afdfcf867eb45501183a1a"
       },
       "dependencies": [
         "ncurses",
@@ -906,7 +937,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.0.2/fish-3.0.2.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.0.2/fish-3.0.2.tar.gz",
+        "sha256": "14728ccc6b8e053d01526ebbd0822ca4eb0235e6487e832ec1d0d22f1395430e"
       },
       "dependencies": [
         "ncurses",
@@ -929,7 +961,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.0.1/fish-3.0.1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.0.1/fish-3.0.1.tar.gz",
+        "sha256": "21677a5755ee1738bad2cf8179c104068f8bb81b969660d5a2af4ba6eceba5e4"
       },
       "dependencies": [
         "ncurses",
@@ -952,7 +985,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.0.0/fish-3.0.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.0.0/fish-3.0.0.tar.gz",
+        "sha256": "ea9dd3614bb0346829ce7319437c6a93e3e1dfde3b7f6a469b543b0d2c68f2cf"
       },
       "dependencies": [
         "ncurses",
@@ -975,7 +1009,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.0b1/fish-3.0b1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/3.0b1/fish-3.0b1.tar.gz",
+        "sha256": "11c464ac9f2b838b0a9e3fb8e91f7727649d0d13122b5bcb7bc4e5199bc5e8a6"
       },
       "dependencies": [
         "ncurses",
@@ -998,7 +1033,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.7.1/fish-2.7.1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.7.1/fish-2.7.1.tar.gz",
+        "sha256": "e42bb19c7586356905a58578190be792df960fa81de35effb1ca5a5a981f0c5a"
       },
       "dependencies": [
         "ncurses",
@@ -1021,7 +1057,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.7.0/fish-2.7.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.7.0/fish-2.7.0.tar.gz",
+        "sha256": "3a76b7cae92f9f88863c35c832d2427fb66082f98e92a02203dc900b8fa87bcb"
       },
       "dependencies": [
         "ncurses",
@@ -1044,7 +1081,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.7b1/fish-2.7b1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.7b1/fish-2.7b1.tar.gz",
+        "sha256": "326dbea5d0f20eba54fa0b0c5525e58b4a39ebd8c52c14cfffc5f4d6cdf55385"
       },
       "dependencies": [
         "ncurses",
@@ -1067,7 +1105,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.6.0/fish-2.6.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.6.0/fish-2.6.0.tar.gz",
+        "sha256": "7ee5bbd671c73e5323778982109241685d58a836e52013e18ee5d9f2e638fdfb"
       },
       "dependencies": [
         "ncurses",
@@ -1090,7 +1129,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.6b1/fish-2.6b1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.6b1/fish-2.6b1.tar.gz",
+        "sha256": "be36568dfebc0cb144b769e9ac09a570d09c528859e426480c9b4f96b0ccf001"
       },
       "dependencies": [
         "ncurses",
@@ -1113,7 +1153,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.5.0/fish-2.5.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.5.0/fish-2.5.0.tar.gz",
+        "sha256": "f8c0edadca2de379ccf305aeace660a9255fa2180c72e85e97705a24c256b2a5"
       },
       "dependencies": [
         "ncurses",
@@ -1136,7 +1177,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.5b1/fish-2.5b1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.5b1/fish-2.5b1.tar.gz",
+        "sha256": "cecfaac793d1228fda38bc8ddc549015cd9455d6f01cf888f26311d15c794d3a"
       },
       "dependencies": [
         "ncurses",
@@ -1159,7 +1201,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.4.0/fish-2.4.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.4.0/fish-2.4.0.tar.gz",
+        "sha256": "06bbb2323360439c4044da762d114ec1aa1aba265cec71c0543e6a0095c9efc5"
       },
       "dependencies": [
         "ncurses",
@@ -1182,7 +1225,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.4b1/fish-2.4b1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.4b1/fish-2.4b1.tar.gz",
+        "sha256": "36139e09064f7904d8b7de4603789c41c1a9bf425280494468948de61572cbbd"
       },
       "dependencies": [
         "ncurses",
@@ -1205,7 +1249,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.3.1/fish-2.3.1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.3.1/fish-2.3.1.tar.gz",
+        "sha256": "328acad35d131c94118c1e187ff3689300ba757c4469c8cc1eaa994789b98664"
       },
       "dependencies": [
         "ncurses",
@@ -1228,7 +1273,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.3.0/fish-2.3.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.3.0/fish-2.3.0.tar.gz",
+        "sha256": "912bac47552b1aa0d483a39ade330356632586a8f726c0e805b46d45cfad54e5"
       },
       "dependencies": [
         "ncurses",
@@ -1251,7 +1297,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.3b2/fish-2.3b2.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.3b2/fish-2.3b2.tar.gz",
+        "sha256": "2b9342e7d5baf163e7384ea8f1270b8cdc06b19c8602e3c01546cc11d4337de9"
       },
       "dependencies": [
         "ncurses",
@@ -1274,7 +1321,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.3b1/fish-2.3b1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.3b1/fish-2.3b1.tar.gz",
+        "sha256": "f31f3fc7064af293e2bd7854f2f2c9ccab3f9ca970288309f15b06dd72a35171"
       },
       "dependencies": [
         "ncurses",
@@ -1297,7 +1345,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.2.0/fish-2.2.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.2.0/fish-2.2.0.tar.gz",
+        "sha256": "a76339fd14ce2ec229283c53e805faac48c3e99d9e3ede9d82c0554acfc7b77a"
       },
       "dependencies": [
         "ncurses",
@@ -1320,7 +1369,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.1.2/fish-2.1.2.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.1.2/fish-2.1.2.tar.gz",
+        "sha256": "c6c20d5ca3a2a0168461de8abfe85f9e6b255132698ea0109998d4ab68f9f6dd"
       },
       "dependencies": [
         "ncurses",
@@ -1343,7 +1393,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.1.1/fish-2.1.1.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.1.1/fish-2.1.1.tar.gz",
+        "sha256": "b7e4d3c3d55fc3859edcb20462fcf0d14ab26e920eddcd503072e8105284d924"
       },
       "dependencies": [
         "ncurses",
@@ -1366,7 +1417,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.1.0/fish-2.1.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.1.0/fish-2.1.0.tar.gz",
+        "sha256": "af527af9d145df5675ca3031c1a87007d4f4753a1cde49da88f4eb883a1cf044"
       },
       "dependencies": [
         "ncurses",
@@ -1389,7 +1441,8 @@
       "description": "Friendly interactive shell",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.0.0/fish-2.0.0.tar.gz"
+        "url": "https://github.com/fish-shell/fish-shell/releases/download/2.0.0/fish-2.0.0.tar.gz",
+        "sha256": "7e4c4a0b3c518769a3d31b235e743de7a8d52f851ad19d2df9d53534e6238303"
       },
       "dependencies": [
         "ncurses",

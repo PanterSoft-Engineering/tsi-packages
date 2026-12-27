@@ -74,7 +74,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.35.0/aria2-1.35.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.35.0/aria2-1.35.0.tar.xz",
+        "sha256": "1e2b7fd08d6af228856e51c07173cfcf987528f1ac97e04c5af4a47642617dfd"
       },
       "dependencies": [
         "openssl",
@@ -107,7 +108,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.34.0/aria2-1.34.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.34.0/aria2-1.34.0.tar.xz",
+        "sha256": "3a44a802631606e138a9e172a3e9f5bcbaac43ce2895c1d8e2b46f30487e77a3"
       },
       "dependencies": [
         "openssl",
@@ -140,7 +142,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.33.1/aria2-1.33.1.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.33.1/aria2-1.33.1.tar.xz",
+        "sha256": "2539e4844f55a1f1f5c46ad42744335266053a69162e964d9a2d80a362c75e1b"
       },
       "dependencies": [
         "openssl",
@@ -173,7 +176,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.33.0/aria2-1.33.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.33.0/aria2-1.33.0.tar.xz",
+        "sha256": "996e3fc2fd07ce2dd517e20a1f79b8b3dbaa5c7e27953b5fc19dae38f3874b8c"
       },
       "dependencies": [
         "openssl",
@@ -206,7 +210,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.32.0/aria2-1.32.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.32.0/aria2-1.32.0.tar.xz",
+        "sha256": "546e9194a9135d665fce572cb93c88f30fb5601d113bfa19951107ced682dc50"
       },
       "dependencies": [
         "openssl",
@@ -239,7 +244,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.31.0/aria2-1.31.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.31.0/aria2-1.31.0.tar.xz",
+        "sha256": "7b85619048b23406f241e38a5b1b8b0bc2cae9e80fd117810c2a71ecca813f8c"
       },
       "dependencies": [
         "openssl",
@@ -272,7 +278,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.30.0/aria2-1.30.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.30.0/aria2-1.30.0.tar.xz",
+        "sha256": "bf6c5366d11d2a6038c8e19f01f9b874041793aaf317e0206120e3e8c9c431f6"
       },
       "dependencies": [
         "openssl",
@@ -305,7 +312,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.29.0/aria2-1.29.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.29.0/aria2-1.29.0.tar.xz",
+        "sha256": "1a64d023e75bf61c751609ef0df198596f785f1abc371672a75d5b09bd91c82e"
       },
       "dependencies": [
         "openssl",
@@ -338,7 +346,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.28.0/aria2-1.28.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.28.0/aria2-1.28.0.tar.xz",
+        "sha256": "e0a125a557b9aacf23468374f63215e9b1d6165c990bd8ecb0603cdc1d5d72f0"
       },
       "dependencies": [
         "openssl",
@@ -371,7 +380,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.27.1/aria2-1.27.1.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.27.1/aria2-1.27.1.tar.xz",
+        "sha256": "c09627ef31602cfdfa7c9925a6c3b05fe7d2097d83f42dcfdef68664bd106f08"
       },
       "dependencies": [
         "openssl",
@@ -404,7 +414,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.27.0/aria2-1.27.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.27.0/aria2-1.27.0.tar.xz",
+        "sha256": "166538f3460e405e9812981a4748799fb191ab0bd68e9b38a8e6be0553f9248c"
       },
       "dependencies": [
         "openssl",
@@ -437,7 +448,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.26.1/aria2-1.26.1.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.26.1/aria2-1.26.1.tar.xz",
+        "sha256": "f4e64e9754af5e1c0ee1ee2a50c5fa5acbc180855909209c2ce0111e86c9a801"
       },
       "dependencies": [
         "openssl",
@@ -470,7 +482,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.26.0/aria2-1.26.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.26.0/aria2-1.26.0.tar.xz",
+        "sha256": "c828f3375e9ab251239747fbbbf747e5027339080b9fdec29ac746a0b8c6088d"
       },
       "dependencies": [
         "openssl",
@@ -503,7 +516,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.25.0/aria2-1.25.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.25.0/aria2-1.25.0.tar.xz",
+        "sha256": "ff89eb4c76cfc816a6f5abc7dfd416cc3f339e7d02c761f822fa965a18cf0d35"
       },
       "dependencies": [
         "openssl",
@@ -536,7 +550,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.24.0/aria2-1.24.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.24.0/aria2-1.24.0.tar.xz",
+        "sha256": "35a496d2704ffb07e0b0dcac16c6d9b2854327967f984218517403d187f7bf37"
       },
       "dependencies": [
         "openssl",
@@ -569,7 +584,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.23.0/aria2-1.23.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.23.0/aria2-1.23.0.tar.xz",
+        "sha256": "585185866415bf1120e4bf0a484e7dfec2e9e7c5305023b15ad0f66f90391f93"
       },
       "dependencies": [
         "openssl",
@@ -602,7 +618,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.22.0/aria2-1.22.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.22.0/aria2-1.22.0.tar.xz",
+        "sha256": "ac3fb3f33a76ce22f968ace293445ef64c201b0ae43aef21e664e4b977e34f89"
       },
       "dependencies": [
         "openssl",
@@ -635,7 +652,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.21.0/aria2-1.21.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.21.0/aria2-1.21.0.tar.xz",
+        "sha256": "225c5f2c8acc899e0a802cdf198f82bd0d3282218e80cdce251b1f9ffacf6580"
       },
       "dependencies": [
         "openssl",
@@ -668,7 +686,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.20.0/aria2-1.20.0.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.20.0/aria2-1.20.0.tar.xz",
+        "sha256": "bf96344b6fee3aada0881ca008b077ea2c5dd820e8f8d693329481ecc7ff8fd0"
       },
       "dependencies": [
         "openssl",
@@ -701,7 +720,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.19.3/aria2-1.19.3.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.19.3/aria2-1.19.3.tar.xz",
+        "sha256": "6abcc6c28437a519cc1016736cb446ed38db360cb9828c4a7105526ea82299e3"
       },
       "dependencies": [
         "openssl",
@@ -734,7 +754,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.19.2/aria2-1.19.2.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.19.2/aria2-1.19.2.tar.xz",
+        "sha256": "3605486dd495cd8c2f672b7d0b763397989d831396862f15730697ebcf0ad53e"
       },
       "dependencies": [
         "openssl",
@@ -767,7 +788,8 @@
       "description": "Lightweight multi-protocol download utility",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/aria2/aria2/releases/download/release-1.19.1/aria2-1.19.1.tar.xz"
+        "url": "https://github.com/aria2/aria2/releases/download/release-1.19.1/aria2-1.19.1.tar.xz",
+        "sha256": "f731f64940ccfc78e8777190de354ba833fe248851b935d5d8885a7917fc101f"
       },
       "dependencies": [
         "openssl",

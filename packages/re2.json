@@ -52,7 +52,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2025-08-12.tar.gz"
+        "url": "https://github.com/google/re2/archive/2025-08-12.tar.gz",
+        "sha256": "2f3bec634c3e51ea1faf0d441e0a8718b73ef758d7020175ed7e352df3f6ae12"
       },
       "dependencies": [
         "abseil-cpp"
@@ -74,7 +75,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2025-08-05.tar.gz"
+        "url": "https://github.com/google/re2/archive/2025-08-05.tar.gz",
+        "sha256": "b5708d8388110624c85f300e7e9b39c4ed5469891eb1127dd7f9d61272d04907"
       },
       "dependencies": [
         "abseil-cpp"
@@ -96,7 +98,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2025-07-22.tar.gz"
+        "url": "https://github.com/google/re2/archive/2025-07-22.tar.gz",
+        "sha256": "f54c29f1c3e13e12693e3d6d1230554df3ab3a1066b2e1f28c5330bfbf6db1e3"
       },
       "dependencies": [
         "abseil-cpp"
@@ -118,7 +121,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2025-07-17.tar.gz"
+        "url": "https://github.com/google/re2/archive/2025-07-17.tar.gz",
+        "sha256": "41bea2a95289d112e7c2ccceeb60ee03d54269e7fe53e3a82bab40babdfa51ef"
       },
       "dependencies": [
         "abseil-cpp"
@@ -140,7 +144,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2024-07-02.tar.gz"
+        "url": "https://github.com/google/re2/archive/2024-07-02.tar.gz",
+        "sha256": "eb2df807c781601c14a260a507a5bb4509be1ee626024cb45acbd57cb9d4032b"
       },
       "dependencies": [
         "abseil-cpp"
@@ -162,7 +167,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2024-07-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2024-07-01.tar.gz",
+        "sha256": "b767b92cd1e4d2f5eb3fea3401fdc3f45b7541fef59f0f516cc4e3b8f19afbdc"
       },
       "dependencies": [
         "abseil-cpp"
@@ -184,7 +190,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2024-06-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2024-06-01.tar.gz",
+        "sha256": "7326c74cddaa90b12090fcfc915fe7b4655723893c960ee3c2c66e85c5504b6c"
       },
       "dependencies": [
         "abseil-cpp"
@@ -206,7 +213,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2024-05-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2024-05-01.tar.gz",
+        "sha256": "fef2f366578401eada34f5603679fb2aebe9b409de8d275a482ce5f2cbac2492"
       },
       "dependencies": [
         "abseil-cpp"
@@ -228,7 +236,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2024-04-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2024-04-01.tar.gz",
+        "sha256": "3f6690c3393a613c3a0b566309cf04dc381d61470079b653afc47c67fb898198"
       },
       "dependencies": [
         "abseil-cpp"
@@ -250,7 +259,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2024-03-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2024-03-01.tar.gz",
+        "sha256": "7b2b3aa8241eac25f674e5b5b2e23d4ac4f0a8891418a2661869f736f03f57f4"
       },
       "dependencies": [
         "abseil-cpp"
@@ -272,7 +282,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2024-02-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2024-02-01.tar.gz",
+        "sha256": "cd191a311b84fcf37310e5cd876845b4bf5aee76fdd755008eef3b6478ce07bb"
       },
       "dependencies": [
         "abseil-cpp"
@@ -294,7 +305,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2023-11-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2023-11-01.tar.gz",
+        "sha256": "4e6593ac3c71de1c0f322735bc8b0492a72f66ffccfad76e259fa21c41d27d8a"
       },
       "dependencies": [
         "abseil-cpp"
@@ -316,7 +328,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2023-09-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2023-09-01.tar.gz",
+        "sha256": "5bb6875ae1cd1e9fedde98018c346db7260655f86fdb8837e3075103acd3649b"
       },
       "dependencies": [
         "abseil-cpp"
@@ -338,7 +351,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2023-08-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2023-08-01.tar.gz",
+        "sha256": "d82d0efe2389949244445e7a6ac9a10fccc3d6a3d267ec4652991a51291647b0"
       },
       "dependencies": [
         "abseil-cpp"
@@ -360,7 +374,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2023-07-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2023-07-01.tar.gz",
+        "sha256": "18cf85922e27fad3ed9c96a27733037da445f35eb1a2744c306a37c6d11e95c4"
       },
       "dependencies": [
         "abseil-cpp"
@@ -382,7 +397,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2023-06-02.tar.gz"
+        "url": "https://github.com/google/re2/archive/2023-06-02.tar.gz",
+        "sha256": "4ccdd5aafaa1bcc24181e6dd3581c3eee0354734bb9f3cb4306273ffa434b94f"
       },
       "dependencies": [
         "abseil-cpp"
@@ -404,7 +420,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2023-06-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2023-06-01.tar.gz",
+        "sha256": "8b4a8175da7205df2ad02e405a950a02eaa3e3e0840947cd598e92dca453199b"
       },
       "dependencies": [
         "abseil-cpp"
@@ -426,7 +443,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2023-03-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2023-03-01.tar.gz",
+        "sha256": "7a9a4824958586980926a300b4717202485c4b4115ac031822e29aa4ef207e48"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -446,7 +464,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2023-02-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2023-02-01.tar.gz",
+        "sha256": "cbce8b7803e856827201a132862e41af386e7afd9cc6d9a9bc7a4fa4d8ddbdde"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -466,7 +485,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2022-12-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2022-12-01.tar.gz",
+        "sha256": "665b65b6668156db2b46dddd33405cd422bd611352c5052ab3dae6a5fbac5506"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -486,7 +506,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2022-06-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2022-06-01.tar.gz",
+        "sha256": "f89c61410a072e5cbcf8c27e3a778da7d6fd2f2b5b1445cd4f4508bee946ab0f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -506,7 +527,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2022-04-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2022-04-01.tar.gz",
+        "sha256": "1ae8ccfdb1066a731bba6ee0881baad5efd2cd661acd9569b689f2586e1a50e9"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -526,7 +548,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2022-02-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2022-02-01.tar.gz",
+        "sha256": "9c1e6acfd0fed71f40b025a7a1dabaf3ee2ebb74d64ced1f9ee1b0b01d22fd27"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -546,7 +569,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2021-11-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2021-11-01.tar.gz",
+        "sha256": "8c45f7fba029ab41f2a7e6545058d9eec94eef97ce70df58e92d85cfc08b4669"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -566,7 +590,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2021-09-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2021-09-01.tar.gz",
+        "sha256": "42a2e1d56b5de252f5d418dc1cc0848e9e52ca22b056453988b18c6195ec7f8d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -586,7 +611,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2021-08-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2021-08-01.tar.gz",
+        "sha256": "cd8c950b528f413e02c12970dce62a7b6f37733d7f68807e73a2d9bc9db79bc8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -606,7 +632,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2021-06-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2021-06-01.tar.gz",
+        "sha256": "26155e050b10b5969e986dab35654247a3b1b295e0532880b5a9c13c0a700ceb"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -626,7 +653,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2021-04-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2021-04-01.tar.gz",
+        "sha256": "358aedf71dbf26506848905f5d4417b7adba5cf44d3bbcf70bf4ef68ccb0871e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -646,7 +674,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2021-02-02.tar.gz"
+        "url": "https://github.com/google/re2/archive/2021-02-02.tar.gz",
+        "sha256": "1396ab50c06c1a8885fb68bf49a5ecfd989163015fd96699a180d6414937f33f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -666,7 +695,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2021-02-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2021-02-01.tar.gz",
+        "sha256": "d3e15031ced791b39f11964816ca2d4213f25d3b67fbbe82972c7b7666c456ba"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -686,7 +716,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-11-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-11-01.tar.gz",
+        "sha256": "8903cc66c9d34c72e2bc91722288ebc7e3ec37787ecfef44d204b2d6281954d7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -706,7 +737,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-10-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-10-01.tar.gz",
+        "sha256": "0915741f524ad87debb9eb0429fe6016772a1569e21dc6d492039562308fcb0f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -726,7 +758,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-08-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-08-01.tar.gz",
+        "sha256": "6f4c8514249cd65b9e85d3e6f4c35595809a63ad71c5d93083e4d1dcdf9e0cd6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -746,7 +779,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-07-06.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-07-06.tar.gz",
+        "sha256": "2e9489a31ae007c81e90e8ec8a15d62d58a9c18d4fd1603f6441ef248556b41f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -766,7 +800,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-07-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-07-01.tar.gz",
+        "sha256": "116c74f4490b5d348492bc3822292320c9e5effe18c87bcafb616be464043321"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -786,7 +821,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-06-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-06-01.tar.gz",
+        "sha256": "fb8e0f4ed7a212e3420507f27933ef5a8c01aec70e5148c6a35313573269fae6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -806,7 +842,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-05-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-05-01.tar.gz",
+        "sha256": "88864d7f5126bb17daa1aa8f41b05599aa6e3222e7b28a90e372db53c1c49aeb"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -826,7 +863,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-04-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-04-01.tar.gz",
+        "sha256": "98794bc5416326817498384a9c43cbb5a406bab8da9f84f83c39ecad43ed5cea"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -846,7 +884,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-03-03.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-03-03.tar.gz",
+        "sha256": "04ee2aaebaa5038554683329afc494e684c30f82f2a1e47eb62450e59338f84d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -866,7 +905,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-03-02.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-03-02.tar.gz",
+        "sha256": "174485757037132c558a104723b2f86b692373adefb1f34e74be96ce258f13ca"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -886,7 +926,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-03-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-03-01.tar.gz",
+        "sha256": "192a2855e9853091ad3f4c40c03b56d6f5d1fd4cb98ba07101c92f313d0398dc"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -906,7 +947,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2020-01-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2020-01-01.tar.gz",
+        "sha256": "7509a34636b7dd2966f7a34440cee1153983fd61a4bf8f759a4f7781b9ceebaf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -926,7 +968,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-12-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-12-01.tar.gz",
+        "sha256": "7268e1b4254d9ffa5ccf010fee954150dbb788fd9705234442e7d9f0ee5a42d3"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -946,7 +989,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-11-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-11-01.tar.gz",
+        "sha256": "5229d7e801bdb3d62a1b9d82de7c74eda223cb5e264d5bd04bcf31a933245d27"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -966,7 +1010,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-09-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-09-01.tar.gz",
+        "sha256": "b0382aa7369f373a0148218f2df5a6afd6bfa884ce4da2dfb576b979989e615e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -986,7 +1031,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-08-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-08-01.tar.gz",
+        "sha256": "38bc0426ee15b5ed67957017fd18201965df0721327be13f60496f2b356e3e01"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1006,7 +1052,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-07-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-07-01.tar.gz",
+        "sha256": "de6c3ee49b2cecdfd2936af18d6947db36726590e566b5915db3746784c55745"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1026,7 +1073,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-06-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-06-01.tar.gz",
+        "sha256": "02b7d73126bd18e9fbfe5d6375a8bb13fadaf8e99e48cbb062e4500fc18e8e2e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1046,7 +1094,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-04-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-04-01.tar.gz",
+        "sha256": "2ed94072145272012bb5b7054afcbe707447d49dcd79fd6d1689e6f3dc589def"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1066,7 +1115,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-03-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-03-01.tar.gz",
+        "sha256": "05dc21aafc1fa21161214c6145aeed8a6d108bde390584c762aa3e64df557d6d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1086,7 +1136,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2019-01-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2019-01-01.tar.gz",
+        "sha256": "bee07121ce72ce10ccacb84e49b29d091ca18d5d14d950ab7c4657a0903655db"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1106,7 +1157,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-12-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-12-01.tar.gz",
+        "sha256": "715e01685719a4ed68a353ae48249612ef4a7464755c3ecccaceae91ebd34868"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1126,7 +1178,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-10-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-10-01.tar.gz",
+        "sha256": "a31397714a353587413d307337d0b58f8a2e20e2b9d02f2e24e3463fa4eeda81"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1146,7 +1199,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-09-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-09-01.tar.gz",
+        "sha256": "1424b303582f71c6f9e19f3b21d320e3b80f4c37b9d4426270f1f80d11cacf43"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1166,7 +1220,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-08-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-08-01.tar.gz",
+        "sha256": "7c995c91c12201e61738f35cf4d1362758894d674a1e71dd116cafb4d860b752"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1186,7 +1241,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-07-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-07-01.tar.gz",
+        "sha256": "803c7811146edeef8f91064de37c6f19136ff01a2a8cdb3230e940b2fd9f07fe"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1206,7 +1262,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-04-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-04-01.tar.gz",
+        "sha256": "2f945446b71336e7f5a2bcace1abcf0b23fbba368266c6a1be33de3de3b3c912"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1226,7 +1283,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-03-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-03-01.tar.gz",
+        "sha256": "51dc7ee9d1a68ee0209672ac4bdff56766c56606dfcdd57aed022015c4784178"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1246,7 +1304,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-02-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-02-01.tar.gz",
+        "sha256": "c8ab833081c9766ef4e4d1e6397044ff3b20e42be109084b50d49c161f876184"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1266,7 +1325,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2018-01-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2018-01-01.tar.gz",
+        "sha256": "b99a940699cff9ffd633fbb0286792e4b3995816212c3dedae817f0ae24317c2"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1286,7 +1346,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2017-12-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2017-12-01.tar.gz",
+        "sha256": "62797e7cd7cc959419710cd25b075b5f5b247da0e8214d47bf5af9b32128fb0d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1306,7 +1367,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2017-11-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2017-11-01.tar.gz",
+        "sha256": "0a6d5035c55dde5aca9cd15026671e183b4083451da474e06aba449cf9101765"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1326,7 +1388,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2017-08-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2017-08-01.tar.gz",
+        "sha256": "938723dc197125392698c5fcf41acb74877866ff140b81fd50b7314bf26f1636"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1346,7 +1409,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2017-07-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2017-07-01.tar.gz",
+        "sha256": "e6f06ad87cdacbf4b5573481de78f0de609d6e9227028c80cae813751d834b1e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1366,7 +1430,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2017-06-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2017-06-01.tar.gz",
+        "sha256": "bb60df9576e595c1c636020cad6a09c47926f9228c0db7dc43ac9ed059ad502e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1386,7 +1451,8 @@
       "description": "Fast, safe, thread-friendly regular expression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/re2/archive/2017-05-01.tar.gz"
+        "url": "https://github.com/google/re2/archive/2017-05-01.tar.gz",
+        "sha256": "337dc0857b8f83b4fc3b78a334829945d7f35c3c6e2b06bd10a1dd4858dcf4a5"
       },
       "dependencies": [],
       "build_dependencies": [

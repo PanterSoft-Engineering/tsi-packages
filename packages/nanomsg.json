@@ -66,7 +66,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.2.1.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.2.1.tar.gz",
+        "sha256": "2e6c20dbfcd4882e133c819ac77501e9b323cb17ae5b3376702c4446261fbc23"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -85,7 +86,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.2.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.2.tar.gz",
+        "sha256": "6ef7282e833df6a364f3617692ef21e59d5c4878acea4f2d7d36e21c8858de67"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -104,7 +106,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.5.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.5.tar.gz",
+        "sha256": "218b31ae1534ab897cb5c419973603de9ca1a5f54df2e724ab4a188eb416df5a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -123,7 +126,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.4.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.4.tar.gz",
+        "sha256": "ae5c688e874bf9bf1db764d08538c54f6ce9e4dc78bc5948008a304d519ad3b6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -142,7 +146,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.3.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.3.tar.gz",
+        "sha256": "a25b7da0a3596fa45f4102b15c4329801711cceba2a530eeaff41189a46b6329"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -161,7 +166,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.2.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.2.tar.gz",
+        "sha256": "3c52165a735c2fb597d2306593ae4b17900688b90113d4115ad8480288f28ccb"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -180,7 +186,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.1.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.1.tar.gz",
+        "sha256": "f3287d2de362457047d6c498efd4b66d97cf8b1090f63965ffe694964c355e97"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -199,7 +206,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.0.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.0.tar.gz",
+        "sha256": "e81b79e073f5388a5070623136c7896244f8bbc24fd5f5255da8d5aa2e2a50e3"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -218,7 +226,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.0-rc1.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.1.0-rc1.tar.gz",
+        "sha256": "204f52ff1cfcf4826bc6137696a2e39ffa364dd2d475e0726aa95e5854f93915"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -237,7 +246,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.0.0.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.0.0.tar.gz",
+        "sha256": "24afdeb71b2e362e8a003a7ecc906e1b84fd9f56ce15ec567481d1bb33132cc7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -256,7 +266,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.0.0-rc2.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.0.0-rc2.tar.gz",
+        "sha256": "1139a8d400d3bafe881b259440cbd76c0610b1954218a52a34a0a73f3b8bb927"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -275,7 +286,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/1.0.0-rc1.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/1.0.0-rc1.tar.gz",
+        "sha256": "e96f117c8e8e7869977eee8363eb1560173d5d2e225d02cb4c15375d0538b704"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -294,7 +306,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/0.9-beta.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/0.9-beta.tar.gz",
+        "sha256": "4c15248baa594523fc34368166cdb42e766e50c58b41a73f925879f6d87ba601"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -313,7 +326,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/0.8-beta.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/0.8-beta.tar.gz",
+        "sha256": "148ac2a0075018051731f99a3e776ca564479edf79c8f884b743accc2029960e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -332,7 +346,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/0.7-beta.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/0.7-beta.tar.gz",
+        "sha256": "d41e9125e5a750e9dc43d32fd0dde5345e40dce65bf3ea080bdcfeaa20615d80"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -351,7 +366,8 @@
       "description": "Socket library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/nanomsg/nanomsg/archive/0.6-beta.tar.gz"
+        "url": "https://github.com/nanomsg/nanomsg/archive/0.6-beta.tar.gz",
+        "sha256": "d9878fd562fbed3c63bf661f62fa0f504d7efb285e6831d7c0232e2700703bb3"
       },
       "dependencies": [],
       "build_dependencies": [

@@ -63,7 +63,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.5.1/libffi-3.5.1.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.5.1/libffi-3.5.1.tar.gz",
+        "sha256": "f99eb68a67c7d54866b7706af245e87ba060d419a062474b456d3bc8d4abdbd1"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -81,7 +82,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.5.0/libffi-3.5.0.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.5.0/libffi-3.5.0.tar.gz",
+        "sha256": "8c72678628a5dd8782f08ad421d5a441e42c1c5c1b33e0bc211cbfcf1f3b3978"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -99,7 +101,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4.8/libffi-3.4.8.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.8/libffi-3.4.8.tar.gz",
+        "sha256": "bc9842a18898bfacb0ed1252c4febcc7e78fa139fd27fdc7a3e30d9d9356119b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -117,7 +120,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4.7/libffi-3.4.7.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.7/libffi-3.4.7.tar.gz",
+        "sha256": "138607dee268bdecf374adf9144c00e839e38541f75f24a1fcf18b78fda48b2d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -135,7 +139,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4.6/libffi-3.4.6.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.6/libffi-3.4.6.tar.gz",
+        "sha256": "b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -153,7 +158,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4.5/libffi-3.4.5.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.5/libffi-3.4.5.tar.gz",
+        "sha256": "96fff4e589e3b239d888d9aa44b3ff30693c2ba1617f953925a70ddebcc102b2"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -171,7 +177,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4.4/libffi-3.4.4.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.4/libffi-3.4.4.tar.gz",
+        "sha256": "d66c56ad259a82cf2a9dfc408b32bf5da52371500b84745f7fb8b645712df676"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -189,7 +196,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4.3/libffi-3.4.3.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.3/libffi-3.4.3.tar.gz",
+        "sha256": "4416dd92b6ae8fcb5b10421e711c4d3cb31203d77521a77d85d0102311e6c3b8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -207,7 +215,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4.2/libffi-3.4.2.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.2/libffi-3.4.2.tar.gz",
+        "sha256": "540fb721619a6aba3bdeef7d940d8e9e0e6d2c193595bc243241b77ff9e93620"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -225,7 +234,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4.0-rc2/libffi-3.4.0-rc2.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.0-rc2/libffi-3.4.0-rc2.tar.gz",
+        "sha256": "4ae933659f29b8e16c35c96029360512ad8f0d2a56c33eef8a1d33df85975838"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -243,7 +253,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.4-rc1/libffi-3.4-rc1.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4-rc1/libffi-3.4-rc1.tar.gz",
+        "sha256": "a151f8fdc3ae885b4cbf16528af9c7d19cdb16b335bdc2c82f9e538bbffefad1"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -261,7 +272,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.3/libffi-3.3.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.3/libffi-3.3.tar.gz",
+        "sha256": "72fba7922703ddfa7a028d513ac15a85c8d54c8d67f55fa5a4802885dc652056"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -279,7 +291,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.3-rc2/libffi-3.3-rc2.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.3-rc2/libffi-3.3-rc2.tar.gz",
+        "sha256": "653ffdfc67fbb865f39c7e5df2a071c0beb17206ebfb0a9ecb18a18f63f6b263"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -297,7 +310,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.3-rc1/libffi-3.3-rc1.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.3-rc1/libffi-3.3-rc1.tar.gz",
+        "sha256": "efda5097e53542e944f4aea13e40f4fb1299487b26d70163be304c7d098f4c26"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -315,7 +329,8 @@
       "description": "Foreign Function Interface library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libffi/libffi/releases/download/v3.3-rc0/libffi-3.3-rc0.tar.gz"
+        "url": "https://github.com/libffi/libffi/releases/download/v3.3-rc0/libffi-3.3-rc0.tar.gz",
+        "sha256": "403d67aabf1c05157855ea2b1d9950263fb6316536c8c333f5b9ab1eb2f20ecf"
       },
       "dependencies": [],
       "build_dependencies": [

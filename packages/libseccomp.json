@@ -69,7 +69,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.6/libseccomp-2.5.6.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.6/libseccomp-2.5.6.tar.gz",
+        "sha256": "04c37d72965dce218a0c94519b056e1775cf786b5260ee2b7992956c4ee38633"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -89,7 +90,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.5/libseccomp-2.5.5.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.5/libseccomp-2.5.5.tar.gz",
+        "sha256": "248a2c8a4d9b9858aa6baf52712c34afefcf9c9e94b76dce02c1c9aa25fb3375"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -109,7 +111,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.4/libseccomp-2.5.4.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.4/libseccomp-2.5.4.tar.gz",
+        "sha256": "d82902400405cf0068574ef3dc1fe5f5926207543ba1ae6f8e7a1576351dcbdb"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -129,7 +132,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.3/libseccomp-2.5.3.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.3/libseccomp-2.5.3.tar.gz",
+        "sha256": "59065c8733364725e9721ba48c3a99bbc52af921daf48df4b1e012fbc7b10a76"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -149,7 +153,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.2/libseccomp-2.5.2.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.2/libseccomp-2.5.2.tar.gz",
+        "sha256": "17a652dfb491d96be893960e9b791914936ee16c13b777a3caf562fe48cb87df"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -169,7 +174,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.1/libseccomp-2.5.1.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.1/libseccomp-2.5.1.tar.gz",
+        "sha256": "ee307e383c77aa7995abc5ada544d51c9723ae399768a97667d4cdb3c3a30d55"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -189,7 +195,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.0/libseccomp-2.5.0.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.5.0/libseccomp-2.5.0.tar.gz",
+        "sha256": "1ffa7038d2720ad191919816db3479295a4bcca1ec14e02f672539f4983014f3"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -209,7 +216,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.4/libseccomp-2.4.4.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.4/libseccomp-2.4.4.tar.gz",
+        "sha256": "4e79738d1ef3c9b7ca9769f1f8b8d84fc17143c2c1c432e53b9c64787e0ff3eb"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -229,7 +237,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.3/libseccomp-2.4.3.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.3/libseccomp-2.4.3.tar.gz",
+        "sha256": "cf15d1421997fac45b936515af61d209c4fd788af11005d212b3d0fd71e7991d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -249,7 +258,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.2/libseccomp-2.4.2.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.2/libseccomp-2.4.2.tar.gz",
+        "sha256": "b54f27b53884caacc932e75e6b44304ac83586e2abe7a83eca6daecc5440585b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -269,7 +279,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.1/libseccomp-2.4.1.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.1/libseccomp-2.4.1.tar.gz",
+        "sha256": "1ca3735249af66a1b2f762fe6e710fcc294ad7185f1cc961e5bd83f9988006e8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -289,7 +300,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.0/libseccomp-2.4.0.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.4.0/libseccomp-2.4.0.tar.gz",
+        "sha256": "2e74c7e8b54b340ad5d472e59286c6758e1e1e96c6b43c3dbdc8ddafbf0e525d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -309,7 +321,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.3.3/libseccomp-2.3.3.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.3.3/libseccomp-2.3.3.tar.gz",
+        "sha256": "7fc28f4294cc72e61c529bedf97e705c3acf9c479a8f1a3028d4cd2ca9f3b155"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -329,7 +342,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.3.2/libseccomp-2.3.2.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.3.2/libseccomp-2.3.2.tar.gz",
+        "sha256": "3ddc8c037956c0a5ac19664ece4194743f59e1ccd4adde848f4f0dae7f77bca1"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -349,7 +363,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.3.1/libseccomp-2.3.1.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.3.1/libseccomp-2.3.1.tar.gz",
+        "sha256": "ff5bdd2168790f1979e24eaa498f8606c2f2d96f08a8dc4006a2e88affa4562b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -369,7 +384,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.3.0/libseccomp-2.3.0.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.3.0/libseccomp-2.3.0.tar.gz",
+        "sha256": "d756e3a77578259a808698a50c43d44612aae3339ea42ab5b15ea983f26b901d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -389,7 +405,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.2.3/libseccomp-2.2.3.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.2.3/libseccomp-2.2.3.tar.gz",
+        "sha256": "d9b400b703cab7bb04b84b9b6e52076a630b673819d7541757bcc16467b6d49e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -409,7 +426,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.2.2/libseccomp-2.2.2.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.2.2/libseccomp-2.2.2.tar.gz",
+        "sha256": "dd34d2b161a63ea268d4e68182f0fa91eb2aa076accc8bacdc149d6061688ea5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -429,7 +447,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.2.1/libseccomp-2.2.1.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.2.1/libseccomp-2.2.1.tar.gz",
+        "sha256": "0ba1789f54786c644af54cdffc9fd0dd0a8bb2b2ee153933f658855d2851a740"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -449,7 +468,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.2.0/libseccomp-2.2.0.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.2.0/libseccomp-2.2.0.tar.gz",
+        "sha256": "5aa8a230f8529d6ee777098550245e43d2247395fdfd5a2176e28cf7236f1b10"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -469,7 +489,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.1.1/libseccomp-2.1.1.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.1.1/libseccomp-2.1.1.tar.gz",
+        "sha256": "8812c11e407c383f5ad6afb84a88e5a0224477bcfe8ff03f0c548e5abaac841c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -489,7 +510,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.1.0/libseccomp-2.1.0.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.1.0/libseccomp-2.1.0.tar.gz",
+        "sha256": "b0d6e4f0984e6632a04f0cf33c6babdb011674ba15ff208e196f037e0e09905e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -509,7 +531,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.0.0/libseccomp-2.0.0.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v2.0.0/libseccomp-2.0.0.tar.gz",
+        "sha256": "07d8308502bb87ced8f03aa84e9de598940ff6b0c7235d1654712678821f9d76"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -529,7 +552,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v1.0.1/libseccomp-1.0.1.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v1.0.1/libseccomp-1.0.1.tar.gz",
+        "sha256": "7c38fa4bcb92ec48179132e9532feee65f9dc3a00b733328a21551f028b62966"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -549,7 +573,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v1.0.0/libseccomp-1.0.0.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v1.0.0/libseccomp-1.0.0.tar.gz",
+        "sha256": "7c35493c890af509955397ea1f5d3c1a8e84a3002a64fa8c716de395e117cc4c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -569,7 +594,8 @@
       "description": "Linux seccomp library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/seccomp/libseccomp/releases/download/v0.1.0/libseccomp-0.1.0.tar.gz"
+        "url": "https://github.com/seccomp/libseccomp/releases/download/v0.1.0/libseccomp-0.1.0.tar.gz",
+        "sha256": "e940989c093c9c057aca4e1a878be48bdcdb027f876a8d4bdcd9a1405a3d7f6f"
       },
       "dependencies": [],
       "build_dependencies": [

@@ -44,7 +44,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.5.6/zstd-1.5.6.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.5.6/zstd-1.5.6.tar.gz",
+        "sha256": "8c29e06cf42aacc1eafc4077ae2ec6c6fcb96a626157e0593d5e82a34fd403c1"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -62,7 +63,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.5.5/zstd-1.5.5.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.5.5/zstd-1.5.5.tar.gz",
+        "sha256": "9c4396cc829cfae319a6e2615202e82aad41372073482fce286fac78646d3ee4"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -80,7 +82,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.5.4/zstd-1.5.4.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.5.4/zstd-1.5.4.tar.gz",
+        "sha256": "0f470992aedad543126d06efab344dc5f3e171893810455787d38347343a4424"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -98,7 +101,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.5.2/zstd-1.5.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.5.2/zstd-1.5.2.tar.gz",
+        "sha256": "7c42d56fac126929a6a85dbc73ff1db2411d04f104fae9bdea51305663a83fd0"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -116,7 +120,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.5.1/zstd-1.5.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.5.1/zstd-1.5.1.tar.gz",
+        "sha256": "e28b2f2ed5710ea0d3a1ecac3f6a947a016b972b9dd30242369010e5f53d7002"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -134,7 +139,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.5.0/zstd-1.5.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.5.0/zstd-1.5.0.tar.gz",
+        "sha256": "5194fbfa781fcf45b98c5e849651aa7b3b0a008c6b72d4a0db760f3002291e94"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -152,7 +158,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.9/zstd-1.4.9.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.9/zstd-1.4.9.tar.gz",
+        "sha256": "29ac74e19ea28659017361976240c4b5c5c24db3b89338731a6feb97c038d293"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -170,7 +177,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.8/zstd-1.4.8.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.8/zstd-1.4.8.tar.gz",
+        "sha256": "32478297ca1500211008d596276f5367c54198495cf677e9439f4791a4c69f24"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -188,7 +196,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.7/zstd-1.4.7.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.7/zstd-1.4.7.tar.gz",
+        "sha256": "192cbb1274a9672cbcceaf47b5c4e9e59691ca60a357f1d4a8b2dfa2c365d757"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -206,7 +215,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.5/zstd-1.4.5.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.5/zstd-1.4.5.tar.gz",
+        "sha256": "98e91c7c6bf162bf90e4e70fdbc41a8188b9fa8de5ad840c401198014406ce9e"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -224,7 +234,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.4/zstd-1.4.4.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.4/zstd-1.4.4.tar.gz",
+        "sha256": "59ef70ebb757ffe74a7b3fe9c305e2ba3350021a918d168a046c6300aeea9315"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -242,7 +253,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.3/zstd-1.4.3.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.3/zstd-1.4.3.tar.gz",
+        "sha256": "e88ec8d420ff228610b77fba4fbf22b9f8b9d3f223a40ef59c9c075fcdad5767"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -260,7 +272,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.2/zstd-1.4.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.2/zstd-1.4.2.tar.gz",
+        "sha256": "12730983b521f9a604c6789140fcb94fadf9a3ca99199765e33c56eb65b643c9"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -278,7 +291,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.1/zstd-1.4.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.1/zstd-1.4.1.tar.gz",
+        "sha256": "535020867eb3af61fbadfcb402335af7f52dfe44f081ccfa201e961f01751aa0"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -296,7 +310,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.4.0/zstd-1.4.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.4.0/zstd-1.4.0.tar.gz",
+        "sha256": "7f323f0e0c18488748f3d9b2d4353f00e904ea2ccd0372ea04d7f77aa1156557"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -314,7 +329,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.3.8/zstd-1.3.8.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.3.8/zstd-1.3.8.tar.gz",
+        "sha256": "293fa004dfacfbe90b42660c474920ff27093e3fb6c99f7b76e6083b21d6d48e"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -332,7 +348,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.3.7/zstd-1.3.7.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.3.7/zstd-1.3.7.tar.gz",
+        "sha256": "3277f236df0ca6edae01ae84e865470000c5a3484588fd5bc3d869877fd3573d"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -350,7 +367,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/releases/download/v1.3.6/zstd-1.3.6.tar.gz"
+        "url": "https://github.com/facebook/zstd/releases/download/v1.3.6/zstd-1.3.6.tar.gz",
+        "sha256": "e832a0c01ea033e2df1f346ac6976d8cf8f9db6416151ba4fc2cae2ac3584594"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -368,7 +386,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.5.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.5.tar.gz",
+        "sha256": "d6e1559e4cdb7c4226767d4ddc990bff5f9aab77085ff0d0490c828b025e2eea"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -386,7 +405,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.4.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.4.tar.gz",
+        "sha256": "92e41b6e8dd26bbd46248e8aa1d86f1551bc221a796277ae9362954f26d605a9"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -404,7 +424,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.3.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.3.tar.gz",
+        "sha256": "a77c47153ee7de02626c5b2a097005786b71688be61e9fb81806a011f90b297b"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -422,7 +443,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.2.tar.gz",
+        "sha256": "ac5054a3c64e6510bc1ae890d05e3d271cc33ceebc9d06ac9f08105766d2798a"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -440,7 +462,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.1.tar.gz",
+        "sha256": "312fb9dc75668addbc9c8f33c7fa198b0fc965c576386b8451397e06256eadc6"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -458,7 +481,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.3.0.tar.gz",
+        "sha256": "0fdba643b438b7cbce700dcc0e7b3e3da6d829088c63757a5984930e2f70b348"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -476,7 +500,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.2.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.2.0.tar.gz",
+        "sha256": "4a7e4593a3638276ca7f2a09dc4f38e674d8317bbea51626393ca73fc047cbfb"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -494,7 +519,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.4.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.4.tar.gz",
+        "sha256": "6aae2b586e359344cb8ecfe6917a407dc7e01b5d7d7388559714de37900fb9fb"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -512,7 +538,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.3.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.3.tar.gz",
+        "sha256": "106c532ae840a6ee4aee5258f04f3acab7b3e09b9e9584ebe94e4fbfd899af0a"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -530,7 +557,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.2.tar.gz",
+        "sha256": "980b8febb0118e22f6ed70d23b5b3e600995dbf7489c1f6d6122c1411cdda8d8"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -548,7 +576,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.1.tar.gz",
+        "sha256": "a92965a2480fecc6b7bf491106e93cbf69a298b865b6d623755b3a482d77e614"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -566,7 +595,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.1.0.tar.gz",
+        "sha256": "61cbbd28ff78f658f0564c2ccc206ac1ac6abe7f2c65c9afdca74584a104ea51"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -584,7 +614,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.0.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "197e6ef74da878cbf72844f38461bb18129d144fd5221b3598e973ecda6f5963"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -602,7 +633,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.8.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.8.1.tar.gz",
+        "sha256": "4632bee45988dd0fe3edf1e67bdf0a833895cbb1a7d1eb23ef0b7d753f8bffdd"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -620,7 +652,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.8.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.8.0.tar.gz",
+        "sha256": "297ef978fd956a503de6a303f7d58714de3300f602c7cf5e4b382a82f1483051"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -638,7 +671,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.5.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.5.tar.gz",
+        "sha256": "6800defac9a93ddb1d9673d62c78526800df71cf9f353456f8e488ba4de51061"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -656,7 +690,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.4.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.4.tar.gz",
+        "sha256": "35ab3a5084d0194e9ff08e702edb6f507eab1bfb8c09c913639241cec852e2b7"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -674,7 +709,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.3.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.3.tar.gz",
+        "sha256": "767da2a321b70d57a0f0776c39192a6c235c8f1fd7f1268eafde94a8869c3c71"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -692,7 +728,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.2.tar.gz",
+        "sha256": "71e00978fcb1a514f015ccf06187c780a4fc19a1927bd3aaabaf7246d517ba71"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -710,7 +747,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.7.1.tar.gz",
+        "sha256": "5ad9d41085e4cfc1662288b36690c5c6bb4c86483e42cf30b77dfb055f8005cc"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -728,7 +766,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.6.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.6.2.tar.gz",
+        "sha256": "f80c35b2860d66299c8457b891d05277ce4e88b9bdd1f10a431e74804404cb8f"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -746,7 +785,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.6.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.6.1.tar.gz",
+        "sha256": "0c1af4a24d5725e5dbbd8b5d56559b603d5ddfa08a081f1be38a941132a8dd94"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -764,7 +804,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.6.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.6.0.tar.gz",
+        "sha256": "f82797b4d056df53bde18c5616966c5491043d3890ae67934416a6ec259b4acf"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -782,7 +823,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.5.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.5.1.tar.gz",
+        "sha256": "c23be381911764056087a6d0280544589f2fe44daef4c9223fe08ede6def45dc"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -800,7 +842,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.5.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.5.0.tar.gz",
+        "sha256": "106f442abb3c2476b1cd52525832f154735d2d41bd0343e1e44bad9c87c954b1"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -818,7 +861,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.7.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.7.tar.gz",
+        "sha256": "026b6cdb178533370711fd7e0a0bb69160627d9537f265eabf9dd9cd731ac255"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -836,7 +880,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.6.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.6.tar.gz",
+        "sha256": "d6c0f1649644692fd012c6c6c4512245225567c5880e5ae84ecbfa597e861594"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -854,7 +899,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.5.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.5.tar.gz",
+        "sha256": "b45648f80d48d2d5a5fe6807c60947f4b95a5b341fcdb4c8b4ed136930028599"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -872,7 +918,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.4.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.4.tar.gz",
+        "sha256": "3722dde5271293a1282441012a5eb0186bc16c63c5d7e495eded779462d56c90"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -890,7 +937,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.3.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.4.3.tar.gz",
+        "sha256": "076bd2fd6ea69923567f15c544398b377c8399c7eb45616a68d8b6d5c43e7830"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -908,7 +956,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.4.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.4.2.tar.gz",
+        "sha256": "f6b5d0237a3ec4858183ace04d96b688d58985c5475b998d044e97ecee5ee4f8"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -926,7 +975,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.4.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.4.1.tar.gz",
+        "sha256": "8a79cee8eca6c1ad6a4397b6eb30e63d008c61ec5cdbe86970e62555945ee3cd"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -944,7 +994,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.4.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.4.0.tar.gz",
+        "sha256": "e72a2f07b772e5880c406915d4fded38c7351099f29c497fc9687a1b5feeb7fe"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -962,7 +1013,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.6.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.6.tar.gz",
+        "sha256": "f8fe970718d49f0dd9b7ab29f24116bfd42eb8d925dbae897cfa72882ef56da5"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -980,7 +1032,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.5.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.5.tar.gz",
+        "sha256": "7af790844313a84e9873146259558c1df4ebeb235d22e78e03ea7e3db25f2f0c"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -998,7 +1051,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.4.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.4.tar.gz",
+        "sha256": "6b5a78e94edf4651dbe89238f7b419c636e46d9d40665422eb8dcd261f8f44af"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1016,7 +1070,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.3.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.3.tar.gz",
+        "sha256": "7dcbb8faea766dc48a65efe2d4cfca7410a35486bf2469c71ac2c18a3422494c"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1034,7 +1089,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.2.tar.gz",
+        "sha256": "61826826851807c9aee5ee0376dbea6ac8127d7236df4abe58073b5f2020cfcc"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1052,7 +1108,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.1.tar.gz",
+        "sha256": "95d28ac081fccdbd7e9a68ef6f0ad98e26c75c2f5d6ae5c23e84243e96a88325"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1070,7 +1127,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.3.0.tar.gz",
+        "sha256": "49aa92a4773742859e549a1685465cbb448dd464b13b8a5cbd5b3216cb33da01"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1088,7 +1146,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.2.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.2.2.tar.gz",
+        "sha256": "85f09c1aa779431bb8e3af69f0a8090f6d4d2ed8507d9c8e91a1315213f64387"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1106,7 +1165,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.2.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.2.1.tar.gz",
+        "sha256": "3812b94fd67c740f9af6b7fa6e70a226783d89ab04c0a57474afbec5cffa9484"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1124,7 +1184,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.2.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.2.0.tar.gz",
+        "sha256": "f1656d034c739efd8df5badba19e14d94e71867b9f86135817d4c3bb8515fc6e"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1142,7 +1203,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.1.3.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.1.3.tar.gz",
+        "sha256": "09cf63192026c2a9fbf3a4b267e5899dd9561b68c3e5a439e3f0607c87dcb675"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1160,7 +1222,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.1.2.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/zstd-0.1.2.tar.gz",
+        "sha256": "e387c867f545c38b2884d3a58a3eb7347a91eb79cb7ff9a5f96570844257fbd6"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1178,7 +1241,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.1.1.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.1.1.tar.gz",
+        "sha256": "b337cd3d05b7c07f1fc315f123ad15e3a8a6c16591727505f0933ab00fdb4771"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -1196,7 +1260,8 @@
       "description": "Fast real-time compression algorithm",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.1.0.tar.gz"
+        "url": "https://github.com/facebook/zstd/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "0602279d57b47773b9ea21f30b949796a55a1efe855104c491d777b8fdb43e43"
       },
       "dependencies": [],
       "build_dependencies": [],

@@ -68,7 +68,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0998.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0998.tar.gz",
+        "sha256": "a07bbd18f09187ccf7938c063472378a0b8bc9497b559b22e6f5cdb2a43a3ffa"
       },
       "dependencies": [
         "ncurses"
@@ -98,7 +99,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0997.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0997.tar.gz",
+        "sha256": "6117a45b60cde3c0d3302a0e0a83cd611d456e7e70a86eabe724851d8dc66ea7"
       },
       "dependencies": [
         "ncurses"
@@ -128,7 +130,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0996.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0996.tar.gz",
+        "sha256": "7a5be6a9f3e53dce2500cdf002280f9fd5d982dbdcf2e720c0b5ad08043fc250"
       },
       "dependencies": [
         "ncurses"
@@ -158,7 +161,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0995.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0995.tar.gz",
+        "sha256": "91a3cf19a186b1df3a31ab9dceddd50f49dddb7f70140f19098ec2d82ae06cec"
       },
       "dependencies": [
         "ncurses"
@@ -188,7 +192,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0994.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0994.tar.gz",
+        "sha256": "90b322b36846311d73f2ecb98738c2adfa0db47692f674cb8054cc0127c612e4"
       },
       "dependencies": [
         "ncurses"
@@ -218,7 +223,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0993.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0993.tar.gz",
+        "sha256": "8a21b95c5943bc7fb8f1ee7f32b016092da95bc67270c2bf8a32d128c8ef5ba6"
       },
       "dependencies": [
         "ncurses"
@@ -248,7 +254,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0992.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0992.tar.gz",
+        "sha256": "9fbb9aa89e633b0d7bbcdd6035ba821f36699cabb6b88913eb004ef93f0c9d0f"
       },
       "dependencies": [
         "ncurses"
@@ -278,7 +285,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0991.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0991.tar.gz",
+        "sha256": "9395d62424e8db3bb1a3189cdc1bc02a965fb5d7f1af9a00040fa00ede556046"
       },
       "dependencies": [
         "ncurses"
@@ -308,7 +316,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0990.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0990.tar.gz",
+        "sha256": "d5c23a86cd21c5f94896867e54ae873b9aedab473b72c83755e3a154cd692d91"
       },
       "dependencies": [
         "ncurses"
@@ -338,7 +347,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0989.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0989.tar.gz",
+        "sha256": "e2e1074854253bab8c4fef0f2df9d9dc292397bb520d8b0044ad4e6fc7d66125"
       },
       "dependencies": [
         "ncurses"
@@ -368,7 +378,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0988.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0988.tar.gz",
+        "sha256": "ff946dc58e4965eb16876e0aab4cea887fb0f17b4c4094508e21a33630ed6dc4"
       },
       "dependencies": [
         "ncurses"
@@ -398,7 +409,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0987.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0987.tar.gz",
+        "sha256": "ce554a833345856e776adefc70de237be1b02b902062322a433b2a179c223ada"
       },
       "dependencies": [
         "ncurses"
@@ -428,7 +440,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0986.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0986.tar.gz",
+        "sha256": "06c3ef070b38fd95aa49052f17efdde232865c51e26e42d206d9dd157b030a1f"
       },
       "dependencies": [
         "ncurses"
@@ -458,7 +471,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0985.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0985.tar.gz",
+        "sha256": "b648bd95e598a886b77aeb11ac508965741b8325ebcd1afd6a7871a675b85984"
       },
       "dependencies": [
         "ncurses"
@@ -488,7 +502,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0984.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0984.tar.gz",
+        "sha256": "1a821c8fa4fe176e2713ac38ed37fe85da6785d9095233dd830e5e97f2aad681"
       },
       "dependencies": [
         "ncurses"
@@ -518,7 +533,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0983.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0983.tar.gz",
+        "sha256": "761c1086631bbf6b2804dfdf426d8ec991a00f885abb98438c643c0da06ccaac"
       },
       "dependencies": [
         "ncurses"
@@ -548,7 +564,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0982.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0982.tar.gz",
+        "sha256": "941ec2de5b6ab778b0101541fb9bfe5040d1ab4fb175dcc8278775be52bf25b0"
       },
       "dependencies": [
         "ncurses"
@@ -578,7 +595,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0981.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0981.tar.gz",
+        "sha256": "0f3da3cb6de258229d1b7c7ae2ff348a2e74073872d6934be5949860bb7d346c"
       },
       "dependencies": [
         "ncurses"
@@ -608,7 +626,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0980.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0980.tar.gz",
+        "sha256": "1c4bd9e07a17e4d72da5ff02bad93f5b0f9a7f53e2dd59d808b52bd25e0c378d"
       },
       "dependencies": [
         "ncurses"
@@ -638,7 +657,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0979.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0979.tar.gz",
+        "sha256": "998815250eccec1b89c66aee026b5d17ce01c442d79de7a687c79074a027e7f8"
       },
       "dependencies": [
         "ncurses"
@@ -668,7 +688,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0978.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0978.tar.gz",
+        "sha256": "cf83f734eb1fa2f036bf21748f66354439bc9e3e2694e1662b510799c8f1cbaf"
       },
       "dependencies": [
         "ncurses"
@@ -698,7 +719,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0977.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0977.tar.gz",
+        "sha256": "074564a84a122a279612e4df3868a8f9f130e28e48f45b2e0b8124ab7a192bd7"
       },
       "dependencies": [
         "ncurses"
@@ -728,7 +750,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0976.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0976.tar.gz",
+        "sha256": "7c7c6f6172a3ac8d6e04edbc05551261ddc6b0e331767fc125841e1e987d3537"
       },
       "dependencies": [
         "ncurses"
@@ -758,7 +781,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0975.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0975.tar.gz",
+        "sha256": "5ce4dccafb9d14f035a2d2b4fabeafebf3f47d8715dce2f2fbb043374f48bc5d"
       },
       "dependencies": [
         "ncurses"
@@ -788,7 +812,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0974.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0974.tar.gz",
+        "sha256": "38dae733a1c4663279e678b1751fd35323d39fcd1a45213192f76afb11bceccb"
       },
       "dependencies": [
         "ncurses"
@@ -818,7 +843,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0973.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0973.tar.gz",
+        "sha256": "d01adb002eeaac5f60030c4d56da3edd467b3dba700368813e2ccce4edbe446b"
       },
       "dependencies": [
         "ncurses"
@@ -848,7 +874,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0972.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0972.tar.gz",
+        "sha256": "e334f5863dba005269209a3dc959281b7a86216fa6e2cb1e3e180da0f439317b"
       },
       "dependencies": [
         "ncurses"
@@ -878,7 +905,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0971.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0971.tar.gz",
+        "sha256": "27ee9251765d0bd9a75aef74d0a68e6d99446649e80e5d44feb4694002c9cb87"
       },
       "dependencies": [
         "ncurses"
@@ -908,7 +936,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0970.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0970.tar.gz",
+        "sha256": "ab04dcf8336cc853a961462b27f5f2788982ac414953afd4e9e027c32a6ae2c1"
       },
       "dependencies": [
         "ncurses"
@@ -938,7 +967,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0969.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0969.tar.gz",
+        "sha256": "285e27840a142ba3a9cd2c2ab1dcdd2539fd8d892bc41c15c75687dfb5b0e5c3"
       },
       "dependencies": [
         "ncurses"
@@ -968,7 +998,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0968.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0968.tar.gz",
+        "sha256": "8659c2ee6306d94fd966f387930679b91fa9edfa76f050844ba66184d9ee6c91"
       },
       "dependencies": [
         "ncurses"
@@ -998,7 +1029,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0967.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0967.tar.gz",
+        "sha256": "a9746df7ccf0262949b02437ae5aa87955d151d4822937e30c5ba0a45947729c"
       },
       "dependencies": [
         "ncurses"
@@ -1028,7 +1060,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0966.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0966.tar.gz",
+        "sha256": "7250c4ef67d323869826482a5f7a3186bcea598f99bf867565b945188e3eb385"
       },
       "dependencies": [
         "ncurses"
@@ -1058,7 +1091,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0965.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0965.tar.gz",
+        "sha256": "6bce03136af1971a925f77d48df47f703e20e80dfb42dc5e855cc1133c7a96d8"
       },
       "dependencies": [
         "ncurses"
@@ -1088,7 +1122,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0964.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0964.tar.gz",
+        "sha256": "42f6dc74f8e454d590df5bb552be37226931b518fe4b51f6dd4ccd976555c85c"
       },
       "dependencies": [
         "ncurses"
@@ -1118,7 +1153,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0963.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0963.tar.gz",
+        "sha256": "eec0a28d2cd7780a156920efeda05585af7a3b5ce9ee50fc601e74a0d801f890"
       },
       "dependencies": [
         "ncurses"
@@ -1148,7 +1184,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0962.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0962.tar.gz",
+        "sha256": "bd637f9831e46446ca4213d867cb43632b69e2ad952fb87f1e711da2c2237318"
       },
       "dependencies": [
         "ncurses"
@@ -1178,7 +1215,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0961.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0961.tar.gz",
+        "sha256": "b2149717be390899d2f465fcee70b9e01ef9955863ce936261fbde937e271561"
       },
       "dependencies": [
         "ncurses"
@@ -1208,7 +1246,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0960.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0960.tar.gz",
+        "sha256": "0c0400476235daf77a420de559ff74a05c3223807e86b0c7b83031d7e5097a2f"
       },
       "dependencies": [
         "ncurses"
@@ -1238,7 +1277,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0959.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0959.tar.gz",
+        "sha256": "25b9999a57333679c321b4ba826db01686020f49bf7198f704566e42a0505bf8"
       },
       "dependencies": [
         "ncurses"
@@ -1268,7 +1308,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0958.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0958.tar.gz",
+        "sha256": "9160820f804f9337fa722acde771a4ee4ecac1cdfa96f10f8afa6aa702fa0b68"
       },
       "dependencies": [
         "ncurses"
@@ -1298,7 +1339,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0957.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0957.tar.gz",
+        "sha256": "f6d6a55593fc864af4440507ae0d6654b3e6ec735694ca17700d4289e3e2bdbd"
       },
       "dependencies": [
         "ncurses"
@@ -1328,7 +1370,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0956.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0956.tar.gz",
+        "sha256": "275bc756fe4857595033926a50b6ab59f5079f720b767811295a2f24b47dad35"
       },
       "dependencies": [
         "ncurses"
@@ -1358,7 +1401,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0955.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0955.tar.gz",
+        "sha256": "4657acf24e19ed9d3e2ece0b741421190e3525ee8071c5e8af80826e59afcffe"
       },
       "dependencies": [
         "ncurses"
@@ -1388,7 +1432,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0954.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0954.tar.gz",
+        "sha256": "0d004048da312213832af14813a9aeaedc8fab9ebafd33ee3160fd08d8293aff"
       },
       "dependencies": [
         "ncurses"
@@ -1418,7 +1463,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0953.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0953.tar.gz",
+        "sha256": "23d4d0e8a5de09881e432837ac29aac644f6f0dbdf488328b306736c69b79b48"
       },
       "dependencies": [
         "ncurses"
@@ -1448,7 +1494,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0952.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0952.tar.gz",
+        "sha256": "d6a2b91723c8bd8a9bcc2a55603a56100c9fc7417cb16fb897ad5fec51dcff1f"
       },
       "dependencies": [
         "ncurses"
@@ -1478,7 +1525,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0951.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0951.tar.gz",
+        "sha256": "a8252384cd0c018f19e09726adfbbc9973ec9d40feb1bb69848d25fe897f3448"
       },
       "dependencies": [
         "ncurses"
@@ -1508,7 +1556,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0950.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0950.tar.gz",
+        "sha256": "ff31083fdbdde49a1cd6e95ac751f194d75065d79c8d07d138a9c1afe3494b31"
       },
       "dependencies": [
         "ncurses"
@@ -1538,7 +1587,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0099.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0099.tar.gz",
+        "sha256": "ec40d9a00589b6a173b9a75b1571c32fedbd398e1605e40c0bdb89439c123b86"
       },
       "dependencies": [
         "ncurses"
@@ -1568,7 +1618,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0098.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0098.tar.gz",
+        "sha256": "24562bc92d3160eed5cae7a1e4c2b3d90d8ff1387cf16961b405dc395f47c4e4"
       },
       "dependencies": [
         "ncurses"
@@ -1598,7 +1649,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0097.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0097.tar.gz",
+        "sha256": "b5a5b5bec58d450bdc54195d7304a49cbbcddb28bfdb50ab3ab4e4a0967c5bc0"
       },
       "dependencies": [
         "ncurses"
@@ -1628,7 +1680,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0096.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0096.tar.gz",
+        "sha256": "9ab1a3ae3bb8fc7114fc68a439ca64b17943224ae812cf28ecf27d8781130a01"
       },
       "dependencies": [
         "ncurses"
@@ -1658,7 +1711,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0095.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0095.tar.gz",
+        "sha256": "172c5a80f316f79d1aae07162c473b2343a8c9a189a7f3c48ef941f9ff1a5e2a"
       },
       "dependencies": [
         "ncurses"
@@ -1688,7 +1742,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0094.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0094.tar.gz",
+        "sha256": "c86ba46e15d079af6aff8e23e2bf6109c5b0e8048c178be0150adf67bbce2a12"
       },
       "dependencies": [
         "ncurses"
@@ -1718,7 +1773,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0093.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0093.tar.gz",
+        "sha256": "0e8119249ced46d3826a02f38d3910b7cd2ed8e18b91b2f464fdd11d398a2bb1"
       },
       "dependencies": [
         "ncurses"
@@ -1748,7 +1804,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0092.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0092.tar.gz",
+        "sha256": "3154498dadf0a2023a73d79bbd4a37be3cf741ac9744e7428370896d5dc033eb"
       },
       "dependencies": [
         "ncurses"
@@ -1778,7 +1835,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0091.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0091.tar.gz",
+        "sha256": "bb7f61cae4ed4a5585f9113ce1dcea4fae3c89485fddcccc29034db48aa81b0e"
       },
       "dependencies": [
         "ncurses"
@@ -1808,7 +1866,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0090.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0090.tar.gz",
+        "sha256": "763df206352deef4f80b3237a7cd3f5b849d0c2a829ffc3d96629e1e58ddec6e"
       },
       "dependencies": [
         "ncurses"
@@ -1838,7 +1897,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0089.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0089.tar.gz",
+        "sha256": "00b74f6f41fe4fc01baa4c926a7e37afddacdb6763fec5d38f65b87d02372251"
       },
       "dependencies": [
         "ncurses"
@@ -1868,7 +1928,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0088.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0088.tar.gz",
+        "sha256": "37e37b54fa19a29d2fb8844425b91334a082e25b280ad0a3d911174b8689283b"
       },
       "dependencies": [
         "ncurses"
@@ -1898,7 +1959,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0087.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0087.tar.gz",
+        "sha256": "7b5c60c78ad27c023dc5702eb9fcb72a6acdbd67a101db222fc7d2a148e28fff"
       },
       "dependencies": [
         "ncurses"
@@ -1928,7 +1990,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0086.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0086.tar.gz",
+        "sha256": "b4bb373c5f779c36e0b3f5856abc6fab7be5575d8100649adedaba90f532d8ae"
       },
       "dependencies": [
         "ncurses"
@@ -1958,7 +2021,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0085.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0085.tar.gz",
+        "sha256": "3947cb4c85f45f1b7ab99cbd53f6fee58a6f846376882e6871f48f57c801fd3c"
       },
       "dependencies": [
         "ncurses"
@@ -1988,7 +2052,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0084.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0084.tar.gz",
+        "sha256": "6aabd6593b14d3043dc74c9fe17793d9270a7bbd502c4e5abd37b58670e0459a"
       },
       "dependencies": [
         "ncurses"
@@ -2018,7 +2083,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0083.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0083.tar.gz",
+        "sha256": "c263324d2806839020ddbe7b896df28ac1415041b09c53006277079eb0e0eb1b"
       },
       "dependencies": [
         "ncurses"
@@ -2048,7 +2114,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0082.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0082.tar.gz",
+        "sha256": "d623330b065850505b06eae22e046eee20d32ece94c7e571a9eac7f8f58bdf59"
       },
       "dependencies": [
         "ncurses"
@@ -2078,7 +2145,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0081.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0081.tar.gz",
+        "sha256": "ba31d55b4527cc718fe6876ea329404f1d05fae38050256dfa046d1fb7412027"
       },
       "dependencies": [
         "ncurses"
@@ -2108,7 +2176,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0080.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0080.tar.gz",
+        "sha256": "f66a0eb3b07581348f81493615ffcbb6f3498e4e073da067a63c511d2c9e6875"
       },
       "dependencies": [
         "ncurses"
@@ -2138,7 +2207,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0079.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0079.tar.gz",
+        "sha256": "745e33edbaa89d2a6c5a2368cb73a27965d39952fbe8bccf478a91b44a5cc4a8"
       },
       "dependencies": [
         "ncurses"
@@ -2168,7 +2238,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0078.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0078.tar.gz",
+        "sha256": "6d1741b8773dd9479e83c19a2e52f366287b1625f93ff3028ba37c2aa4a8ff24"
       },
       "dependencies": [
         "ncurses"
@@ -2198,7 +2269,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0077.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0077.tar.gz",
+        "sha256": "eee59605f562648a0b28e654439287c740ca36d30bdb8d6faa81567981d45db6"
       },
       "dependencies": [
         "ncurses"
@@ -2228,7 +2300,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0076.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0076.tar.gz",
+        "sha256": "d5dc52eef4557c2d447253a3d64aeaa4bc0212083a730fceac48e66b61fa1ed6"
       },
       "dependencies": [
         "ncurses"
@@ -2258,7 +2331,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0075.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0075.tar.gz",
+        "sha256": "455a9bdb8101388c41fe1ba0acdca6357516198295857a8aca27d36825031156"
       },
       "dependencies": [
         "ncurses"
@@ -2288,7 +2362,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0074.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0074.tar.gz",
+        "sha256": "11e517ca839c4beca38d4725488a9497e5b984a3e24e454aa2776530dd161d97"
       },
       "dependencies": [
         "ncurses"
@@ -2318,7 +2393,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0073.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0073.tar.gz",
+        "sha256": "0fd8c3d3b313a4901053af651cb3ae9372948e3004cba80b763ddd6d50ccfc20"
       },
       "dependencies": [
         "ncurses"
@@ -2348,7 +2424,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0072.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0072.tar.gz",
+        "sha256": "0b7b8f1d4717bd7de444def8e3a6f9dae3b6349b1da11dddb84c6a89f0a0630c"
       },
       "dependencies": [
         "ncurses"
@@ -2378,7 +2455,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0071.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0071.tar.gz",
+        "sha256": "455fb418be262cd0f56ce6a367a0b7361c6933b76d1bc7f8f0c1e31f9004b8a3"
       },
       "dependencies": [
         "ncurses"
@@ -2408,7 +2486,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0070.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0070.tar.gz",
+        "sha256": "ad52f244228cd7f6a12fbad3c61d2d1bc3b88d474e7e250d01ff3fcdf40daf69"
       },
       "dependencies": [
         "ncurses"
@@ -2438,7 +2517,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0069.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0069.tar.gz",
+        "sha256": "58ccf699fc0af7052588bd69c2f4e374d8d50e53bffa73fb767ae1cf5597eea4"
       },
       "dependencies": [
         "ncurses"
@@ -2468,7 +2548,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0068.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0068.tar.gz",
+        "sha256": "2694e353f3cfd7d84df194e13ddb2147246fab29d3903bb1e16c940a38d2a492"
       },
       "dependencies": [
         "ncurses"
@@ -2498,7 +2579,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0067.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0067.tar.gz",
+        "sha256": "7d4e42453ae128abc0d55ff32b9835960b66735e171c89522c6d101a4e88a918"
       },
       "dependencies": [
         "ncurses"
@@ -2528,7 +2610,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0066.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0066.tar.gz",
+        "sha256": "843b54cf1a9ce5ff5d909cca4abe674871d6a8b2e773dd105d487a58dfd65f32"
       },
       "dependencies": [
         "ncurses"
@@ -2558,7 +2641,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0065.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0065.tar.gz",
+        "sha256": "28e9226b7f2d867ee0842541025e7517e99bb217482c920722f6b84beede57b8"
       },
       "dependencies": [
         "ncurses"
@@ -2588,7 +2672,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0064.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0064.tar.gz",
+        "sha256": "8b717a93c9c0ccbf3dae2db04e4bd091196a846a994d0100277e14a9fe49734f"
       },
       "dependencies": [
         "ncurses"
@@ -2618,7 +2703,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0063.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0063.tar.gz",
+        "sha256": "a6600d409393876ad578958dbe1ecc299aadedbfa4f529c505e84f8ea320b124"
       },
       "dependencies": [
         "ncurses"
@@ -2648,7 +2734,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0062.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0062.tar.gz",
+        "sha256": "cd2fc54a6a5c588e81119d14feb93b0c430d68b97d00e9bd3e91ff44c84ffe36"
       },
       "dependencies": [
         "ncurses"
@@ -2678,7 +2765,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0061.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0061.tar.gz",
+        "sha256": "e3c253297730e86dde5abe0a1bdb6f2367d11c75c5c72f86575597299a3e448e"
       },
       "dependencies": [
         "ncurses"
@@ -2708,7 +2796,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0060.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0060.tar.gz",
+        "sha256": "0864b82f9a4fb683ebc59f73210a5bb9576842c73451c3d2ad8b5ae286734bd9"
       },
       "dependencies": [
         "ncurses"
@@ -2738,7 +2827,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0059.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0059.tar.gz",
+        "sha256": "7463ef80dc13d6a26cef1fa65a8f33c618ed4e324b1e7d133a2458aba1c0848a"
       },
       "dependencies": [
         "ncurses"
@@ -2768,7 +2858,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0058.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0058.tar.gz",
+        "sha256": "d9827dd000a5d6655540fe99ac76db4f4c4163c861363995ba05684892e40d3e"
       },
       "dependencies": [
         "ncurses"
@@ -2798,7 +2889,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0057.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0057.tar.gz",
+        "sha256": "99a5c5889ec1f067ccf20ceeab3faf48048b41e62f57a1a645353af8eb4d65db"
       },
       "dependencies": [
         "ncurses"
@@ -2828,7 +2920,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0056.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0056.tar.gz",
+        "sha256": "e78f4400362e8e98ffecbe33b79fb007127b19457381667457a2ec26ef6aa047"
       },
       "dependencies": [
         "ncurses"
@@ -2858,7 +2951,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0055.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0055.tar.gz",
+        "sha256": "b89014a24f8161e131c85a38e3c782a47b957a9a5a2037ffa1284ffcce4ab252"
       },
       "dependencies": [
         "ncurses"
@@ -2888,7 +2982,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0054.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0054.tar.gz",
+        "sha256": "08adfd79dc2d66e34711cc4296632c05a546c0f666d1e7cdc9645c276e958a69"
       },
       "dependencies": [
         "ncurses"
@@ -2918,7 +3013,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0053.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0053.tar.gz",
+        "sha256": "995e221c168b701a23d7fa0b338558b40f31bdc876f3cd43072b646002403fd6"
       },
       "dependencies": [
         "ncurses"
@@ -2948,7 +3044,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0052.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0052.tar.gz",
+        "sha256": "d6799f00004d649d447eac55cdebfef28d900d509b67d478a0080822316fb0f2"
       },
       "dependencies": [
         "ncurses"
@@ -2978,7 +3075,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0051.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0051.tar.gz",
+        "sha256": "2703939f95648728301aa4560f9adb4fe1960f5584579253e81ef69b18dfd38a"
       },
       "dependencies": [
         "ncurses"
@@ -3008,7 +3106,8 @@
       "description": "Vi IMproved text editor",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/vim/vim/archive/v9.1.0050.tar.gz"
+        "url": "https://github.com/vim/vim/archive/v9.1.0050.tar.gz",
+        "sha256": "a520a9858eb802dca493d98448a4c53140c46e8eebb6d0655f9c20cdcec6b227"
       },
       "dependencies": [
         "ncurses"

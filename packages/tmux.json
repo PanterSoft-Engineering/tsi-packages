@@ -78,7 +78,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.6/tmux-3.6.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.6/tmux-3.6.tar.gz",
+        "sha256": "136db80cfbfba617a103401f52874e7c64927986b65b1b700350b6058ad69607"
       },
       "dependencies": [
         "ncurses",
@@ -101,7 +102,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.5a/tmux-3.5a.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.5a/tmux-3.5a.tar.gz",
+        "sha256": "16216bd0877170dfcc64157085ba9013610b12b082548c7c9542cc0103198951"
       },
       "dependencies": [
         "ncurses",
@@ -124,7 +126,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.5/tmux-3.5.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.5/tmux-3.5.tar.gz",
+        "sha256": "2fe01942e7e7d93f524a22f2c883822c06bc258a4d61dba4b407353d7081950f"
       },
       "dependencies": [
         "ncurses",
@@ -147,7 +150,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.4/tmux-3.4.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.4/tmux-3.4.tar.gz",
+        "sha256": "551ab8dea0bf505c0ad6b7bb35ef567cdde0ccb84357df142c254f35a23e19aa"
       },
       "dependencies": [
         "ncurses",
@@ -170,7 +174,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.3a/tmux-3.3a.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.3a/tmux-3.3a.tar.gz",
+        "sha256": "e4fd347843bd0772c4f48d6dde625b0b109b7a380ff15db21e97c11a4dcdf93f"
       },
       "dependencies": [
         "ncurses",
@@ -193,7 +198,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.3/tmux-3.3.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.3/tmux-3.3.tar.gz",
+        "sha256": "b2382ac391f6a1c5b93293016cdc9488337d9a04b9d611ae05eac164740351dc"
       },
       "dependencies": [
         "ncurses",
@@ -216,7 +222,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.2a/tmux-3.2a.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.2a/tmux-3.2a.tar.gz",
+        "sha256": "551553a4f82beaa8dadc9256800bcc284d7c000081e47aa6ecbb6ff36eacd05f"
       },
       "dependencies": [
         "ncurses",
@@ -239,7 +246,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.2/tmux-3.2.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.2/tmux-3.2.tar.gz",
+        "sha256": "664d345338c11cbe429d7ff939b92a5191e231a7c1ef42f381cebacb1e08a399"
       },
       "dependencies": [
         "ncurses",
@@ -262,7 +270,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.1c/tmux-3.1c.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.1c/tmux-3.1c.tar.gz",
+        "sha256": "918f7220447bef33a1902d4faff05317afd9db4ae1c9971bef5c787ac6c88386"
       },
       "dependencies": [
         "ncurses",
@@ -285,7 +294,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.1b/tmux-3.1b.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.1b/tmux-3.1b.tar.gz",
+        "sha256": "d93f351d50af05a75fe6681085670c786d9504a5da2608e481c47cf5e1486db9"
       },
       "dependencies": [
         "ncurses",
@@ -308,7 +318,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.1a/tmux-3.1a.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.1a/tmux-3.1a.tar.gz",
+        "sha256": "10687cbb02082b8b9e076cf122f1b783acc2157be73021b4bedb47e958f4e484"
       },
       "dependencies": [
         "ncurses",
@@ -331,7 +342,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.1/tmux-3.1.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.1/tmux-3.1.tar.gz",
+        "sha256": "979bf38db2c36193de49149aaea5c540d18e01ccc27cf76e2aff5606bd186722"
       },
       "dependencies": [
         "ncurses",
@@ -354,7 +366,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.0a/tmux-3.0a.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.0a/tmux-3.0a.tar.gz",
+        "sha256": "4ad1df28b4afa969e59c08061b45082fdc49ff512f30fc8e43217d7b0e5f8db9"
       },
       "dependencies": [
         "ncurses",
@@ -377,7 +390,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/3.0/tmux-3.0.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/3.0/tmux-3.0.tar.gz",
+        "sha256": "9edcd78df80962ee2e6471a8f647602be5ded62bb41c574172bb3dc3d0b9b4b4"
       },
       "dependencies": [
         "ncurses",
@@ -400,7 +414,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.9a/tmux-2.9a.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.9a/tmux-2.9a.tar.gz",
+        "sha256": "839d167a4517a6bffa6b6074e89a9a8630547b2dea2086f1fad15af12ab23b25"
       },
       "dependencies": [
         "ncurses",
@@ -423,7 +438,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.9/tmux-2.9.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.9/tmux-2.9.tar.gz",
+        "sha256": "34901232f486fd99f3a39e864575e658b5d49f43289ccc6ee57c365f2e2c2980"
       },
       "dependencies": [
         "ncurses",
@@ -446,7 +462,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.8/tmux-2.8.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.8/tmux-2.8.tar.gz",
+        "sha256": "7f6bf335634fafecff878d78de389562ea7f73a7367f268b66d37ea13617a2ba"
       },
       "dependencies": [
         "ncurses",
@@ -469,7 +486,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.7/tmux-2.7.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.7/tmux-2.7.tar.gz",
+        "sha256": "9ded7d100313f6bc5a87404a4048b3745d61f2332f99ec1400a7c4ed9485d452"
       },
       "dependencies": [
         "ncurses",
@@ -492,7 +510,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.6/tmux-2.6.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.6/tmux-2.6.tar.gz",
+        "sha256": "b17cd170a94d7b58c0698752e1f4f263ab6dc47425230df7e53a6435cc7cd7e8"
       },
       "dependencies": [
         "ncurses",
@@ -515,7 +534,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.5/tmux-2.5.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.5/tmux-2.5.tar.gz",
+        "sha256": "ae135ec37c1bf6b7750a84e3a35e93d91033a806943e034521c8af51b12d95df"
       },
       "dependencies": [
         "ncurses",
@@ -538,7 +558,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.4/tmux-2.4.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.4/tmux-2.4.tar.gz",
+        "sha256": "757d6b13231d0d9dd48404968fc114ac09e005d475705ad0cd4b7166f799b349"
       },
       "dependencies": [
         "ncurses",
@@ -561,7 +582,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.3/tmux-2.3.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.3/tmux-2.3.tar.gz",
+        "sha256": "55313e132f0f42de7e020bf6323a1939ee02ab79c48634aa07475db41573852b"
       },
       "dependencies": [
         "ncurses",
@@ -584,7 +606,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.2/tmux-2.2.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.2/tmux-2.2.tar.gz",
+        "sha256": "bc28541b64f99929fe8e3ae7a02291263f3c97730781201824c0f05d7c8e19e4"
       },
       "dependencies": [
         "ncurses",
@@ -607,7 +630,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.1/tmux-2.1.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.1/tmux-2.1.tar.gz",
+        "sha256": "31564e7bf4bcef2defb3cb34b9e596bd43a3937cad9e5438701a81a5a9af6176"
       },
       "dependencies": [
         "ncurses",
@@ -630,7 +654,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/2.0/tmux-2.0.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/2.0/tmux-2.0.tar.gz",
+        "sha256": "795f4b4446b0ea968b9201c25e8c1ef8a6ade710ebca4657dd879c35916ad362"
       },
       "dependencies": [
         "ncurses",
@@ -653,7 +678,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.9a/tmux-1.9a.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.9a/tmux-1.9a.tar.gz",
+        "sha256": "c5e3b22b901cf109b20dab54a4a651f0471abd1f79f6039d79b250d21c2733f5"
       },
       "dependencies": [
         "ncurses",
@@ -676,7 +702,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.9/tmux-1.9.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.9/tmux-1.9.tar.gz",
+        "sha256": "3ee6ca093513aca816e9d3cc62f9f2ab89b1d2a5a237ed967957ebedd99a1e27"
       },
       "dependencies": [
         "ncurses",
@@ -699,7 +726,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.8/tmux-1.8.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.8/tmux-1.8.tar.gz",
+        "sha256": "f265401ca890f8223e09149fcea5abcd6dfe75d597ab106e172b01e9d0c9cd44"
       },
       "dependencies": [
         "ncurses",
@@ -722,7 +750,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.7/tmux-1.7.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.7/tmux-1.7.tar.gz",
+        "sha256": "68346bda11cf7d86591e663b94b98576332ac88c2890df26acb080f4440f9e7b"
       },
       "dependencies": [
         "ncurses",
@@ -745,7 +774,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.6/tmux-1.6.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.6/tmux-1.6.tar.gz",
+        "sha256": "faee08ba1bd8c22537cd5b7458881d1bdb4985df88ed6bc5967c56881a7efbd6"
       },
       "dependencies": [
         "ncurses",
@@ -768,7 +798,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.5/tmux-1.5.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.5/tmux-1.5.tar.gz",
+        "sha256": "eb8215b57c05b765d2446d9acb2bc5edcdb3eb4ea31af89ee127a27e90056306"
       },
       "dependencies": [
         "ncurses",
@@ -791,7 +822,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.4/tmux-1.4.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.4/tmux-1.4.tar.gz",
+        "sha256": "c7e005f32e256b8ece214b71c51947f4081af8c5f0400083e4adaac2c258bbc7"
       },
       "dependencies": [
         "ncurses",
@@ -814,7 +846,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.3/tmux-1.3.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.3/tmux-1.3.tar.gz",
+        "sha256": "72c2d6f1c30fb4ccbd29b530a7d8a08e67c9c2d87ac8d67e3806561670fc0362"
       },
       "dependencies": [
         "ncurses",
@@ -837,7 +870,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.2/tmux-1.2.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.2/tmux-1.2.tar.gz",
+        "sha256": "af3f2678ae631ab3f7973b646aff2f8757e9e00935a5984c23058da4f723491d"
       },
       "dependencies": [
         "ncurses",
@@ -860,7 +894,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.1/tmux-1.1.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.1/tmux-1.1.tar.gz",
+        "sha256": "b3626ecb74185c5764be658fd359c3fe29ffbe5d1936de81d6628b686558436a"
       },
       "dependencies": [
         "ncurses",
@@ -883,7 +918,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/1.0/tmux-1.0.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/1.0/tmux-1.0.tar.gz",
+        "sha256": "f260fef8293b3eec795b21d3b561049b758c482dc6a04dba09fdce10ef8d3a6b"
       },
       "dependencies": [
         "ncurses",
@@ -906,7 +942,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/0.9/tmux-0.9.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/0.9/tmux-0.9.tar.gz",
+        "sha256": "c862133ccf7610cc806211b6c6ac39b74afb2385916c664972336e71fa95ee91"
       },
       "dependencies": [
         "ncurses",
@@ -929,7 +966,8 @@
       "description": "Terminal multiplexer",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/tmux/tmux/releases/download/0.8/tmux-0.8.tar.gz"
+        "url": "https://github.com/tmux/tmux/releases/download/0.8/tmux-0.8.tar.gz",
+        "sha256": "e160d83c7fec15c2733bb229883d07c07e88bee3ccf9ba85ed3c1b2c06b9f4e3"
       },
       "dependencies": [
         "ncurses",

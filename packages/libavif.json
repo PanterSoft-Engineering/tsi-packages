@@ -56,7 +56,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.2.1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.2.1.tar.gz",
+        "sha256": "9c859c7c12ccb0f407511bfe303e6a7247f5f6738f54852662c6df8048daddf4"
       },
       "dependencies": [
         "libpng",
@@ -79,7 +80,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.2.0.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.2.0.tar.gz",
+        "sha256": "2182f4900d1a9617cee89746922a58dd825f2a3547f23907b8d78dc3685f7d8c"
       },
       "dependencies": [
         "libpng",
@@ -102,7 +104,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.1.1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.1.1.tar.gz",
+        "sha256": "914662e16245e062ed73f90112fbb4548241300843a7772d8d441bb6859de45b"
       },
       "dependencies": [
         "libpng",
@@ -125,7 +128,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.1.0.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.1.0.tar.gz",
+        "sha256": "edb31951005d7a143be1724f24825809599a4832073add50eaf987733defb5c8"
       },
       "dependencies": [
         "libpng",
@@ -148,7 +152,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.4.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.4.tar.gz",
+        "sha256": "dc56708c83a4b934a8af2b78f67f866ba2fb568605c7cf94312acf51ee57d146"
       },
       "dependencies": [
         "libpng",
@@ -171,7 +176,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.3.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.3.tar.gz",
+        "sha256": "35e3cb3cd7158209dcc31d3bf222036de5b9597e368a90e18449ecc89bb86a19"
       },
       "dependencies": [
         "libpng",
@@ -194,7 +200,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.2.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.2.tar.gz",
+        "sha256": "de8bf79488c5b523b77358df8b85ae69c3078e6b3f1636fc1f313f952269ad20"
       },
       "dependencies": [
         "libpng",
@@ -217,7 +224,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.1.tar.gz",
+        "sha256": "398fe7039ce35db80fe7da8d116035924f2c02ea4a4aa9f4903df6699287599c"
       },
       "dependencies": [
         "libpng",
@@ -240,7 +248,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.0.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "410f85cf0d13f403b41197c0774da469f5d73b89aa06d40fc726165377f215a0"
       },
       "dependencies": [
         "libpng",
@@ -263,7 +272,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.11.1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.11.1.tar.gz",
+        "sha256": "0eb49965562a0e5e5de58389650d434cff32af84c34185b6c9b7b2fccae06d4e"
       },
       "dependencies": [
         "libpng",
@@ -286,7 +296,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.11.1-rc1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.11.1-rc1.tar.gz",
+        "sha256": "c4eabb9b627f94f5e671dd70a17f231619a8353492419074f059771115d20d0b"
       },
       "dependencies": [
         "libpng",
@@ -309,7 +320,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.11.0.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.11.0.tar.gz",
+        "sha256": "0c34937f5a1f2e105734dba2fc6dc4d9b12636e17964df705d3d96c5aa52667c"
       },
       "dependencies": [
         "libpng",
@@ -332,7 +344,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.10.1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.10.1.tar.gz",
+        "sha256": "66e82854ceb84a3e542bc140a343bc90e56c68f3ecb4fff63e636c136ed9a05e"
       },
       "dependencies": [
         "libpng",
@@ -355,7 +368,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.10.0.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.10.0.tar.gz",
+        "sha256": "d289e5029cb3853630ca85716b25b5fb9cdec51f8bd537b05f43b3325b480ab0"
       },
       "dependencies": [
         "libpng",
@@ -378,7 +392,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.9.3.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.9.3.tar.gz",
+        "sha256": "bcd9a1f57f982a9615eb7e2faf87236dc88eb1d0c886f3471c7440ead605060d"
       },
       "dependencies": [
         "libpng",
@@ -401,7 +416,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.9.2.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.9.2.tar.gz",
+        "sha256": "d6607d654adc40a392da83daa72a4ff802cd750c045a68131c9305639c10fc5c"
       },
       "dependencies": [
         "libpng",
@@ -424,7 +440,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.9.1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.9.1.tar.gz",
+        "sha256": "8526f3fff34a05a51d7c703cdcf1d0d38c939b5b6dd4bb7d3a3405ddad88186c"
       },
       "dependencies": [
         "libpng",
@@ -447,7 +464,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.9.0.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.9.0.tar.gz",
+        "sha256": "ea1603fc18e7dd20cf01f0b405156576886ecb5df84db8c0e87187cd2f8a00f4"
       },
       "dependencies": [
         "libpng",
@@ -470,7 +488,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.8.3.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.8.3.tar.gz",
+        "sha256": "0527720a493a08cfcd56cae2fe10e8c674112ebf1a6e1c30d38fca5bb2a504b2"
       },
       "dependencies": [
         "libpng",
@@ -493,7 +512,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.8.2.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.8.2.tar.gz",
+        "sha256": "1b79ec439d446dfd659098d36401b4d2df77dd19d53d7d944ade7164b3ef28a2"
       },
       "dependencies": [
         "libpng",
@@ -516,7 +536,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.8.1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.8.1.tar.gz",
+        "sha256": "27d39b69151fd090f26e10779ec79876af44876d180edda77beafa8e7e7aca26"
       },
       "dependencies": [
         "libpng",
@@ -539,7 +560,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.8.0.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.8.0.tar.gz",
+        "sha256": "c917f4a27add61b8ad15f328090942d519460b71219f31e60e5fe6aa8cf3dc4e"
       },
       "dependencies": [
         "libpng",
@@ -562,7 +584,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.7.3.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.7.3.tar.gz",
+        "sha256": "a4ce03649c58ec9f3dc6ab2b7cf7d58474b149acf1e4c563be4081bad60ed2dd"
       },
       "dependencies": [
         "libpng",
@@ -585,7 +608,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.7.2.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.7.2.tar.gz",
+        "sha256": "b9c1a33cc6a3bf579326241475bedc9f8076694c812243983d9b32962246eb75"
       },
       "dependencies": [
         "libpng",
@@ -608,7 +632,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.7.1.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.7.1.tar.gz",
+        "sha256": "bd48009aed6defc3a76c991612e1d2e3e255f6ec1840db0d562a9e84094da674"
       },
       "dependencies": [
         "libpng",
@@ -631,7 +656,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.7.0.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.7.0.tar.gz",
+        "sha256": "dab591ae59aab87909ee171c830581b8c6a38e283b8a8a3b9645f0d32cd1957b"
       },
       "dependencies": [
         "libpng",
@@ -654,7 +680,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.6.4.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.6.4.tar.gz",
+        "sha256": "197d93d20a6090627c1c7abf0449c8476534eeaed59fe9cc09b6e7ed7aaf9489"
       },
       "dependencies": [
         "libpng",
@@ -677,7 +704,8 @@
       "description": "AV1 Image File Format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.6.3.tar.gz"
+        "url": "https://github.com/AOMediaCodec/libavif/archive/refs/tags/v0.6.3.tar.gz",
+        "sha256": "5fb0a589931cb62d861812ed7510f50664f4142222e5cc50b2a871c2885f542e"
       },
       "dependencies": [
         "libpng",

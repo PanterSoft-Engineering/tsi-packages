@@ -54,7 +54,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.12.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.12.tar.gz",
+        "sha256": "f1d10cb058c97c953b4c0c446b11e9177e8c8b32a5a88b309f23fdd389e26370"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -78,7 +79,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.11.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.11.tar.gz",
+        "sha256": "462c35ef21d67e50490f8684c76641ee2c7796e83d43de796852ef4e40662e33"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -102,7 +104,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.10.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.10.tar.gz",
+        "sha256": "0a687616a6886cd82b746b79c4e33dc40b8d7c0c6e24d0f6f3fd7cf41886bf53"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -126,7 +129,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.9.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.9.tar.gz",
+        "sha256": "897b1153b55543e8b92a5a3eb9b906537a5fedcf8afaf241f8b8787940c79f8d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -150,7 +154,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.8.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.8.tar.gz",
+        "sha256": "3ed7891d1b2bbe743ef3fb6d0a4970e630aa02d7c7bd3b0212791fb7be815984"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -174,7 +179,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.7.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.7.tar.gz",
+        "sha256": "56202ad443c50e684dde3692819be3b91bbe003e1c14bf5abfa11973669978c1"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -198,7 +204,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.6.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.6.tar.gz",
+        "sha256": "682f06733e6db6402c1f904cbbe12b94942a49effc872c9e01db3d7b180917cc"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -222,7 +229,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.5.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.5.tar.gz",
+        "sha256": "456f5f882165630f0dc7b75e8fd53bd01a955d5d4720729b4323097e6e9f2a98"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -246,7 +254,8 @@
       "description": "Linux io_uring library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.4.tar.gz"
+        "url": "https://github.com/axboe/liburing/archive/refs/tags/liburing-2.4.tar.gz",
+        "sha256": "2398ec82d967a6f903f3ae1fd4541c754472d3a85a584dc78c5da2fabc90706b"
       },
       "dependencies": [],
       "build_dependencies": [

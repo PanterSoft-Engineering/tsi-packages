@@ -38,7 +38,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.76.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.76.0-pre1.tar.gz",
+        "sha256": "2560238ec96729fce0b575f39778e5607184b41fb668002fc102f79f49f140ba"
       },
       "dependencies": [
         "protobuf",
@@ -65,7 +66,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.75.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.75.1.tar.gz",
+        "sha256": "486d5e32b3627926476a9a472f9792e4d7fe4e89c962473f1296183f76c6b032"
       },
       "dependencies": [
         "protobuf",
@@ -92,7 +94,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.75.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.75.0.tar.gz",
+        "sha256": "31d6c01c3bfa0a3584532665715e487703eb10d76bb30b4875e57d139c13bbf9"
       },
       "dependencies": [
         "protobuf",
@@ -119,7 +122,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.75.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.75.0-pre1.tar.gz",
+        "sha256": "5eb5120b8cb1e2998f4d0b09f082f4f3a9d06ca94d88cfeb0813a55616555973"
       },
       "dependencies": [
         "protobuf",
@@ -146,7 +150,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.74.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.74.1.tar.gz",
+        "sha256": "7bf97c11cf3808d650a3a025bbf9c5f922c844a590826285067765dfd055d228"
       },
       "dependencies": [
         "protobuf",
@@ -173,7 +178,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.74.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.74.0.tar.gz",
+        "sha256": "dd6a2fa311ba8441bbefd2764c55b99136ff10f7ea42954be96006a2723d33fc"
       },
       "dependencies": [
         "protobuf",
@@ -200,7 +206,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.74.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.74.0-pre2.tar.gz",
+        "sha256": "d86e54bbe79470f6611f8a498df513150a314a7fafc1645261cb3fe52cb74004"
       },
       "dependencies": [
         "protobuf",
@@ -227,7 +234,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.74.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.74.0-pre1.tar.gz",
+        "sha256": "f2ed899c713b01e63aaef9bd04bf219c10e97bc71f4222ec939961f415c1176a"
       },
       "dependencies": [
         "protobuf",
@@ -254,7 +262,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.73.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.73.1.tar.gz",
+        "sha256": "e11fd9b963c617de53d08a84f41359164b123f2e8e4180644706688fc9de43d9"
       },
       "dependencies": [
         "protobuf",
@@ -281,7 +290,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.73.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.73.0.tar.gz",
+        "sha256": "00865dbc3d7689fd9c5c7d0a10822a4eae175ca692870433b64106abcb1294a0"
       },
       "dependencies": [
         "protobuf",
@@ -308,7 +318,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.73.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.73.0-pre2.tar.gz",
+        "sha256": "eca156adb79c921c146c7d8330454da851b6f3f82030375e0e09cb4199e112bd"
       },
       "dependencies": [
         "protobuf",
@@ -335,7 +346,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.73.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.73.0-pre1.tar.gz",
+        "sha256": "c2d5837086286f303dd88a9701dddca37a008babd0a5b91692e7415d05235dab"
       },
       "dependencies": [
         "protobuf",
@@ -362,7 +374,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.72.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.72.2.tar.gz",
+        "sha256": "ae14a0de222485fd6e3baf52028c74acbd9ad8d685c813580401d3832cfae9f1"
       },
       "dependencies": [
         "protobuf",
@@ -389,7 +402,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.72.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.72.1.tar.gz",
+        "sha256": "8caafd69b78c514410962abd32b17981cc97cf72f09ae763395bb57b8fa0a320"
       },
       "dependencies": [
         "protobuf",
@@ -416,7 +430,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.72.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.72.0.tar.gz",
+        "sha256": "4a8aa99d5e24f80ea6b7ec95463e16af5bd91aa805e26c661ef6491ae3d2d23c"
       },
       "dependencies": [
         "protobuf",
@@ -443,7 +458,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.72.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.72.0-pre1.tar.gz",
+        "sha256": "05a21b2d85c5f22a28ea7b5061080a9163f175f3deab0497a325455cd24bbe4a"
       },
       "dependencies": [
         "protobuf",
@@ -470,7 +486,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.71.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.71.2.tar.gz",
+        "sha256": "2f924695e28438338daa8fc97ef1ad97faff7ab8b0e92eaaabd8d44448dfadc7"
       },
       "dependencies": [
         "protobuf",
@@ -497,7 +514,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.71.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.71.1.tar.gz",
+        "sha256": "cfb80ec62db7b40c90154fa72d1d492b431f5b041e315aad533cbb3bc47b1674"
       },
       "dependencies": [
         "protobuf",
@@ -524,7 +542,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.71.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.71.0.tar.gz",
+        "sha256": "0d631419e54ec5b29def798623ee3bf5520dac77abeab3284ef7027ec2363f91"
       },
       "dependencies": [
         "protobuf",
@@ -551,7 +570,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.71.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.71.0-pre3.tar.gz",
+        "sha256": "c23e5f106002af1aea936afb2cf026bc1be1f346b8086ca7863819e4e61afd56"
       },
       "dependencies": [
         "protobuf",
@@ -578,7 +598,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.71.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.71.0-pre2.tar.gz",
+        "sha256": "666b792b329fec8f4490ad2b5423345523d597add25ee57c1bfdb53fa0d34f8a"
       },
       "dependencies": [
         "protobuf",
@@ -605,7 +626,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.70.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.70.2.tar.gz",
+        "sha256": "92f240f7267ed6cd8ba2be4c59a3b5b6ec0c4b4c466071b1e1d62165b25acf64"
       },
       "dependencies": [
         "protobuf",
@@ -632,7 +654,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.70.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.70.1.tar.gz",
+        "sha256": "c4e85806a3a23fd2a78a9f8505771ff60b2beef38305167d50f5e8151728e426"
       },
       "dependencies": [
         "protobuf",
@@ -659,7 +682,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.70.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.70.0.tar.gz",
+        "sha256": "3c95034f6b23ce7d286e2e7b5f3f4f223720b8bb3f5a9662ff96b7013b2c3c26"
       },
       "dependencies": [
         "protobuf",
@@ -686,7 +710,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.70.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.70.0-pre1.tar.gz",
+        "sha256": "dae47b98d7d72d6ccc933b5bcc3edf646a6010dcc007d00fa5f02b18383ab796"
       },
       "dependencies": [
         "protobuf",
@@ -713,7 +738,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.69.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.69.0.tar.gz",
+        "sha256": "cd256d91781911d46a57506978b3979bfee45d5086a1b6668a3ae19c5e77f8dc"
       },
       "dependencies": [
         "protobuf",
@@ -740,7 +766,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.69.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.69.0-pre1.tar.gz",
+        "sha256": "390cbcf4f3a2f45b4086f6f33d1483487c857ad7aa975304d3d133e78b89abb2"
       },
       "dependencies": [
         "protobuf",
@@ -767,7 +794,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.68.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.68.2.tar.gz",
+        "sha256": "afbc5d78d6ba6d509cc6e264de0d49dcd7304db435cbf2d630385bacf49e066c"
       },
       "dependencies": [
         "protobuf",
@@ -794,7 +822,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.68.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.68.1.tar.gz",
+        "sha256": "c8bb8a695208a15f6176146534b42b84806f3080ddd29fe89128a32ed943634b"
       },
       "dependencies": [
         "protobuf",
@@ -821,7 +850,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.68.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.68.0.tar.gz",
+        "sha256": "86f0f28b75b1562c82b7fc5d436b4f5f5da6cb8d67f59e9fec5f8aa1fe924037"
       },
       "dependencies": [
         "protobuf",
@@ -848,7 +878,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.68.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.68.0-pre1.tar.gz",
+        "sha256": "30a5eb0a8d14f3ac2206a86bf878708bf85a74eb8761e487e619ff4b24894252"
       },
       "dependencies": [
         "protobuf",
@@ -875,7 +906,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.67.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.67.1.tar.gz",
+        "sha256": "d74f8e99a433982a12d7899f6773e285c9824e1d9a173ea1d1fb26c9bd089299"
       },
       "dependencies": [
         "protobuf",
@@ -902,7 +934,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.67.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.67.0.tar.gz",
+        "sha256": "af0638f73e4452e22e295f8b3f452518234254104713a08497f3d3aaa76733ad"
       },
       "dependencies": [
         "protobuf",
@@ -929,7 +962,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.67.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.67.0-pre1.tar.gz",
+        "sha256": "16916f5fb5626994042edbdb7c0ce980177ba640c21b9ece351b9f99d2b0ff2d"
       },
       "dependencies": [
         "protobuf",
@@ -956,7 +990,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.66.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.66.2.tar.gz",
+        "sha256": "1343e2d0c4cbd36cbfbbe4c7305a5529a7a044212c57b9dbfd929a6ceda285f4"
       },
       "dependencies": [
         "protobuf",
@@ -983,7 +1018,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.66.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.66.1.tar.gz",
+        "sha256": "79ed4ab72fa9589b20f8b0b76c16e353e4cfec1d773d33afad605d97b5682c61"
       },
       "dependencies": [
         "protobuf",
@@ -1010,7 +1046,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.66.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.66.0.tar.gz",
+        "sha256": "eacf07e6354b6a30056b0338027b20c7f5a1da556a674d108cea1b8938d7abec"
       },
       "dependencies": [
         "protobuf",
@@ -1037,7 +1074,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre5.tar.gz",
+        "sha256": "6494c9f647d95309d80788b84f01aa75a63426160f9458c571fdb59dc0a91351"
       },
       "dependencies": [
         "protobuf",
@@ -1064,7 +1102,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre4.tar.gz",
+        "sha256": "15e3905dfe203d47ed82a674d29603a6b2bdaf7740fca97db57b8641e788445b"
       },
       "dependencies": [
         "protobuf",
@@ -1091,7 +1130,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre3.tar.gz",
+        "sha256": "a3d9ca9c196de8776d98090dcf39e0cb9b75492cecb093f4209be7c549f327f0"
       },
       "dependencies": [
         "protobuf",
@@ -1118,7 +1158,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre2.tar.gz",
+        "sha256": "01c78f616808fe519e33e3b181e70e373fe368ead5a75c65738c728ee7560b6f"
       },
       "dependencies": [
         "protobuf",
@@ -1145,7 +1186,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.66.0-pre1.tar.gz",
+        "sha256": "7de9753e789d4335a0b5d44b390afcf3e5581eb0a86a561afbb3f0b68051063f"
       },
       "dependencies": [
         "protobuf",
@@ -1172,7 +1214,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.65.5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.65.5.tar.gz",
+        "sha256": "bdab9cb52e3ee703d6c09d15716bcc10a150b2e9e414182e5b375d32050dba84"
       },
       "dependencies": [
         "protobuf",
@@ -1199,7 +1242,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.65.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.65.4.tar.gz",
+        "sha256": "853b4ff0e1c3e1c4e19f8cc77bbab402981920997716003cea6db9970657f8c9"
       },
       "dependencies": [
         "protobuf",
@@ -1226,7 +1270,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.65.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.65.3.tar.gz",
+        "sha256": "6af9928520800691fa353603d5e810fb1d8394ae744d6ade2c15110d2d19b20b"
       },
       "dependencies": [
         "protobuf",
@@ -1253,7 +1298,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.65.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.65.2.tar.gz",
+        "sha256": "0ff2e0a6abf195cf23b4ce808570bcbb2ff4b5bee453af0b45afd496e661f2c0"
       },
       "dependencies": [
         "protobuf",
@@ -1280,7 +1326,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.65.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.65.1.tar.gz",
+        "sha256": "b40840208c904d1364c1942d966474a2fdf1481f9708547d2d4c58812b8d9603"
       },
       "dependencies": [
         "protobuf",
@@ -1307,7 +1354,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.65.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.65.0.tar.gz",
+        "sha256": "ebc3acfde70cfae3f4f04b8dbb72259540cb1dc427be362569fbc2607dabfe39"
       },
       "dependencies": [
         "protobuf",
@@ -1334,7 +1382,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.65.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.65.0-pre2.tar.gz",
+        "sha256": "bb7d3386bc2d090ebeec6519e83d68465065cada26797169ff92c5901d37c59f"
       },
       "dependencies": [
         "protobuf",
@@ -1361,7 +1410,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.65.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.65.0-pre1.tar.gz",
+        "sha256": "846bed5d4bd9a4ed2ccd0c4b8ce8071c8b1664baca5b98d3b30d315306966a55"
       },
       "dependencies": [
         "protobuf",
@@ -1388,7 +1438,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.64.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.64.3.tar.gz",
+        "sha256": "7866067e3b29f7bad0228a091b4325852b8fad5adda4775f97b819cc402d8f37"
       },
       "dependencies": [
         "protobuf",
@@ -1415,7 +1466,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.64.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.64.2.tar.gz",
+        "sha256": "c682fc39baefc6e804d735e6b48141157b7213602cc66dbe0bf375b904d8b5f9"
       },
       "dependencies": [
         "protobuf",
@@ -1442,7 +1494,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.64.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.64.1.tar.gz",
+        "sha256": "c5ad277fc21d4899f0e23f6f0337d8a2190d3c66c57ca868378be7c7bfa59fec"
       },
       "dependencies": [
         "protobuf",
@@ -1469,7 +1522,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.64.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.64.0.tar.gz",
+        "sha256": "d5509e40fb24f6390deeef8a88668124f4ec77d2ebb3b1a957b235a2f08b70c0"
       },
       "dependencies": [
         "protobuf",
@@ -1496,7 +1550,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.64.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.64.0-pre2.tar.gz",
+        "sha256": "61303e5be47737e84f181d93fc7d525c905ddf8111348453fbe4494296a7aec1"
       },
       "dependencies": [
         "protobuf",
@@ -1523,7 +1578,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.64.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.64.0-pre1.tar.gz",
+        "sha256": "ccf121bb880e6796fc5609cdd1c8bdd472b38f4092a3e2defe9362b8044d52df"
       },
       "dependencies": [
         "protobuf",
@@ -1550,7 +1606,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.63.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.63.2.tar.gz",
+        "sha256": "5b5b9c6507ec166ec0e9e82f58280c36544540ecdd818eaab7b8601596b74c9e"
       },
       "dependencies": [
         "protobuf",
@@ -1577,7 +1634,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.63.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.63.1.tar.gz",
+        "sha256": "31198ecf6ec8a79b0c42a90441ddce858e5fae690c2e300d5d08a9f45d7136df"
       },
       "dependencies": [
         "protobuf",
@@ -1604,7 +1662,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.63.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.63.0.tar.gz",
+        "sha256": "493d9905aa09124c2f44268b66205dd013f3925a7e82995f36745974e97af609"
       },
       "dependencies": [
         "protobuf",
@@ -1631,7 +1690,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.63.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.63.0-pre2.tar.gz",
+        "sha256": "ca92b269759810168322daac7791a4f39227f74b2c7886846907348b349a97ef"
       },
       "dependencies": [
         "protobuf",
@@ -1658,7 +1718,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.63.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.63.0-pre1.tar.gz",
+        "sha256": "b9fb6f498a7e60b535e90ade1e3d9998188e851debc5c4bd7d9b80923fe83990"
       },
       "dependencies": [
         "protobuf",
@@ -1685,7 +1746,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.62.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.62.3.tar.gz",
+        "sha256": "2b73aa29aaec5b77004e56da303fb6b86e378a4c3513a3651108b190862e7aa6"
       },
       "dependencies": [
         "protobuf",
@@ -1712,7 +1774,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.62.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.62.2.tar.gz",
+        "sha256": "e5d5e0dd96fe9452fe24cc8c827381dca484c54d171fb512a198025fec81a3c8"
       },
       "dependencies": [
         "protobuf",
@@ -1739,7 +1802,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.62.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.62.1.tar.gz",
+        "sha256": "c9f9ae6e4d6f40464ee9958be4068087881ed6aa37e30d0e64d40ed7be39dd01"
       },
       "dependencies": [
         "protobuf",
@@ -1766,7 +1830,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.62.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.62.0.tar.gz",
+        "sha256": "f40bde4ce2f31760f65dc49a2f50876f59077026494e67dccf23992548b1b04f"
       },
       "dependencies": [
         "protobuf",
@@ -1793,7 +1858,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.62.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.62.0-pre1.tar.gz",
+        "sha256": "831babf4c47683681da804a24f1a299a01fc2647586e32087f347c3de229e046"
       },
       "dependencies": [
         "protobuf",
@@ -1820,7 +1886,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.61.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.61.3.tar.gz",
+        "sha256": "b62f9e7372e9700958b8af069650d915912a87772694849f99a3e3e691275688"
       },
       "dependencies": [
         "protobuf",
@@ -1847,7 +1914,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.61.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.61.2.tar.gz",
+        "sha256": "86f8773434c4b8a4b64c67c91a19a90991f0da0ba054bbeb299dc1bc95fad1e9"
       },
       "dependencies": [
         "protobuf",
@@ -1874,7 +1942,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.61.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.61.1.tar.gz",
+        "sha256": "6dadc0420ad2d4b8ac49f516830f72feae3764bf83decc8d7c3a871eca1a0843"
       },
       "dependencies": [
         "protobuf",
@@ -1901,7 +1970,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.61.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.61.0.tar.gz",
+        "sha256": "aa1e25461879fa674584a9f5d5aec998845b1dfe5746c16cc16eeba5c1c83abe"
       },
       "dependencies": [
         "protobuf",
@@ -1928,7 +1998,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.61.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.61.0-pre3.tar.gz",
+        "sha256": "c425d90e3e9fb517e6d68d44ef2def653b16821e975b8f1d8580e905a1188e2a"
       },
       "dependencies": [
         "protobuf",
@@ -1955,7 +2026,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.61.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.61.0-pre2.tar.gz",
+        "sha256": "0a325427067c0654ae5a0be9d065620f80e5d32b16e8c0f39349dfe255903989"
       },
       "dependencies": [
         "protobuf",
@@ -1982,7 +2054,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.61.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.61.0-pre1.tar.gz",
+        "sha256": "4e10b00b18b28f1538402abe2b5e4fc12efbc3fa2c2cece77bd45588f60c7d4e"
       },
       "dependencies": [
         "protobuf",
@@ -2009,7 +2082,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.60.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.60.2.tar.gz",
+        "sha256": "8e91230f428e83d062a958e95950599e07fe60b7f13aec288215bf9423936290"
       },
       "dependencies": [
         "protobuf",
@@ -2036,7 +2110,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.60.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.60.1.tar.gz",
+        "sha256": "30f97253703d0070fa755cc9a3f3770c4c743e78beb7005344e63e16607a35d9"
       },
       "dependencies": [
         "protobuf",
@@ -2063,7 +2138,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.60.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.60.0.tar.gz",
+        "sha256": "437068b8b777d3b339da94d3498f1dc20642ac9bfa76db43abdd522186b1542b"
       },
       "dependencies": [
         "protobuf",
@@ -2090,7 +2166,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.60.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.60.0-pre1.tar.gz",
+        "sha256": "f0418355b63e7a0da3616f1c4425fa7f641656d8a8bb05edab83feae328e44db"
       },
       "dependencies": [
         "protobuf",
@@ -2117,7 +2194,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.59.5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.59.5.tar.gz",
+        "sha256": "ad295f118a84d87096fe3eb416ef446d75d44c988eadccebc650656eb9383b3d"
       },
       "dependencies": [
         "protobuf",
@@ -2144,7 +2222,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.59.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.59.4.tar.gz",
+        "sha256": "6edc67c2ad200c5b618c421f6e8c1b734a4aa3e741975e683491da03390ebf63"
       },
       "dependencies": [
         "protobuf",
@@ -2171,7 +2250,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.59.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.59.3.tar.gz",
+        "sha256": "ea281bb3489520ad4fb96ae84b45ed194a1f0b944d3e74f925f5e019d31ecd0f"
       },
       "dependencies": [
         "protobuf",
@@ -2198,7 +2278,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.59.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.59.2.tar.gz",
+        "sha256": "a3a65f0129c4922c5d7f4c11dcd40083a12ca54076fd3a927bcd63c53b7e44a5"
       },
       "dependencies": [
         "protobuf",
@@ -2225,7 +2306,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.59.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.59.1.tar.gz",
+        "sha256": "916f88a34f06b56432611aaa8c55befee96d0a7b7d7457733b9deeacbc016f99"
       },
       "dependencies": [
         "protobuf",
@@ -2252,7 +2334,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.59.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.59.0.tar.gz",
+        "sha256": "585e219faaaa1ef82392d27f7ff41982c0dbf72a19abd0070eddd3df927c48f5"
       },
       "dependencies": [
         "protobuf",
@@ -2279,7 +2362,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.59.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.59.0-pre2.tar.gz",
+        "sha256": "d9d2fee5923c458b183108efb3902a51b219457ff75ad77d09e1d7c3251d8e53"
       },
       "dependencies": [
         "protobuf",
@@ -2306,7 +2390,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.59.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.59.0-pre1.tar.gz",
+        "sha256": "8603626b86972bb28fd2f679a6516679a8bc33a9387e648ae73be3e59a0f0ddf"
       },
       "dependencies": [
         "protobuf",
@@ -2333,7 +2418,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.58.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.58.3.tar.gz",
+        "sha256": "db820756bdb6b5f247786a0bf2df72299c8a9725fc00fe627a447a6b6482f921"
       },
       "dependencies": [
         "protobuf",
@@ -2360,7 +2446,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.58.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.58.2.tar.gz",
+        "sha256": "13f5cc7b8613e34f5fa5a49963e09efe079060c17dc7bed32af5a669891189ee"
       },
       "dependencies": [
         "protobuf",
@@ -2387,7 +2474,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.58.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.58.1.tar.gz",
+        "sha256": "860bf758a1437a03318bf09db8e87cb8149a2f578954110ce8549e147f868b62"
       },
       "dependencies": [
         "protobuf",
@@ -2414,7 +2502,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.58.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.58.0.tar.gz",
+        "sha256": "ec64fdab22726d50fc056474dd29401d914cc616f53ab8f2fe4866772881d581"
       },
       "dependencies": [
         "protobuf",
@@ -2441,7 +2530,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.58.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.58.0-pre1.tar.gz",
+        "sha256": "19af3b106fc83373444f261c6a84ed1e3e318b2e3947dd8f6fecac618ce62324"
       },
       "dependencies": [
         "protobuf",
@@ -2468,7 +2558,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.57.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.57.1.tar.gz",
+        "sha256": "0762f809b9de845e6a7c809cabccad6aa4143479fd43b396611fe5a086c0aeeb"
       },
       "dependencies": [
         "protobuf",
@@ -2495,7 +2586,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.57.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.57.0.tar.gz",
+        "sha256": "8393767af531b2d0549a4c26cf8ba1f665b16c16fb6c9238a7755e45444881dd"
       },
       "dependencies": [
         "protobuf",
@@ -2522,7 +2614,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.57.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.57.0-pre1.tar.gz",
+        "sha256": "824b9880a1c525cc01cdec3a74bfbec8be27a6f010e377be61eb9354130b4af6"
       },
       "dependencies": [
         "protobuf",
@@ -2549,7 +2642,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.4.tar.gz",
+        "sha256": "36a0ab4243de36d0871ebe175bb0bedb0679e3b06ff4a338fec75b890ce7264c"
       },
       "dependencies": [
         "protobuf",
@@ -2576,7 +2670,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.3.tar.gz",
+        "sha256": "84e31a77017911b2f1647ecadb0172671d96049ea9ad5109f02b4717c0f03702"
       },
       "dependencies": [
         "protobuf",
@@ -2603,7 +2698,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.2.tar.gz",
+        "sha256": "931f07db9d48cff6a6007c1033ba6d691fe655bea2765444bc1ad974dfc840aa"
       },
       "dependencies": [
         "protobuf",
@@ -2630,7 +2726,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.1.tar.gz",
+        "sha256": "cc3e039aedd7b76f59cf922215adc7c308347a662be1e5e26711ffbc7fd3ce48"
       },
       "dependencies": [
         "protobuf",
@@ -2657,7 +2754,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.1-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.1-pre1.tar.gz",
+        "sha256": "1fa985d801dbbe5aaec986113920f5ec20a04610653769d90551560ba62827c1"
       },
       "dependencies": [
         "protobuf",
@@ -2684,7 +2782,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.0.tar.gz",
+        "sha256": "e034992a0b464042021f6d440f2090acc2422c103a322b0844e3921ccea981dc"
       },
       "dependencies": [
         "protobuf",
@@ -2711,7 +2810,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.0-pre3.tar.gz",
+        "sha256": "20c17d16c7d665766176a45796197adf57b5a5b840777148d1859906bebb8dc2"
       },
       "dependencies": [
         "protobuf",
@@ -2738,7 +2838,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.0-pre2.tar.gz",
+        "sha256": "cc2ab7469ce1076356b610594395367118b93fe6ffda377f9902c7e1ab713f82"
       },
       "dependencies": [
         "protobuf",
@@ -2765,7 +2866,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.56.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.56.0-pre1.tar.gz",
+        "sha256": "efdad7ec4214b21b3146147829baa0d34e1e6f0daa1e7cf0f284cdc728b1b8da"
       },
       "dependencies": [
         "protobuf",
@@ -2792,7 +2894,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.55.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.55.4.tar.gz",
+        "sha256": "9a108011025a5f9905abb0c0de01d3381e2f15df4952d0e7ba622237edadbb93"
       },
       "dependencies": [
         "protobuf",
@@ -2819,7 +2922,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.55.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.55.3.tar.gz",
+        "sha256": "f17d7dac5d02247805670296523942456a2fccfbea247631342bc708ddd4a2e6"
       },
       "dependencies": [
         "protobuf",
@@ -2846,7 +2950,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.55.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.55.1.tar.gz",
+        "sha256": "9c3c0a0ad986ee4fc0a9b58fd71255010068df7d1437c425b525d68c30c85ac7"
       },
       "dependencies": [
         "protobuf",
@@ -2873,7 +2978,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.55.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.55.0.tar.gz",
+        "sha256": "9cf1a69a921534ac0b760dcbefb900f3c2f735f56070bf0536506913bb5bfd74"
       },
       "dependencies": [
         "protobuf",
@@ -2900,7 +3006,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.55.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.55.0-pre2.tar.gz",
+        "sha256": "2ab6ebda8ea2cc78f32a23c1baf5c2d48898bb76ab5a808690ebae9bbab4db90"
       },
       "dependencies": [
         "protobuf",
@@ -2927,7 +3034,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.55.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.55.0-pre1.tar.gz",
+        "sha256": "936b2bfdc2824f3f6e2bd87572824ae7e7b44cd3f622eeed5c163d54274b9842"
       },
       "dependencies": [
         "protobuf",
@@ -2954,7 +3062,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.54.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.54.3.tar.gz",
+        "sha256": "17e4e1b100657b88027721220cbfb694d86c4b807e9257eaf2fb2d273b41b1b1"
       },
       "dependencies": [
         "protobuf",
@@ -2981,7 +3090,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.54.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.54.2.tar.gz",
+        "sha256": "3c305f0ca5f98919bc104448f59177e7b936acd5c69c144bf4a548cad723e1e4"
       },
       "dependencies": [
         "protobuf",
@@ -3008,7 +3118,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.54.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.54.1.tar.gz",
+        "sha256": "79e3ff93f7fa3c8433e2165f2550fa14889fce147c15d9828531cbfc7ad11e01"
       },
       "dependencies": [
         "protobuf",
@@ -3035,7 +3146,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.54.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.54.0.tar.gz",
+        "sha256": "5e53505a6c84030a26c4fddd71b3f46feec8e0a8eccff2a903b189d349ca6ff5"
       },
       "dependencies": [
         "protobuf",
@@ -3062,7 +3174,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.54.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.54.0-pre2.tar.gz",
+        "sha256": "87024557e3895928e1b95f9bdd163865715c5ec8cc370729946030c8d5813962"
       },
       "dependencies": [
         "protobuf",
@@ -3089,7 +3202,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.54.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.54.0-pre1.tar.gz",
+        "sha256": "4e6a9182d52b75ae06b4d982546983e1775e9c24d0a799c33fc0ad27b865afc7"
       },
       "dependencies": [
         "protobuf",
@@ -3116,7 +3230,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.53.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.53.2.tar.gz",
+        "sha256": "927d18a1c527932c0ff3bb54857f1d24630fe64d7ff98936c789772fe03e8fc9"
       },
       "dependencies": [
         "protobuf",
@@ -3143,7 +3258,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.53.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.53.1.tar.gz",
+        "sha256": "4bf50a32e1e9090514dd40ec0c44efbd8aa3e2dd53617661acdfe4ffca6b1464"
       },
       "dependencies": [
         "protobuf",
@@ -3170,7 +3286,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.53.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.53.0.tar.gz",
+        "sha256": "9717ffc52120861136e478155c2ff3a9c21740e2244de52fa966f376d7471adf"
       },
       "dependencies": [
         "protobuf",
@@ -3197,7 +3314,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.53.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.53.0-pre2.tar.gz",
+        "sha256": "5b522f0b8b86ce611a1186bd007e013f810af21c485a5ac1bf49750ecd28b854"
       },
       "dependencies": [
         "protobuf",
@@ -3224,7 +3342,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.53.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.53.0-pre1.tar.gz",
+        "sha256": "f1ad0071c3740f235e369bbe293d86ba8eac3a0a2f2904ac5438eb25989587d1"
       },
       "dependencies": [
         "protobuf",
@@ -3251,7 +3370,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.52.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.52.2.tar.gz",
+        "sha256": "5086b72b285bfeb6feb71a39dc5e8e452a64bf477eb5054d767c164b366b0c52"
       },
       "dependencies": [
         "protobuf",
@@ -3278,7 +3398,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.52.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.52.1.tar.gz",
+        "sha256": "ec125d7fdb77ecc25b01050a0d5d32616594834d3fe163b016768e2ae42a2df6"
       },
       "dependencies": [
         "protobuf",
@@ -3305,7 +3426,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.52.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.52.0.tar.gz",
+        "sha256": "df9608a5bd4eb6d6b78df75908bb3390efdbbb9e07eddbee325e98cdfad6acd5"
       },
       "dependencies": [
         "protobuf",
@@ -3332,7 +3454,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.52.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.52.0-pre2.tar.gz",
+        "sha256": "9c4a22a1ee837a66f0a9c98680a37fd34ce8feff3a4e6fb81a9fbf8158c33aef"
       },
       "dependencies": [
         "protobuf",
@@ -3359,7 +3482,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.52.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.52.0-pre1.tar.gz",
+        "sha256": "13fff10e443b92b26010b45907d0590bfdad72ed2d7d70b81134f202d2cc0325"
       },
       "dependencies": [
         "protobuf",
@@ -3386,7 +3510,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.51.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.51.3.tar.gz",
+        "sha256": "feaeeb315133ea5e3b046c2c0231f5b86ef9d297e536a14b73e0393335f8b157"
       },
       "dependencies": [
         "protobuf",
@@ -3413,7 +3538,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.51.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.51.2.tar.gz",
+        "sha256": "9fe0b78cb33f0d51d9efa48201f7dd9ba963e0498bf61f86f27b2d9e5c4d6e30"
       },
       "dependencies": [
         "protobuf",
@@ -3440,7 +3566,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.51.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.51.1.tar.gz",
+        "sha256": "b55696fb249669744de3e71acc54a9382bea0dce7cd5ba379b356b12b82d4229"
       },
       "dependencies": [
         "protobuf",
@@ -3467,7 +3594,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.51.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.51.0.tar.gz",
+        "sha256": "7f42363711eb483a0501239fd5522467b31d8fe98d70d7867c6ca7b52440d828"
       },
       "dependencies": [
         "protobuf",
@@ -3494,7 +3622,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.51.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.51.0-pre1.tar.gz",
+        "sha256": "5c4f0ca7e547a2ed214ea1ebf5858d123f2bc1cd5d94479b0b7ea69b35086051"
       },
       "dependencies": [
         "protobuf",
@@ -3521,7 +3650,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.50.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.50.2.tar.gz",
+        "sha256": "e941752638a92f21e27566903e1eb9b4a6380d70ca5ce91116b4cff6cb8fe2f2"
       },
       "dependencies": [
         "protobuf",
@@ -3548,7 +3678,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.50.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.50.1.tar.gz",
+        "sha256": "fb1ed98eb3555877d55eb2b948caca44bc8601c6704896594de81558639709ef"
       },
       "dependencies": [
         "protobuf",
@@ -3575,7 +3706,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.50.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.50.0.tar.gz",
+        "sha256": "76900ab068da86378395a8e125b5cc43dfae671e09ff6462ddfef18676e2165a"
       },
       "dependencies": [
         "protobuf",
@@ -3602,7 +3734,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.50.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.50.0-pre1.tar.gz",
+        "sha256": "9f084aed348a877db4f5d4848f797d8cf5b24a11d68ed31f5c90cee4b79a67d3"
       },
       "dependencies": [
         "protobuf",
@@ -3629,7 +3762,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.49.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.49.4.tar.gz",
+        "sha256": "3df21deb81560762285bffb92593d0a4b618e2f1c722a5e4e4a2feffa388d79f"
       },
       "dependencies": [
         "protobuf",
@@ -3656,7 +3790,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.49.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.49.3.tar.gz",
+        "sha256": "c16b14d0c474130ecc9ded3183f81d6a804792ab747ab2e8d2a5c5ad1d68edda"
       },
       "dependencies": [
         "protobuf",
@@ -3683,7 +3818,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.49.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.49.2.tar.gz",
+        "sha256": "cdeb805385fba23242bf87073e68d590c446751e09089f26e5e0b3f655b0f089"
       },
       "dependencies": [
         "protobuf",
@@ -3710,7 +3846,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.49.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.49.1.tar.gz",
+        "sha256": "5071b630e2a14707ad060636990f1b25b0984bd168c7ea1ab95e48a3bdc0081f"
       },
       "dependencies": [
         "protobuf",
@@ -3737,7 +3874,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.49.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.49.0.tar.gz",
+        "sha256": "15715e1847cc9e42014f02c727dbcb48e39dbdb90f79ad3d66fe4361709ff935"
       },
       "dependencies": [
         "protobuf",
@@ -3764,7 +3902,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.49.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.49.0-pre3.tar.gz",
+        "sha256": "00e5e2494c6f5b67a9d8175bb84b6cdae5945ceeca64b0d6586850e9b0a4f112"
       },
       "dependencies": [
         "protobuf",
@@ -3791,7 +3930,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.49.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.49.0-pre2.tar.gz",
+        "sha256": "d97325f241523b12aa14743989ab6785b47d138aa99be0d56e583f96a81c48a6"
       },
       "dependencies": [
         "protobuf",
@@ -3818,7 +3958,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.49.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.49.0-pre1.tar.gz",
+        "sha256": "882debc49117f6b2b22c5feb9db86743cff2d9db2a3c6984065deb7909b741a3"
       },
       "dependencies": [
         "protobuf",
@@ -3845,7 +3986,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.48.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.48.4.tar.gz",
+        "sha256": "0c3faa83e39d4f1ab55fe1476362b9ac3b81632a46dce7fd4d50271bce816b53"
       },
       "dependencies": [
         "protobuf",
@@ -3872,7 +4014,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.48.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.48.3.tar.gz",
+        "sha256": "b9fa26ac6ee37c0469c1dfc19d74a70068af9fae6598563c3b537df9a21c7b5a"
       },
       "dependencies": [
         "protobuf",
@@ -3899,7 +4042,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.48.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.48.2.tar.gz",
+        "sha256": "bdb8e98145469d58c69ab9f2c9e0bd838c2836a99b5760bc0ebf658623768f52"
       },
       "dependencies": [
         "protobuf",
@@ -3926,7 +4070,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.48.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.48.1.tar.gz",
+        "sha256": "320366665d19027cda87b2368c03939006a37e0388bfd1091c8d2a96fbc93bd8"
       },
       "dependencies": [
         "protobuf",
@@ -3953,7 +4098,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.48.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.48.0.tar.gz",
+        "sha256": "9b1f348b15a7637f5191e4e673194549384f2eccf01fcef7cc1515864d71b424"
       },
       "dependencies": [
         "protobuf",
@@ -3980,7 +4126,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.48.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.48.0-pre1.tar.gz",
+        "sha256": "55177212d67381155949df89b5894195fba5248c304c7edc08e205bd6503ed8f"
       },
       "dependencies": [
         "protobuf",
@@ -4007,7 +4154,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.47.5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.47.5.tar.gz",
+        "sha256": "bf47a9b6903f0b6ca77c4584601ea6ef93efdad905e20b78a23417a362bc2190"
       },
       "dependencies": [
         "protobuf",
@@ -4034,7 +4182,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.47.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.47.4.tar.gz",
+        "sha256": "7ad3fb49784e828cbb111987416a81d9b660964ee8f3afda227954b57d273755"
       },
       "dependencies": [
         "protobuf",
@@ -4061,7 +4210,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.47.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.47.3.tar.gz",
+        "sha256": "3f288840056839b5142b14269c88130d09c4cc6bd8ae62154ab5781302390b08"
       },
       "dependencies": [
         "protobuf",
@@ -4088,7 +4238,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.47.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.47.2.tar.gz",
+        "sha256": "680523fb6d5a2b8289483e2ed7c47b153b43ecbc8d293a52c1cd695532ab7c6a"
       },
       "dependencies": [
         "protobuf",
@@ -4115,7 +4266,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.47.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.47.1.tar.gz",
+        "sha256": "ba7c36989ad8a52c813adeebb0c65869283448f496dbb2868c75f69941dec6a9"
       },
       "dependencies": [
         "protobuf",
@@ -4142,7 +4294,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.47.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.47.0.tar.gz",
+        "sha256": "271bdc890bf329a8de5b65819f0f9590a5381402429bca37625b63546ed19e54"
       },
       "dependencies": [
         "protobuf",
@@ -4169,7 +4322,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.47.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.47.0-pre1.tar.gz",
+        "sha256": "b52ffcdf3cee2f6c9e594d5cd0f1c525b6349c2b6f54545909a032ee8fc3da0b"
       },
       "dependencies": [
         "protobuf",
@@ -4196,7 +4350,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.7.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.7.tar.gz",
+        "sha256": "1f9cf306a79e9a76ff36f2f0563b72c84ab9f2592372a742a234f360ae733e54"
       },
       "dependencies": [
         "protobuf",
@@ -4223,7 +4378,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.6.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.6.tar.gz",
+        "sha256": "6514b3e6eab9e9c7017304512d4420387a47b1a9c5caa986643692977ed44e8a"
       },
       "dependencies": [
         "protobuf",
@@ -4250,7 +4406,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.5.tar.gz",
+        "sha256": "74b4377726d513b62f5aaef337279c81d72daa7616e7a94f87973c7a544a2e75"
       },
       "dependencies": [
         "protobuf",
@@ -4277,7 +4434,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.4.tar.gz",
+        "sha256": "e266aa0d9d9cddb876484a370b94f468248594a96ca0b6f87c21f969db2b8c5b"
       },
       "dependencies": [
         "protobuf",
@@ -4304,7 +4462,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.3.tar.gz",
+        "sha256": "d6cbf22cb5007af71b61c6be316a79397469c58c82a942552a62e708bce60964"
       },
       "dependencies": [
         "protobuf",
@@ -4331,7 +4490,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.2.tar.gz",
+        "sha256": "64b791c3dad387230f8b46cbd0c474b6ae751f7f805d05cb3bae36ac0ff2a7e7"
       },
       "dependencies": [
         "protobuf",
@@ -4358,7 +4518,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.1.tar.gz",
+        "sha256": "291db3c4e030164421b89833ee761a2e6ca06b1d1f8e67953df762665d89439d"
       },
       "dependencies": [
         "protobuf",
@@ -4385,7 +4546,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.0.tar.gz",
+        "sha256": "67423a4cd706ce16a88d1549297023f0f9f0d695a96dd684adc21e67b021f9bc"
       },
       "dependencies": [
         "protobuf",
@@ -4412,7 +4574,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.0-pre2.tar.gz",
+        "sha256": "ef8d0bcdd1d1526ac771bcb2cd927b1341fd4dea36ce2f53b7d59df6712c17d5"
       },
       "dependencies": [
         "protobuf",
@@ -4439,7 +4602,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.46.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.46.0-pre1.tar.gz",
+        "sha256": "f0e6ab7075962d13b81595f35d1100c3a474a414faa3255cbabb5cdbb1cc2109"
       },
       "dependencies": [
         "protobuf",
@@ -4466,7 +4630,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.45.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.45.3.tar.gz",
+        "sha256": "de8b433d2a3364ed4a9fc3507d82af0de0696f941a9d389c282be04f1baf9984"
       },
       "dependencies": [
         "protobuf",
@@ -4493,7 +4658,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.45.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.45.2.tar.gz",
+        "sha256": "e18b16f7976aab9a36c14c38180f042bb0fd196b75c9fd6a20a2b5f934876ad6"
       },
       "dependencies": [
         "protobuf",
@@ -4520,7 +4686,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.45.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.45.1.tar.gz",
+        "sha256": "46ee3d12c6d42a4ded46ba025c8ba09850425312c710c6ee6e084bd808ebc1e8"
       },
       "dependencies": [
         "protobuf",
@@ -4547,7 +4714,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.45.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.45.0.tar.gz",
+        "sha256": "ec19657a677d49af59aa806ec299c070c882986c9fcc022b1c22c2a3caf01bcd"
       },
       "dependencies": [
         "protobuf",
@@ -4574,7 +4742,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.45.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.45.0-pre1.tar.gz",
+        "sha256": "747a2b766427c1bc2f6bf3d92d3a182879ebb835321b8e5dc3d36760304c6a8e"
       },
       "dependencies": [
         "protobuf",
@@ -4601,7 +4770,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.44.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.44.1.tar.gz",
+        "sha256": "b3cc8692a0de70f1afdf6ad805efdebbcaa710eea3f0109355de1940ca3b1c34"
       },
       "dependencies": [
         "protobuf",
@@ -4628,7 +4798,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.44.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.44.0.tar.gz",
+        "sha256": "8c05641b9f91cbc92f51cc4a5b3a226788d7a63f20af4ca7aaca50d92cc94a0d"
       },
       "dependencies": [
         "protobuf",
@@ -4655,7 +4826,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.44.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.44.0-pre2.tar.gz",
+        "sha256": "37f95f4beafe394e7a8dc96347838268925e7ad2a4fe084e95151df9a6141268"
       },
       "dependencies": [
         "protobuf",
@@ -4682,7 +4854,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.44.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.44.0-pre1.tar.gz",
+        "sha256": "477f9760fcef65660319831251adac02d20b1220f3af0aff19b5400707de445f"
       },
       "dependencies": [
         "protobuf",
@@ -4709,7 +4882,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.43.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.43.2.tar.gz",
+        "sha256": "b74ce7d26fe187970d1d8e2c06a5d3391122f7bc1fdce569aff5e435fb8fe780"
       },
       "dependencies": [
         "protobuf",
@@ -4736,7 +4910,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.43.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.43.0.tar.gz",
+        "sha256": "9647220c699cea4dafa92ec0917c25c7812be51a18143af047e20f3fb05adddc"
       },
       "dependencies": [
         "protobuf",
@@ -4763,7 +4938,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.43.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.43.0-pre1.tar.gz",
+        "sha256": "919a2190df421035971059a61c001c4f9f84d722e49beac9e989a5499a17a9f2"
       },
       "dependencies": [
         "protobuf",
@@ -4790,7 +4966,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.42.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.42.0.tar.gz",
+        "sha256": "b2f2620c762427bfeeef96a68c1924319f384e877bc0e084487601e4cc6e434c"
       },
       "dependencies": [
         "protobuf",
@@ -4817,7 +4994,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.42.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.42.0-pre1.tar.gz",
+        "sha256": "3c14575868a9cff8de999d6d6e85013dfef39825bc38b5ed85defb71781f4597"
       },
       "dependencies": [
         "protobuf",
@@ -4844,7 +5022,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.41.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.41.1.tar.gz",
+        "sha256": "12a4a6f8c06b96e38f8576ded76d0b79bce13efd7560ed22134c2f433bc496ad"
       },
       "dependencies": [
         "protobuf",
@@ -4871,7 +5050,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.41.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.41.0.tar.gz",
+        "sha256": "e5fb30aae1fa1cffa4ce00aa0bbfab908c0b899fcf0bbc30e268367d660d8656"
       },
       "dependencies": [
         "protobuf",
@@ -4898,7 +5078,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.41.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.41.0-pre2.tar.gz",
+        "sha256": "b81c89efbb7dcf61048788606b89853f55b254a5e0ffc883f380c1d935d022f6"
       },
       "dependencies": [
         "protobuf",
@@ -4925,7 +5106,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.40.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.40.0.tar.gz",
+        "sha256": "13e7c6460cd979726e5b3b129bb01c34532f115883ac696a75eb7f1d6a9765ed"
       },
       "dependencies": [
         "protobuf",
@@ -4952,7 +5134,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.39.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.39.1.tar.gz",
+        "sha256": "024118069912358e60722a2b7e507e9c3b51eeaeee06e2dd9d95d9c16f6639ec"
       },
       "dependencies": [
         "protobuf",
@@ -4979,7 +5162,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.39.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.39.0.tar.gz",
+        "sha256": "b16992aa1c949c10d5d5ce2a62f9d99fa7de77da2943e643fb66dcaf075826d6"
       },
       "dependencies": [
         "protobuf",
@@ -5006,7 +5190,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.39.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.39.0-pre1.tar.gz",
+        "sha256": "56beb802dc87d2281d7e0abd923a75187c78971de4c5aa388262d14b0c393ed3"
       },
       "dependencies": [
         "protobuf",
@@ -5033,7 +5218,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.38.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.38.1.tar.gz",
+        "sha256": "f60e5b112913bf776a22c16a3053cc02cf55e60bf27a959fd54d7aaf8e2da6e8"
       },
       "dependencies": [
         "protobuf",
@@ -5060,7 +5246,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.38.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.38.0.tar.gz",
+        "sha256": "abd9e52c69000f2c051761cfa1f12d52d8b7647b6c66828a91d462e796f2aede"
       },
       "dependencies": [
         "protobuf",
@@ -5087,7 +5274,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.38.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.38.0-pre1.tar.gz",
+        "sha256": "6958e8e15906192b05651950e37fc5b9789286337368131f298e351defef1976"
       },
       "dependencies": [
         "protobuf",
@@ -5114,7 +5302,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.37.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.37.1.tar.gz",
+        "sha256": "acf247ec3a52edaee5dee28644a4e485c5e5badf46bdb24a80ca1d76cb8f1174"
       },
       "dependencies": [
         "protobuf",
@@ -5141,7 +5330,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.37.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.37.0.tar.gz",
+        "sha256": "c2dc8e876ea12052d6dd16704492fd8921df8c6d38c70c4708da332cf116df22"
       },
       "dependencies": [
         "protobuf",
@@ -5168,7 +5358,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.37.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.37.0-pre1.tar.gz",
+        "sha256": "81da5feac1edb9b440d948dab3798a8e3e0672bab5856c44f929431457e45b67"
       },
       "dependencies": [
         "protobuf",
@@ -5195,7 +5386,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.36.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.36.4.tar.gz",
+        "sha256": "8eb9d86649c4d4a7df790226df28f081b97a62bf12c5c5fe9b5d31a29cd6541a"
       },
       "dependencies": [
         "protobuf",
@@ -5222,7 +5414,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.36.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.36.3.tar.gz",
+        "sha256": "bb6de0544adddd54662ba1c314eff974e84c955c39204a4a2b733ccd990354b7"
       },
       "dependencies": [
         "protobuf",
@@ -5249,7 +5442,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.36.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.36.2.tar.gz",
+        "sha256": "51403542b19e9ed5d3b6551ce4a828e17883a1593d4ca408b098f04b0767d202"
       },
       "dependencies": [
         "protobuf",
@@ -5276,7 +5470,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.36.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.36.1.tar.gz",
+        "sha256": "adf51558bf3d057a65651880c9814e09e77b61573eb950c2be1142a624d58e69"
       },
       "dependencies": [
         "protobuf",
@@ -5303,7 +5498,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.36.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.36.0.tar.gz",
+        "sha256": "1a5127c81487f4e3e57973bb332f04b9159f94d860c207e096d8a587d371edbd"
       },
       "dependencies": [
         "protobuf",
@@ -5330,7 +5526,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.36.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.36.0-pre1.tar.gz",
+        "sha256": "57af3077f31fdc99bb1e54c4a079c720b8572c1301b6e1671f1c7432a1644dbb"
       },
       "dependencies": [
         "protobuf",
@@ -5357,7 +5554,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.35.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.35.0.tar.gz",
+        "sha256": "27dd2fc5c9809ddcde8eb6fa1fa278a3486566dfc28335fca13eb8df8bd3b958"
       },
       "dependencies": [
         "protobuf",
@@ -5384,7 +5582,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.35.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.35.0-pre1.tar.gz",
+        "sha256": "6ee5f611dbbbf326f362196fc08edd8977bab8382dd3a49aabcc48099774061d"
       },
       "dependencies": [
         "protobuf",
@@ -5411,7 +5610,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.34.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.34.1.tar.gz",
+        "sha256": "c260a1dcdd26a78a9596494a3f41f9594ab5ec3a4d65cba4658bdee2b55ac844"
       },
       "dependencies": [
         "protobuf",
@@ -5438,7 +5638,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.34.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.34.0.tar.gz",
+        "sha256": "7372a881122cd85a7224435a1d58bc5e11c88d4fb98a64b83f36f3d1c2f16d39"
       },
       "dependencies": [
         "protobuf",
@@ -5465,7 +5666,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.34.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.34.0-pre1.tar.gz",
+        "sha256": "2f5f808a648e0c2a4ba79590fdf0feb968e9fb6dd21785fb3c94ba0c4338c956"
       },
       "dependencies": [
         "protobuf",
@@ -5492,7 +5694,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.33.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.33.2.tar.gz",
+        "sha256": "2060769f2d4b0d3535ba594b2ab614d7f68a492f786ab94b4318788d45e3278a"
       },
       "dependencies": [
         "protobuf",
@@ -5519,7 +5722,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.33.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.33.1.tar.gz",
+        "sha256": "58eaee5c0f1bd0b92ebe1fa0606ec8f14798500620e7444726afcaf65041cb63"
       },
       "dependencies": [
         "protobuf",
@@ -5546,7 +5750,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.33.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.33.0-pre1.tar.gz",
+        "sha256": "006ed5d2bd234efcfbb1f57c7c216aef2cc743d1866ed84f5d217e89f094a762"
       },
       "dependencies": [
         "protobuf",
@@ -5573,7 +5778,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.32.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.32.0.tar.gz",
+        "sha256": "f880ebeb2ccf0e47721526c10dd97469200e40b5f101a0d9774eb69efa0bd07a"
       },
       "dependencies": [
         "protobuf",
@@ -5600,7 +5806,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.32.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.32.0-pre1.tar.gz",
+        "sha256": "1fda4e37e43b2d0520f95da6c1e6e21fe6b10f6408966bf3bbd2dfe52dc17d34"
       },
       "dependencies": [
         "protobuf",
@@ -5627,7 +5834,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.31.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.31.1.tar.gz",
+        "sha256": "f20f92a09f7245e2c437fbd729849ffe3b2dd39a46c9378d201f8f95cc9f12ea"
       },
       "dependencies": [
         "protobuf",
@@ -5654,7 +5862,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.31.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.31.0.tar.gz",
+        "sha256": "1236514199d3deb111a6dd7f6092f67617cd2b147f7eda7adbafccea95de7381"
       },
       "dependencies": [
         "protobuf",
@@ -5681,7 +5890,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.31.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.31.0-pre2.tar.gz",
+        "sha256": "a9fc159a71f1a14ab30b5080d1d6870b9818628ffe9f634ab8bd9491e15ba469"
       },
       "dependencies": [
         "protobuf",
@@ -5708,7 +5918,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.31.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.31.0-pre1.tar.gz",
+        "sha256": "4a10834da02fed3d4d403490631c6652932b8a703b645ea122b4e2416bc2a7e0"
       },
       "dependencies": [
         "protobuf",
@@ -5735,7 +5946,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.30.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.30.2.tar.gz",
+        "sha256": "ba74b97a2f1b4e22ec5fb69d639d849d2069fb58ea7d6579a31f800af6fe3b6c"
       },
       "dependencies": [
         "protobuf",
@@ -5762,7 +5974,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.30.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.30.1.tar.gz",
+        "sha256": "d6a10be7e803cc7ba73b3a03d34f6d18c046b562e4b08752c17aa978464baea3"
       },
       "dependencies": [
         "protobuf",
@@ -5789,7 +6002,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.30.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.30.0.tar.gz",
+        "sha256": "419dba362eaf8f1d36849ceee17c3e2ff8ff12ac666b42d3ff02a164ebe090e9"
       },
       "dependencies": [
         "protobuf",
@@ -5816,7 +6030,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.30.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.30.0-pre1.tar.gz",
+        "sha256": "727fae92372f0b6e68f969e2b200add7a87e1395055a72d6363cc82942f93000"
       },
       "dependencies": [
         "protobuf",
@@ -5843,7 +6058,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.29.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.29.1.tar.gz",
+        "sha256": "0343e6dbde66e9a31c691f2f61e98d79f3584e03a11511fad3f10e3667832a45"
       },
       "dependencies": [
         "protobuf",
@@ -5870,7 +6086,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.29.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.29.0.tar.gz",
+        "sha256": "c0a6b40a222e51bea5c53090e9e65de46aee2d84c7fa7638f09cb68c3331b983"
       },
       "dependencies": [
         "protobuf",
@@ -5897,7 +6114,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.28.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.28.2.tar.gz",
+        "sha256": "4bec3edf82556b539f7e9f3d3801cba540e272af87293a3f4178504239bd111e"
       },
       "dependencies": [
         "protobuf",
@@ -5924,7 +6142,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.28.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.28.1.tar.gz",
+        "sha256": "4cbce7f708917b6e58b631c24c59fe720acc8fef5f959df9a58cdf9558d0a79b"
       },
       "dependencies": [
         "protobuf",
@@ -5951,7 +6170,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.28.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.28.0.tar.gz",
+        "sha256": "d6277f77e0bb922d3f6f56c0f93292bb4cfabfc3c92b31ee5ccea0e100303612"
       },
       "dependencies": [
         "protobuf",
@@ -5978,7 +6198,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.28.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.28.0-pre3.tar.gz",
+        "sha256": "95a27e3bdb263d0056858219d0d853059647623e17102f66af24190090ac7cd0"
       },
       "dependencies": [
         "protobuf",
@@ -6005,7 +6226,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.28.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.28.0-pre2.tar.gz",
+        "sha256": "6428e26a7afba4d9576850a464978f3302793294ce1e2a0f307607b582df7c05"
       },
       "dependencies": [
         "protobuf",
@@ -6032,7 +6254,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.28.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.28.0-pre1.tar.gz",
+        "sha256": "8a77a0d3c29613220abf26eafa0bc354a46693846e98c33d9620cc0f99bd8043"
       },
       "dependencies": [
         "protobuf",
@@ -6059,7 +6282,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.27.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.27.3.tar.gz",
+        "sha256": "c2ab8a42a0d673c1acb596d276055adcc074c1116e427f118415da3e79e52969"
       },
       "dependencies": [
         "protobuf",
@@ -6086,7 +6310,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.27.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.27.2.tar.gz",
+        "sha256": "49c1cca77d07877b878b396b42655c71a412dc14bb95d4f959d6c8971a6bb908"
       },
       "dependencies": [
         "protobuf",
@@ -6113,7 +6338,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.27.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.27.1.tar.gz",
+        "sha256": "2df2804a89dc707b8402b4c946956203d2bc1814a4ef4d09a40fa2c4ae1729b8"
       },
       "dependencies": [
         "protobuf",
@@ -6140,7 +6366,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.27.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.27.0.tar.gz",
+        "sha256": "3ccc4e5ae8c1ce844456e39cc11f1c991a7da74396faabe83d779836ef449bce"
       },
       "dependencies": [
         "protobuf",
@@ -6167,7 +6394,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.27.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.27.0-pre2.tar.gz",
+        "sha256": "a7e25454b654c9bc9787187eca85f309997f4781567159841b52cb26bf1d3ac4"
       },
       "dependencies": [
         "protobuf",
@@ -6194,7 +6422,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.27.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.27.0-pre1.tar.gz",
+        "sha256": "8a5ccfba60a145f848671182f13d296b0fa897cc42224c706534dd0e0225ffd4"
       },
       "dependencies": [
         "protobuf",
@@ -6221,7 +6450,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.26.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.26.0.tar.gz",
+        "sha256": "2fcb7f1ab160d6fd3aaade64520be3e5446fc4c6fa7ba6581afdc4e26094bd81"
       },
       "dependencies": [
         "protobuf",
@@ -6248,7 +6478,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.26.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.26.0-pre1.tar.gz",
+        "sha256": "d6af0859d3ae4693b1955e972aa2e590d6f4d44baaa82651467c6beea453e30e"
       },
       "dependencies": [
         "protobuf",
@@ -6275,7 +6506,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.25.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.25.0.tar.gz",
+        "sha256": "ffbe61269160ea745e487f79b0fd06b6edd3d50c6d9123f053b5634737cf2f69"
       },
       "dependencies": [
         "protobuf",
@@ -6302,7 +6534,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.25.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.25.0-pre1.tar.gz",
+        "sha256": "032564aaed8ab11099c04a7f75810ccd86fa52b38307fe45c2b3e45975ac40a6"
       },
       "dependencies": [
         "protobuf",
@@ -6329,7 +6562,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.24.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.24.3.tar.gz",
+        "sha256": "c84b3fa140fcd6cce79b3f9de6357c5733a0071e04ca4e65ba5f8d306f10f033"
       },
       "dependencies": [
         "protobuf",
@@ -6356,7 +6590,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.24.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.24.2.tar.gz",
+        "sha256": "fd040f5238ff1e32b468d9d38e50f0d7f8da0828019948c9001e9a03093e1d8f"
       },
       "dependencies": [
         "protobuf",
@@ -6383,7 +6618,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.24.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.24.1.tar.gz",
+        "sha256": "ffadb8c6bcd725b60c370484062363c4c476335fbd5f377dcc66ac9c91aeae03"
       },
       "dependencies": [
         "protobuf",
@@ -6410,7 +6646,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.24.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.24.0.tar.gz",
+        "sha256": "03a22a2fbfec8ccc44ff2e8061c312c9b4a0d33046b6d0c84c8eca5c56569387"
       },
       "dependencies": [
         "protobuf",
@@ -6437,7 +6674,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.24.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.24.0-pre2.tar.gz",
+        "sha256": "659130c927c53afb537ecc178134bfa565435d619153fd0a2baae0757e69b97e"
       },
       "dependencies": [
         "protobuf",
@@ -6464,7 +6702,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.24.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.24.0-pre1.tar.gz",
+        "sha256": "b80dbfac0438013c1ac938731b80fb4f1d98459ae9f3c6131490c19924205732"
       },
       "dependencies": [
         "protobuf",
@@ -6491,7 +6730,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.23.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.23.1.tar.gz",
+        "sha256": "dd7da002b15641e4841f20a1f3eb1e359edb69d5ccf8ac64c362823b05f523d9"
       },
       "dependencies": [
         "protobuf",
@@ -6518,7 +6758,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.23.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.23.0.tar.gz",
+        "sha256": "f56ced18740895b943418fa29575a65cc2396ccfa3159fa40d318ef5f59471f9"
       },
       "dependencies": [
         "protobuf",
@@ -6545,7 +6786,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.23.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.23.0-pre1.tar.gz",
+        "sha256": "30ea5ee702d6b65e7002316fdc3fbc015e24edaab06d754e2b55e5748f34840f"
       },
       "dependencies": [
         "protobuf",
@@ -6572,7 +6814,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.22.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.22.1.tar.gz",
+        "sha256": "cce1d4585dd017980d4a407d8c5e9f8fc8c1dbb03f249b99e88a387ebb45a035"
       },
       "dependencies": [
         "protobuf",
@@ -6599,7 +6842,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.22.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.22.0.tar.gz",
+        "sha256": "11ac793c562143d52fd440f6549588712badc79211cdc8c509b183cb69bddad8"
       },
       "dependencies": [
         "protobuf",
@@ -6626,7 +6870,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.22.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.22.0-pre1.tar.gz",
+        "sha256": "7131b6268dc91fc56d728d1f3e419bd4e021efddac69a09327d1f3aa75422b17"
       },
       "dependencies": [
         "protobuf",
@@ -6653,7 +6898,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.21.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.21.3.tar.gz",
+        "sha256": "50747c8939c535b1059f19534de263eb9b7570b5347390fb24b0bbce8763e9a4"
       },
       "dependencies": [
         "protobuf",
@@ -6680,7 +6926,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.21.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.21.2.tar.gz",
+        "sha256": "7c889426528f5b500e6c9eaf71e97b46293ebe89a45031cf2a5c5090518c63e7"
       },
       "dependencies": [
         "protobuf",
@@ -6707,7 +6954,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.21.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.21.1.tar.gz",
+        "sha256": "1bf082fb3016154d3f806da8eb5876caf05743da4b2e8130fadd000df74b5bb6"
       },
       "dependencies": [
         "protobuf",
@@ -6734,7 +6982,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.21.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.21.0.tar.gz",
+        "sha256": "8da7f32cc8978010d2060d740362748441b81a34e5425e108596d3fcd63a97f2"
       },
       "dependencies": [
         "protobuf",
@@ -6761,7 +7010,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.21.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.21.0-pre1.tar.gz",
+        "sha256": "cab0fb2a1ab25745234e412afb45bce6ebbe722c992ac1806ccfa279d9b04363"
       },
       "dependencies": [
         "protobuf",
@@ -6788,7 +7038,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.20.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.20.1.tar.gz",
+        "sha256": "ba8b08a697b66e14af35da07753583cf32ff3d14dcd768f91b1bbe2e6c07c349"
       },
       "dependencies": [
         "protobuf",
@@ -6815,7 +7066,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.20.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.20.0.tar.gz",
+        "sha256": "01c5e617d098a33672ddb640d0e50831fb7c613999435e5dcf115021abde6b9a"
       },
       "dependencies": [
         "protobuf",
@@ -6842,7 +7094,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.20.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.20.0-pre3.tar.gz",
+        "sha256": "df6b4566c903e87aaa0d93b7340ac4359ef25393432b234f53a7deea49e43df6"
       },
       "dependencies": [
         "protobuf",
@@ -6869,7 +7122,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.20.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.20.0-pre2.tar.gz",
+        "sha256": "fc0456e7dc61c3259be74aa446c29d3b06e92f016a840a125095bd1bc44c4825"
       },
       "dependencies": [
         "protobuf",
@@ -6896,7 +7150,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.20.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.20.0-pre1.tar.gz",
+        "sha256": "116ec96d979eb97dd2a96f79259b1d9c224d48e9a026f352544f6d3d0a25cc2e"
       },
       "dependencies": [
         "protobuf",
@@ -6923,7 +7178,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.19.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.19.1.tar.gz",
+        "sha256": "f869c648090e8bddaa1260a271b1089caccbe735bf47ac9cd7d44d35a02fb129"
       },
       "dependencies": [
         "protobuf",
@@ -6950,7 +7206,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.19.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.19.0.tar.gz",
+        "sha256": "1d54cd95ed276c42c276e0a3df8ab33ee41968b73af14023c03a19db48f82e73"
       },
       "dependencies": [
         "protobuf",
@@ -6977,7 +7234,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.19.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.19.0-pre1.tar.gz",
+        "sha256": "56b09210784093c6de95f20b4f8e779b829a1542d5ceedca6f26b4cf3b011572"
       },
       "dependencies": [
         "protobuf",
@@ -7004,7 +7262,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.18.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.18.0.tar.gz",
+        "sha256": "069a52a166382dd7b99bf8e7e805f6af40d797cfcee5f80e530ca3fc75fd06e2"
       },
       "dependencies": [
         "protobuf",
@@ -7031,7 +7290,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.18.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.18.0-pre1.tar.gz",
+        "sha256": "01d83559ded1220d191a685f1631c4e4a90ec1deb81d17008714b079810c43cf"
       },
       "dependencies": [
         "protobuf",
@@ -7058,7 +7318,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.17.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.17.2.tar.gz",
+        "sha256": "34ed95b727e7c6fcbf85e5eb422e962788e21707b712fdb4caf931553c2c6dbc"
       },
       "dependencies": [
         "protobuf",
@@ -7085,7 +7346,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.17.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.17.1.tar.gz",
+        "sha256": "48430f34e99016d4561144d134eb225e28edb7a828aa66b501306480edb00b90"
       },
       "dependencies": [
         "protobuf",
@@ -7112,7 +7374,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.17.1-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.17.1-pre1.tar.gz",
+        "sha256": "96b20374fae9433d296659a5e9273e0d006b8f5395b3d00d0968e46480acff73"
       },
       "dependencies": [
         "protobuf",
@@ -7139,7 +7402,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.17.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.17.0.tar.gz",
+        "sha256": "d98d41399783c8f9f0cd8d8fec3920c8378d3a77ec4b7bdf228832cac4ab8617"
       },
       "dependencies": [
         "protobuf",
@@ -7166,7 +7430,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.17.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.17.0-pre3.tar.gz",
+        "sha256": "43cda0f9afa28b9e0bf2d6e66428f9e5a695975979d146ed7d2a6955274d09d9"
       },
       "dependencies": [
         "protobuf",
@@ -7193,7 +7458,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.17.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.17.0-pre2.tar.gz",
+        "sha256": "46a3fd1162add92da964e5302d98c755eeaad8792d14be09f98fe7de68da63b4"
       },
       "dependencies": [
         "protobuf",
@@ -7220,7 +7486,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.17.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.17.0-pre1.tar.gz",
+        "sha256": "760d715e5318e815865d43865321722ccc35665c01e3a85616d13169bd748ae9"
       },
       "dependencies": [
         "protobuf",
@@ -7247,7 +7514,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.16.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.16.1.tar.gz",
+        "sha256": "a5342629fe1b689eceb3be4d4f167b04c70a84b9d61cf8b555e968bc500bdb5a"
       },
       "dependencies": [
         "protobuf",
@@ -7274,7 +7542,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.16.1-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.16.1-pre1.tar.gz",
+        "sha256": "4979c786d9afbae8afd08fbce4937ecbaf0cb4fa8fa56d050728fe75f87c50c8"
       },
       "dependencies": [
         "protobuf",
@@ -7301,7 +7570,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.16.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.16.0.tar.gz",
+        "sha256": "d99db0b39b490d2469a8ef74197d5f211fa740fc9581dccecbb76c56d080fce1"
       },
       "dependencies": [
         "protobuf",
@@ -7328,7 +7598,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.16.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.16.0-pre1.tar.gz",
+        "sha256": "dcd972e32e39e41f6248c7f8252676de2993d93289da842b72e271d0a89ed150"
       },
       "dependencies": [
         "protobuf",
@@ -7355,7 +7626,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.15.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.15.1.tar.gz",
+        "sha256": "0186e800fbda420305c3489ddb28394059e1e6fc192a97fc7412d21b7306d82e"
       },
       "dependencies": [
         "protobuf",
@@ -7382,7 +7654,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.15.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.15.0.tar.gz",
+        "sha256": "013cc34f3c51c0f87e059a12ea203087a7a15dca2e453295345e1d02e2b9634b"
       },
       "dependencies": [
         "protobuf",
@@ -7409,7 +7682,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.15.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.15.0-pre1.tar.gz",
+        "sha256": "66d1286fe37f9853af42e1e76f8c2265a2e9ec00afd6dd79a5d23e0880bbe874"
       },
       "dependencies": [
         "protobuf",
@@ -7436,7 +7710,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.14.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.14.2.tar.gz",
+        "sha256": "c747e4d903f7dcf803be53abed4e4efc5d3e96f6c274ed1dfca7a03fa6f4e36b"
       },
       "dependencies": [
         "protobuf",
@@ -7463,7 +7738,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.14.2-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.14.2-pre1.tar.gz",
+        "sha256": "81b5cf28a0531c8ba16f3780214ec0a54050c80003036b5ba71b5345731ddea2"
       },
       "dependencies": [
         "protobuf",
@@ -7490,7 +7766,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.14.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.14.1.tar.gz",
+        "sha256": "16f22430210abf92e06626a5a116e114591075e5854ac78f1be8564171658b70"
       },
       "dependencies": [
         "protobuf",
@@ -7517,7 +7794,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.14.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.14.0.tar.gz",
+        "sha256": "ad7686301cf828e2119c66571031bd8d18f93240ae05d81adaa279e1cc91c301"
       },
       "dependencies": [
         "protobuf",
@@ -7544,7 +7822,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.14.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.14.0-pre2.tar.gz",
+        "sha256": "9aa967bda5188c92048f09328fe8f0b21c5437e3521b44b1e92e70e4b14bcbcf"
       },
       "dependencies": [
         "protobuf",
@@ -7571,7 +7850,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.14.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.14.0-pre1.tar.gz",
+        "sha256": "131f8339f1de4169c4444be2559491ccc825368e3aae9217f34575b1424cc793"
       },
       "dependencies": [
         "protobuf",
@@ -7598,7 +7878,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.13.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.13.1.tar.gz",
+        "sha256": "af0d41b5fab2797a3bd71bfe1b8c94e553b7c7317f87f664de26bafbf75677c4"
       },
       "dependencies": [
         "protobuf",
@@ -7625,7 +7906,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.13.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.13.0.tar.gz",
+        "sha256": "50db9cf2221354485eb7c3bd55a4c27190caef7048a2a1a15fbe60a498f98b44"
       },
       "dependencies": [
         "protobuf",
@@ -7652,7 +7934,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.13.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.13.0-pre3.tar.gz",
+        "sha256": "4d8ec09b282746cd54721390236d817e176dcf543aac0ec303e46be78d7d8fd1"
       },
       "dependencies": [
         "protobuf",
@@ -7679,7 +7962,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.13.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.13.0-pre2.tar.gz",
+        "sha256": "404fac922cc9cf62da6510fbcf312b79f79970273997960c545dd391c2d63ef9"
       },
       "dependencies": [
         "protobuf",
@@ -7706,7 +7990,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.13.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.13.0-pre1.tar.gz",
+        "sha256": "aba5c6b5b7098abe5d7aca600d58cf1ac1c957dd8f83022a6427392c89c9ad7d"
       },
       "dependencies": [
         "protobuf",
@@ -7733,7 +8018,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.12.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.12.0.tar.gz",
+        "sha256": "eb9698f23aeec2c3832601fa3f804e4d9dc28eca3cc560ef466c9ade1ec951db"
       },
       "dependencies": [
         "protobuf",
@@ -7760,7 +8046,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.12.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.12.0-pre1.tar.gz",
+        "sha256": "f8e36ec6425edbd42e7cddd6f5ca47d1db93f6dfac38b127b0478b8bab3c0619"
       },
       "dependencies": [
         "protobuf",
@@ -7787,7 +8074,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.11.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.11.1.tar.gz",
+        "sha256": "0068a0b11795ac89ba8f5cc7332cd8cd2870a2ee0016126f014ce0bc3004e590"
       },
       "dependencies": [
         "protobuf",
@@ -7814,7 +8102,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.11.1-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.11.1-pre1.tar.gz",
+        "sha256": "ea36972db1a0f3ec8eada78e0c27ab5c28614bb4305a9bd617b603b73c6c049d"
       },
       "dependencies": [
         "protobuf",
@@ -7841,7 +8130,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.11.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.11.0.tar.gz",
+        "sha256": "df9bb06e89d0f904176d4df76f38031711fa369283e5c731da26032526e775f1"
       },
       "dependencies": [
         "protobuf",
@@ -7868,7 +8158,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.11.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.11.0-pre2.tar.gz",
+        "sha256": "511607daeab61a15bdda62ef50d079c104cc952f9da707a2e5e849a40bb3cd0d"
       },
       "dependencies": [
         "protobuf",
@@ -7895,7 +8186,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.11.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.11.0-pre1.tar.gz",
+        "sha256": "0244ac2fb60b68e19fbada14128b637319d1606bcee3bba3d4d3440bd7b64f14"
       },
       "dependencies": [
         "protobuf",
@@ -7922,7 +8214,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.10.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.10.1.tar.gz",
+        "sha256": "4f7aca656d1fa4586b1cf1980415601f7c198f89e691bf13429f9b46440ee250"
       },
       "dependencies": [
         "protobuf",
@@ -7949,7 +8242,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.10.1-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.10.1-pre1.tar.gz",
+        "sha256": "06f116d5f25cb78b87875fe34e9da6532c49721ce81380a698b4ddaa86b706b9"
       },
       "dependencies": [
         "protobuf",
@@ -7976,7 +8270,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.10.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.10.0.tar.gz",
+        "sha256": "39a73de6fa2a03bdb9c43c89a4283e09880833b3c1976ef3ce3edf45c8cacf72"
       },
       "dependencies": [
         "protobuf",
@@ -8003,7 +8298,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.10.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.10.0-pre2.tar.gz",
+        "sha256": "0c01214fa80c1c5263473de8a97c056c7620d587e8f44bbc406a03d699de6efa"
       },
       "dependencies": [
         "protobuf",
@@ -8030,7 +8326,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.10.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.10.0-pre1.tar.gz",
+        "sha256": "98fa8eea4bb1196f0a1cf4331880a0010c99235d38a55182676267b2a45167dd"
       },
       "dependencies": [
         "protobuf",
@@ -8057,7 +8354,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.9.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.9.1.tar.gz",
+        "sha256": "fac236d49fb3e89399b68a5aa944fc69221769bcedd099d47eb6f93e59035c40"
       },
       "dependencies": [
         "protobuf",
@@ -8084,7 +8382,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.9.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.9.0.tar.gz",
+        "sha256": "849679d38daa54aeb3643c9bc830d6b61dca06bed8c72e8dde2e25eff9ad91d5"
       },
       "dependencies": [
         "protobuf",
@@ -8111,7 +8410,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.9.0-pre3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.9.0-pre3.tar.gz",
+        "sha256": "f6378d3e7cff4cad673955bc9d447f109b2d93fa9ec00b0d523f578fecb7ce24"
       },
       "dependencies": [
         "protobuf",
@@ -8138,7 +8438,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.9.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.9.0-pre2.tar.gz",
+        "sha256": "202bd216700bfb73d31ae7611e31fad3434923a348fa14df55ed56d55c1ecf04"
       },
       "dependencies": [
         "protobuf",
@@ -8165,7 +8466,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.9.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.9.0-pre1.tar.gz",
+        "sha256": "3464e7e2f304682c75c5f98cfb25abeee36adea3a2870b9c7ebf9c009ea87229"
       },
       "dependencies": [
         "protobuf",
@@ -8192,7 +8494,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.8.6.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.8.6.tar.gz",
+        "sha256": "2a525fa5b0d6486a00f85cf65bb3da60ed25f7cb865628f54b7657d1fd1a8802"
       },
       "dependencies": [
         "protobuf",
@@ -8219,7 +8522,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.8.5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.8.5.tar.gz",
+        "sha256": "df9168da760fd2ee970c74c9d1b63377e0024be248deaa844e784d0df47599de"
       },
       "dependencies": [
         "protobuf",
@@ -8246,7 +8550,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.8.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.8.4.tar.gz",
+        "sha256": "e35d9c107734f346eaa32c9a8b2bc19a06908e647cc6971cc73113b7aea8bdcd"
       },
       "dependencies": [
         "protobuf",
@@ -8273,7 +8578,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.8.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.8.3.tar.gz",
+        "sha256": "c14bceddc6475a09927a815811a8161cdfa7acb445262835da6bc24da9842c92"
       },
       "dependencies": [
         "protobuf",
@@ -8300,7 +8606,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.8.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.8.2.tar.gz",
+        "sha256": "ad58a5004242a865108f60f6348e677a1ffc8f99dd60e35d6a6cb6d809ae0769"
       },
       "dependencies": [
         "protobuf",
@@ -8327,7 +8634,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.8.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.8.1.tar.gz",
+        "sha256": "ae34c8255ea0aa4f893b9b2cb9f02d8e13bd9d7f2a90d1c39d56a5d6143a9f44"
       },
       "dependencies": [
         "protobuf",
@@ -8354,7 +8662,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.8.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.8.0.tar.gz",
+        "sha256": "7d1c646c2012bdd0af275215c3fc882c598a1eb664c1012a49a81e4faf27a504"
       },
       "dependencies": [
         "protobuf",
@@ -8381,7 +8690,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.8.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.8.0-pre2.tar.gz",
+        "sha256": "e57a98633cf321ebc620dfea0a088fb68e97e1748ef2cebcbb84851f9d2be45c"
       },
       "dependencies": [
         "protobuf",
@@ -8408,7 +8718,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.7.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.7.3.tar.gz",
+        "sha256": "e31107f5ee6970525a2b48dd6392613a32d7eeb69c6151cde8f64272c179c866"
       },
       "dependencies": [
         "protobuf",
@@ -8435,7 +8746,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.7.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.7.2.tar.gz",
+        "sha256": "0343496a3e79d5fb7ea7be5fa466d8e00ef0ad459394047b1a874100fd605711"
       },
       "dependencies": [
         "protobuf",
@@ -8462,7 +8774,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.7.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.7.1.tar.gz",
+        "sha256": "6b2bb798652ce5758130f62cbd31b9ce6e453dd1e59b710edf6ca0261c6db077"
       },
       "dependencies": [
         "protobuf",
@@ -8489,7 +8802,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.7.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.7.0.tar.gz",
+        "sha256": "eddbef9b16eafe1760aadc3c94507a433a9f8de4f82a53c7d68a950fbb866a73"
       },
       "dependencies": [
         "protobuf",
@@ -8516,7 +8830,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.6.7.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.6.7.tar.gz",
+        "sha256": "0ed08e406eb3ecb1ab88b1eb183c7c51a996dae8fa79a0e6fbb9561c9098bf96"
       },
       "dependencies": [
         "protobuf",
@@ -8543,7 +8858,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.6.6.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.6.6.tar.gz",
+        "sha256": "b97eaa0c8a63b0492dc94bdad621795b4815278e841f06b0c78d6bcbd4c8bdec"
       },
       "dependencies": [
         "protobuf",
@@ -8570,7 +8886,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.6.5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.6.5.tar.gz",
+        "sha256": "939e686dc5b6221f959b839df0987fa9eda08ba8d72530ff7946d7226c2cb5ea"
       },
       "dependencies": [
         "protobuf",
@@ -8597,7 +8914,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.6.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.6.4.tar.gz",
+        "sha256": "9da621f79f6369f674d6e4091d4e3a4ec8a62ca2a4ab6d9152081934a10aa271"
       },
       "dependencies": [
         "protobuf",
@@ -8624,7 +8942,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.6.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.6.2.tar.gz",
+        "sha256": "c99631d641d78002a6cce83f8c695fe25d191830218b27e564c7e71e326ead04"
       },
       "dependencies": [
         "protobuf",
@@ -8651,7 +8970,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.6.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.6.1.tar.gz",
+        "sha256": "3af9172a7c4322e98c5defc0c4d98c72cf11b9334d904fefea0ebef5ae0ac952"
       },
       "dependencies": [
         "protobuf",
@@ -8678,7 +8998,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.6.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.6.0.tar.gz",
+        "sha256": "f0143c99942f47986713a92fca43b2fe8441e46f30caea32c9430f31600a9808"
       },
       "dependencies": [
         "protobuf",
@@ -8705,7 +9026,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.6.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.6.0-pre1.tar.gz",
+        "sha256": "eacae767a5908b1703e2912d1c23013e566c48d0d8c8f8bab0a06e157f88a2fe"
       },
       "dependencies": [
         "protobuf",
@@ -8732,7 +9054,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.4.5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.4.5.tar.gz",
+        "sha256": "39545c6e3d5a41c6cdd42ef7ff8288bc58bacf47b791ed324268cdfa999db9df"
       },
       "dependencies": [
         "protobuf",
@@ -8759,7 +9082,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.4.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.4.3.tar.gz",
+        "sha256": "d377edf3e37901ef7c11a0506ed6069dba9fc49ba477fe4fec45f9b9158952cd"
       },
       "dependencies": [
         "protobuf",
@@ -8786,7 +9110,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.4.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.4.2.tar.gz",
+        "sha256": "268481b9cd09aaa0758fcd14236537cbd3ebcd637f43150fdf7937582f2dc4dc"
       },
       "dependencies": [
         "protobuf",
@@ -8813,7 +9138,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.4.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.4.1.tar.gz",
+        "sha256": "60840ef0e9b71f47cb73d4e220089b3d1e78dbfa011ae128f7688622f287b543"
       },
       "dependencies": [
         "protobuf",
@@ -8840,7 +9166,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.4.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.4.0.tar.gz",
+        "sha256": "26da0fa694111cb073f09c1273355a63930e2127479a64271a81b71d8ac78592"
       },
       "dependencies": [
         "protobuf",
@@ -8867,7 +9194,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.4.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.4.0-pre1.tar.gz",
+        "sha256": "9ee3dbb14ebb074f74bb367dde210b4f569f61b5a938d845e60c5a2271d82a19"
       },
       "dependencies": [
         "protobuf",
@@ -8894,7 +9222,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.3.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.3.4.tar.gz",
+        "sha256": "c12ca2693a3b3d80cadb15f1618d9ca6c83fe8c64a32b058a95ff8dce39b3e82"
       },
       "dependencies": [
         "protobuf",
@@ -8921,7 +9250,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.3.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.3.2.tar.gz",
+        "sha256": "6228fb43e6b11b1dec5aa21e66482bb45013b45cb70c1ca062f4848469d1ab99"
       },
       "dependencies": [
         "protobuf",
@@ -8948,7 +9278,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.3.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.3.1.tar.gz",
+        "sha256": "e4a8c50e7134c90784d90849c6e5cd68d7975d18e683ec6258e56eda19276296"
       },
       "dependencies": [
         "protobuf",
@@ -8975,7 +9306,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.3.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.3.0.tar.gz",
+        "sha256": "14448d4faf0f36a4494fce476f8f2d51f31523dda2cb88221a5fa80620d48c06"
       },
       "dependencies": [
         "protobuf",
@@ -9002,7 +9334,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.2.5.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.2.5.tar.gz",
+        "sha256": "44b60a7d2d6108ee569f970373401b57486146bc980bf4dd8187ed052e95cb83"
       },
       "dependencies": [
         "protobuf",
@@ -9029,7 +9362,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.2.3.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.2.3.tar.gz",
+        "sha256": "e07ac5a2c657c25d5628529ec051f2ae3fa69a1d8802125810cba0c35fed9adf"
       },
       "dependencies": [
         "protobuf",
@@ -9056,7 +9390,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.2.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.2.0.tar.gz",
+        "sha256": "aaadb5888f5371d1f463b7bfa8500817935e1531e8a9f376791fdf3f596332c6"
       },
       "dependencies": [
         "protobuf",
@@ -9083,7 +9418,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.2.0-pre2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.2.0-pre2.tar.gz",
+        "sha256": "cf972b5872e7fbf1971cbd2d91d092a2f3898983a728335005a9d1467851f68e"
       },
       "dependencies": [
         "protobuf",
@@ -9110,7 +9446,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.1.4.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.1.4.tar.gz",
+        "sha256": "45ab5bdfa90ea41b17d4d81edbadcff303158b7cccdf9d7ea196ca9e104b214c"
       },
       "dependencies": [
         "protobuf",
@@ -9137,7 +9474,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.1.2.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.1.2.tar.gz",
+        "sha256": "373ef66b0919bedef70021ba6798eaefe1cb560a2c94ccd2631d38fc9268f524"
       },
       "dependencies": [
         "protobuf",
@@ -9164,7 +9502,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.1.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.1.1.tar.gz",
+        "sha256": "f3b4a4bd5dd5af8079af2c9f413fa88bef8b7f12acdbd752dc0820f7de0c4559"
       },
       "dependencies": [
         "protobuf",
@@ -9191,7 +9530,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.1.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.1.0.tar.gz",
+        "sha256": "d3e38fb574a454f8bcbf32b74fbfa40c93f575a9a81054d4bdddc30125dd74d4"
       },
       "dependencies": [
         "protobuf",
@@ -9218,7 +9558,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.1.0-pre1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.1.0-pre1.tar.gz",
+        "sha256": "acdfc8406a74d6302d115c5c16eb243587368f308a4f49800c62f78191890cd7"
       },
       "dependencies": [
         "protobuf",
@@ -9245,7 +9586,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.0.1.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.0.1.tar.gz",
+        "sha256": "efad782944da13d362aab9b81f001b7b8b1458794751de818e9848c47acd4b32"
       },
       "dependencies": [
         "protobuf",
@@ -9272,7 +9614,8 @@
       "description": "High performance RPC framework",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/grpc/grpc/archive/v1.0.0.tar.gz"
+        "url": "https://github.com/grpc/grpc/archive/v1.0.0.tar.gz",
+        "sha256": "c9bc77a4b20e67521f339d78b24375f6a1eddd8d203bb32796406a8005ee1c2a"
       },
       "dependencies": [
         "protobuf",

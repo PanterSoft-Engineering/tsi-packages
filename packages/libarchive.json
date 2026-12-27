@@ -146,7 +146,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.8.3/libarchive-3.8.3.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.8.3/libarchive-3.8.3.tar.gz",
+        "sha256": "a290c2d82bce7b806d1e5309558a7bd0ef39067a868f4622a0e32e71a4de8cb6"
       },
       "dependencies": [
         "zlib",
@@ -180,7 +181,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.8.2/libarchive-3.8.2.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.8.2/libarchive-3.8.2.tar.gz",
+        "sha256": "5f2d3c2fde8dc44583a61165549dc50ba8a37c5947c90fc02c8e5ce7f1cfb80d"
       },
       "dependencies": [
         "zlib",
@@ -214,7 +216,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.8.1/libarchive-3.8.1.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.8.1/libarchive-3.8.1.tar.gz",
+        "sha256": "bde832a5e3344dc723cfe9cc37f8e54bde04565bfe6f136bc1bd31ab352e9fab"
       },
       "dependencies": [
         "zlib",
@@ -248,7 +251,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.8.0/libarchive-3.8.0.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.8.0/libarchive-3.8.0.tar.gz",
+        "sha256": "191b5b24811499d5c2e5efa3248975fa6daa5e6a227700cc7b8e54d6d7c06eef"
       },
       "dependencies": [
         "zlib",
@@ -282,7 +286,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.9/libarchive-3.7.9.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.9/libarchive-3.7.9.tar.gz",
+        "sha256": "aa90732c5a6bdda52fda2ad468ac98d75be981c15dde263d7b5cf6af66fd009f"
       },
       "dependencies": [
         "zlib",
@@ -316,7 +321,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.8/libarchive-3.7.8.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.8/libarchive-3.7.8.tar.gz",
+        "sha256": "a123d87b1bd8adb19e8c187da17ae2d957c7f9596e741b929e6b9ceefea5ad0f"
       },
       "dependencies": [
         "zlib",
@@ -350,7 +356,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.7/libarchive-3.7.7.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.7/libarchive-3.7.7.tar.gz",
+        "sha256": "4cc540a3e9a1eebdefa1045d2e4184831100667e6d7d5b315bb1cbc951f8ddff"
       },
       "dependencies": [
         "zlib",
@@ -384,7 +391,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.6/libarchive-3.7.6.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.6/libarchive-3.7.6.tar.gz",
+        "sha256": "b4071807367b15b72777c2eaac80f42c8ea2d20212ab279514a19fe1f6f96ef4"
       },
       "dependencies": [
         "zlib",
@@ -418,7 +426,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.5/libarchive-3.7.5.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.5/libarchive-3.7.5.tar.gz",
+        "sha256": "37556113fe44d77a7988f1ef88bf86ab68f53d11e85066ffd3c70157cc5110f1"
       },
       "dependencies": [
         "zlib",
@@ -452,7 +461,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.4/libarchive-3.7.4.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.4/libarchive-3.7.4.tar.gz",
+        "sha256": "7875d49596286055b52439ed42f044bd8ad426aa4cc5aabd96bfe7abb971d5e8"
       },
       "dependencies": [
         "zlib",
@@ -486,7 +496,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.3/libarchive-3.7.3.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.3/libarchive-3.7.3.tar.gz",
+        "sha256": "f27a97bc22ceb996e72502df47dc19f99f9a0f09181ae909f09f3c9eb17b67e2"
       },
       "dependencies": [
         "zlib",
@@ -520,7 +531,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.2/libarchive-3.7.2.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.2/libarchive-3.7.2.tar.gz",
+        "sha256": "df404eb7222cf30b4f8f93828677890a2986b66ff8bf39dac32a804e96ddf104"
       },
       "dependencies": [
         "zlib",
@@ -554,7 +566,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.1/libarchive-3.7.1.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.1/libarchive-3.7.1.tar.gz",
+        "sha256": "5d24e40819768f74daf846b99837fc53a3a9dcdf3ce1c2003fe0596db850f0f0"
       },
       "dependencies": [
         "zlib",
@@ -588,7 +601,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.0/libarchive-3.7.0.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.0/libarchive-3.7.0.tar.gz",
+        "sha256": "d937886a14b48c4287c4d343644feb294a14b31b7926ba9a4f1777123ce7c2cc"
       },
       "dependencies": [
         "zlib",
@@ -622,7 +636,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.6.2/libarchive-3.6.2.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.6.2/libarchive-3.6.2.tar.gz",
+        "sha256": "ba6d02f15ba04aba9c23fd5f236bb234eab9d5209e95d1c4df85c44d5f19b9b3"
       },
       "dependencies": [
         "zlib",
@@ -656,7 +671,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.6.1/libarchive-3.6.1.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.6.1/libarchive-3.6.1.tar.gz",
+        "sha256": "c676146577d989189940f1959d9e3980d28513d74eedfbc6b7f15ea45fe54ee2"
       },
       "dependencies": [
         "zlib",
@@ -690,7 +706,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.6.0/libarchive-3.6.0.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.6.0/libarchive-3.6.0.tar.gz",
+        "sha256": "a36613695ffa2905fdedc997b6df04a3006ccfd71d747a339b78aa8412c3d852"
       },
       "dependencies": [
         "zlib",
@@ -724,7 +741,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.5.3/libarchive-3.5.3.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.5.3/libarchive-3.5.3.tar.gz",
+        "sha256": "72788e5f58d16febddfa262a5215e05fc9c79f2670f641ac039e6df44330ef51"
       },
       "dependencies": [
         "zlib",
@@ -758,7 +776,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.5.2/libarchive-3.5.2.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.5.2/libarchive-3.5.2.tar.gz",
+        "sha256": "5f245bd5176bc5f67428eb0aa497e09979264a153a074d35416521a5b8e86189"
       },
       "dependencies": [
         "zlib",
@@ -792,7 +811,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.5.1/libarchive-3.5.1.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.5.1/libarchive-3.5.1.tar.gz",
+        "sha256": "9015d109ec00bb9ae1a384b172bf2fc1dff41e2c66e5a9eeddf933af9db37f5a"
       },
       "dependencies": [
         "zlib",
@@ -826,7 +846,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.5.0/libarchive-3.5.0.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.5.0/libarchive-3.5.0.tar.gz",
+        "sha256": "fc4bc301188376adc18780d35602454cc8df6396e1b040fbcbb0d4c0469faf54"
       },
       "dependencies": [
         "zlib",
@@ -860,7 +881,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.4.3/libarchive-3.4.3.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.4.3/libarchive-3.4.3.tar.gz",
+        "sha256": "ee1e749213c108cb60d53147f18c31a73d6717d7e3d2481c157e1b34c881ea39"
       },
       "dependencies": [
         "zlib",
@@ -894,7 +916,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.4.2/libarchive-3.4.2.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.4.2/libarchive-3.4.2.tar.gz",
+        "sha256": "b60d58d12632ecf1e8fad7316dc82c6b9738a35625746b47ecdcaf4aed176176"
       },
       "dependencies": [
         "zlib",
@@ -928,7 +951,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.4.1/libarchive-3.4.1.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.4.1/libarchive-3.4.1.tar.gz",
+        "sha256": "fcf87f3ad8db2e4f74f32526dee62dd1fb9894782b0a503a89c9d7a70a235191"
       },
       "dependencies": [
         "zlib",
@@ -962,7 +986,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.4.0/libarchive-3.4.0.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.4.0/libarchive-3.4.0.tar.gz",
+        "sha256": "8643d50ed40c759f5412a3af4e353cffbce4fdf3b5cf321cb72cacf06b2d825e"
       },
       "dependencies": [
         "zlib",
@@ -996,7 +1021,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.3.3/libarchive-3.3.3.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.3.3/libarchive-3.3.3.tar.gz",
+        "sha256": "ba7eb1781c9fbbae178c4c6bad1c6eb08edab9a1496c64833d1715d022b30e2e"
       },
       "dependencies": [
         "zlib",
@@ -1030,7 +1056,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libarchive/libarchive/releases/download/v3.3.2/libarchive-3.3.2.tar.gz"
+        "url": "https://github.com/libarchive/libarchive/releases/download/v3.3.2/libarchive-3.3.2.tar.gz",
+        "sha256": "ed2dbd6954792b2c054ccf8ec4b330a54b85904a80cef477a1c74643ddafa0ce"
       },
       "dependencies": [
         "zlib",
@@ -1064,7 +1091,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://www.libarchive.org/downloads/libarchive-3.3.1.tar.gz"
+        "url": "https://www.libarchive.org/downloads/libarchive-3.3.1.tar.gz",
+        "sha256": "29ca5bd1624ca5a007aa57e16080262ab4379dbf8797f5c52f7ea74a3b0424e7"
       },
       "dependencies": [
         "zlib",
@@ -1098,7 +1126,8 @@
       "description": "Multi-format archive and compression library",
       "source": {
         "type": "tarball",
-        "url": "https://www.libarchive.org/downloads/libarchive-3.3.0.tar.gz"
+        "url": "https://www.libarchive.org/downloads/libarchive-3.3.0.tar.gz",
+        "sha256": "f9c80dece299c04dd5f601b523f6518ad90fef1575db9b278e81616cc860e20c"
       },
       "dependencies": [
         "zlib",

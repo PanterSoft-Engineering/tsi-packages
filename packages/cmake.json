@@ -126,7 +126,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0/cmake-4.2.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0/cmake-4.2.0.tar.gz",
+        "sha256": "4104e94657d247c811cb29985405a360b78130b5d51e7f6daceb2447830bd579"
       },
       "dependencies": [
         "openssl"
@@ -148,7 +149,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0-rc4/cmake-4.2.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0-rc4/cmake-4.2.0-rc4.tar.gz",
+        "sha256": "cc2a8ac9db03b18197f6de4bf5b1983ef55d078f6b14f1c1f7adcfc760782190"
       },
       "dependencies": [
         "openssl"
@@ -170,7 +172,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0-rc3/cmake-4.2.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0-rc3/cmake-4.2.0-rc3.tar.gz",
+        "sha256": "0e88533938119973130287f8fd0a2be4fdedd3b71bd1b15e8c237231eac39f17"
       },
       "dependencies": [
         "openssl"
@@ -192,7 +195,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0-rc2/cmake-4.2.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0-rc2/cmake-4.2.0-rc2.tar.gz",
+        "sha256": "0570431d544b24d6b9761f96b025493983838127d7c20125cb8d1f2d25d9df2d"
       },
       "dependencies": [
         "openssl"
@@ -214,7 +218,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0-rc1/cmake-4.2.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.2.0-rc1/cmake-4.2.0-rc1.tar.gz",
+        "sha256": "b50b06be24b1cadb015ecd15bfcab17ecf7b17f55f79de779131af4e00d82c71"
       },
       "dependencies": [
         "openssl"
@@ -236,7 +241,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.4/cmake-4.1.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.4/cmake-4.1.4.tar.gz",
+        "sha256": "a728a8ae5846aecbe3f4fea1405d809a6455ac7d1ed1f80c1fcf82f48d071ee1"
       },
       "dependencies": [
         "openssl"
@@ -258,7 +264,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.3/cmake-4.1.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.3/cmake-4.1.3.tar.gz",
+        "sha256": "765879a53d178bf1e1509768de4c9a672dabaa20047a9f3809571558e783be88"
       },
       "dependencies": [
         "openssl"
@@ -280,7 +287,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.2/cmake-4.1.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.2/cmake-4.1.2.tar.gz",
+        "sha256": "643f04182b7ba323ab31f526f785134fb79cba3188a852206ef0473fee282a15"
       },
       "dependencies": [
         "openssl"
@@ -302,7 +310,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.1/cmake-4.1.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.1/cmake-4.1.1.tar.gz",
+        "sha256": "b29f6f19733aa224b7763507a108a427ed48c688e1faf22b29c44e1c30549282"
       },
       "dependencies": [
         "openssl"
@@ -324,7 +333,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0/cmake-4.1.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0/cmake-4.1.0.tar.gz",
+        "sha256": "81ee8170028865581a8e10eaf055afb620fa4baa0beb6387241241a975033508"
       },
       "dependencies": [
         "openssl"
@@ -346,7 +356,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0-rc4/cmake-4.1.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0-rc4/cmake-4.1.0-rc4.tar.gz",
+        "sha256": "dd8d6a822a1368a5097081739b03c0845f6d53ffc613542b3b2fc2bebc9fc127"
       },
       "dependencies": [
         "openssl"
@@ -368,7 +379,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0-rc3/cmake-4.1.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0-rc3/cmake-4.1.0-rc3.tar.gz",
+        "sha256": "4dfe5f77b19ab8d24b9bd9c6e845b1828153c5f4790fd0efb9b05f97a7ab0c44"
       },
       "dependencies": [
         "openssl"
@@ -390,7 +402,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0-rc2/cmake-4.1.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0-rc2/cmake-4.1.0-rc2.tar.gz",
+        "sha256": "5a4ed0195f514272c9a1670599537ad6037259a9c6f3762e3c1334c8577c931e"
       },
       "dependencies": [
         "openssl"
@@ -412,7 +425,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0-rc1/cmake-4.1.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.1.0-rc1/cmake-4.1.0-rc1.tar.gz",
+        "sha256": "dfe019949335b80d258d4b4f24d6cbf9d730b396ecdefc033d955641ff056ab1"
       },
       "dependencies": [
         "openssl"
@@ -434,7 +448,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.5/cmake-4.0.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.5/cmake-4.0.5.tar.gz",
+        "sha256": "60037d538b41cb6058deb9511de4fb3c17dfa62d23b1ca9ba96e7162c5b91ba5"
       },
       "dependencies": [
         "openssl"
@@ -456,7 +471,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.4/cmake-4.0.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.4/cmake-4.0.4.tar.gz",
+        "sha256": "629be82af0b76e029b675a4a37569e2ddc1769d42a768957c00ec0e98407737e"
       },
       "dependencies": [
         "openssl"
@@ -478,7 +494,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.3/cmake-4.0.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.3/cmake-4.0.3.tar.gz",
+        "sha256": "8d3537b7b7732660ea247398f166be892fe6131d63cc291944b45b91279f3ffb"
       },
       "dependencies": [
         "openssl"
@@ -500,7 +517,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.2/cmake-4.0.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.2/cmake-4.0.2.tar.gz",
+        "sha256": "1c3a82c8ca7cf12e0b17178f9d0c32f7ac773bd5651a98fcfd80fbf4977f8d48"
       },
       "dependencies": [
         "openssl"
@@ -522,7 +540,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.1/cmake-4.0.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.1/cmake-4.0.1.tar.gz",
+        "sha256": "d630a7e00e63e520b25259f83d425ef783b4661bdc8f47e21c7f23f3780a21e1"
       },
       "dependencies": [
         "openssl"
@@ -544,7 +563,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0/cmake-4.0.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0/cmake-4.0.0.tar.gz",
+        "sha256": "ddc54ad63b87e153cf50be450a6580f1b17b4881de8941da963ff56991a4083b"
       },
       "dependencies": [
         "openssl"
@@ -566,7 +586,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc5/cmake-4.0.0-rc5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc5/cmake-4.0.0-rc5.tar.gz",
+        "sha256": "2e9daaee7664597ebdadbe598e7f132a74ca27f64429265c8fa3b4920a61387a"
       },
       "dependencies": [
         "openssl"
@@ -588,7 +609,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc4/cmake-4.0.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc4/cmake-4.0.0-rc4.tar.gz",
+        "sha256": "bf51cc9d842cc70551d1c34cfd846085e5aee7c90937fa91ead4ee68e5d2bb41"
       },
       "dependencies": [
         "openssl"
@@ -610,7 +632,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc3/cmake-4.0.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc3/cmake-4.0.0-rc3.tar.gz",
+        "sha256": "d1ae66637fb083efde5c12b45a76ab9bcd419970979c93b14a0d0d21eb8c6c08"
       },
       "dependencies": [
         "openssl"
@@ -632,7 +655,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc2/cmake-4.0.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc2/cmake-4.0.0-rc2.tar.gz",
+        "sha256": "087dde74196edfba0ed48a25ac0aae419a10c814f76ba2a3cf30f0c467c83b7d"
       },
       "dependencies": [
         "openssl"
@@ -654,7 +678,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc1/cmake-4.0.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v4.0.0-rc1/cmake-4.0.0-rc1.tar.gz",
+        "sha256": "70428d4deede456100acf8573b0263bc4d53a55675e62df89cc187dfb40b8618"
       },
       "dependencies": [
         "openssl"
@@ -676,7 +701,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.10/cmake-3.31.10.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.10/cmake-3.31.10.tar.gz",
+        "sha256": "cf06fadfd6d41fa8e1ade5099e54976d1d844fd1487ab99942341f91b13d3e29"
       },
       "dependencies": [
         "openssl"
@@ -698,7 +724,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.9/cmake-3.31.9.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.9/cmake-3.31.9.tar.gz",
+        "sha256": "5d4fdec04247ca8a8e8f63692f0d0f1e9d6d082a2bdd008dff8ab3ba7215aa83"
       },
       "dependencies": [
         "openssl"
@@ -720,7 +747,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.8/cmake-3.31.8.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.8/cmake-3.31.8.tar.gz",
+        "sha256": "e3cde3ca83dc2d3212105326b8f1b565116be808394384007e7ef1c253af6caa"
       },
       "dependencies": [
         "openssl"
@@ -742,7 +770,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.7/cmake-3.31.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.7/cmake-3.31.7.tar.gz",
+        "sha256": "a6d2eb1ebeb99130dfe63ef5a340c3fdb11431cce3d7ca148524c125924cea68"
       },
       "dependencies": [
         "openssl"
@@ -764,7 +793,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.6/cmake-3.31.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.6/cmake-3.31.6.tar.gz",
+        "sha256": "653427f0f5014750aafff22727fb2aa60c6c732ca91808cfb78ce22ddd9e55f0"
       },
       "dependencies": [
         "openssl"
@@ -786,7 +816,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.5/cmake-3.31.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.5/cmake-3.31.5.tar.gz",
+        "sha256": "66fb53a145648be56b46fa9e8ccade3a4d0dfc92e401e52ce76bdad1fea43d27"
       },
       "dependencies": [
         "openssl"
@@ -808,7 +839,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.4/cmake-3.31.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.4/cmake-3.31.4.tar.gz",
+        "sha256": "a6130bfe75f5ba5c73e672e34359f7c0a1931521957e8393a5c2922c8b0f7f25"
       },
       "dependencies": [
         "openssl"
@@ -830,7 +862,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.3/cmake-3.31.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.3/cmake-3.31.3.tar.gz",
+        "sha256": "fac45bc6d410b49b3113ab866074888d6c9e9dc81a141874446eb239ac38cb87"
       },
       "dependencies": [
         "openssl"
@@ -852,7 +885,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.2/cmake-3.31.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.2/cmake-3.31.2.tar.gz",
+        "sha256": "42abb3f48f37dbd739cdfeb19d3712db0c5935ed5c2aef6c340f9ae9114238a2"
       },
       "dependencies": [
         "openssl"
@@ -874,7 +908,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.1/cmake-3.31.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.1/cmake-3.31.1.tar.gz",
+        "sha256": "c4fc2a9bd0cd5f899ccb2fb81ec422e175090bc0de5d90e906dd453b53065719"
       },
       "dependencies": [
         "openssl"
@@ -896,7 +931,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.0/cmake-3.31.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.0/cmake-3.31.0.tar.gz",
+        "sha256": "300b71db6d69dcc1ab7c5aae61cbc1aa2778a3e00cbd918bc720203e311468c3"
       },
       "dependencies": [
         "openssl"
@@ -918,7 +954,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.0-rc3/cmake-3.31.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.0-rc3/cmake-3.31.0-rc3.tar.gz",
+        "sha256": "db5be7e63aba988e067e81e14819d763aeb08e186b2763d713f143ed2934bc07"
       },
       "dependencies": [
         "openssl"
@@ -940,7 +977,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.0-rc2/cmake-3.31.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.0-rc2/cmake-3.31.0-rc2.tar.gz",
+        "sha256": "c80c44c289dda8a5f0598b6f025959239868c8b75377e375f0d8e15729033656"
       },
       "dependencies": [
         "openssl"
@@ -962,7 +1000,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.0-rc1/cmake-3.31.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.31.0-rc1/cmake-3.31.0-rc1.tar.gz",
+        "sha256": "7a147259fb8eb95ee0f2dab6fa12bf0c1d57683a7d68aeb19396345310be1b7a"
       },
       "dependencies": [
         "openssl"
@@ -984,7 +1023,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.9/cmake-3.30.9.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.9/cmake-3.30.9.tar.gz",
+        "sha256": "65f765bb87c8019316cabe67cbe5e8f45ede334eeb5afd161ca6874d17994e0d"
       },
       "dependencies": [
         "openssl"
@@ -1006,7 +1046,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.8/cmake-3.30.8.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.8/cmake-3.30.8.tar.gz",
+        "sha256": "10434223a40531b4d6bd77f8ffc471f1714029f4e6d2c83c499187a940276720"
       },
       "dependencies": [
         "openssl"
@@ -1028,7 +1069,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.7/cmake-3.30.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.7/cmake-3.30.7.tar.gz",
+        "sha256": "470e44d9c7caa3bd869ef953071b84f565b5d378d0a9eccbbbcd72031f21b9de"
       },
       "dependencies": [
         "openssl"
@@ -1050,7 +1092,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.6/cmake-3.30.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.6/cmake-3.30.6.tar.gz",
+        "sha256": "a7aa25cdd8545156fe0fec95ebbd53cb2b5173a8717e227f6e8a755185c168cf"
       },
       "dependencies": [
         "openssl"
@@ -1072,7 +1115,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.5/cmake-3.30.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.5/cmake-3.30.5.tar.gz",
+        "sha256": "9f55e1a40508f2f29b7e065fa08c29f82c402fa0402da839fffe64a25755a86d"
       },
       "dependencies": [
         "openssl"
@@ -1094,7 +1138,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.4/cmake-3.30.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.4/cmake-3.30.4.tar.gz",
+        "sha256": "c759c97274f1e7aaaafcb1f0d261f9de9bf3a5d6ecb7e2df616324a46fe704b2"
       },
       "dependencies": [
         "openssl"
@@ -1116,7 +1161,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.3/cmake-3.30.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.3/cmake-3.30.3.tar.gz",
+        "sha256": "6d5de15b6715091df7f5441007425264bdd477809f80333fdf95f846aaff88e4"
       },
       "dependencies": [
         "openssl"
@@ -1138,7 +1184,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.2/cmake-3.30.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.2/cmake-3.30.2.tar.gz",
+        "sha256": "46074c781eccebc433e98f0bbfa265ca3fd4381f245ca3b140e7711531d60db2"
       },
       "dependencies": [
         "openssl"
@@ -1160,7 +1207,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.1/cmake-3.30.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.1/cmake-3.30.1.tar.gz",
+        "sha256": "df9b3c53e3ce84c3c1b7c253e5ceff7d8d1f084ff0673d048f260e04ccb346e1"
       },
       "dependencies": [
         "openssl"
@@ -1182,7 +1230,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0/cmake-3.30.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0/cmake-3.30.0.tar.gz",
+        "sha256": "157e5be6055c154c34f580795fe5832f260246506d32954a971300ed7899f579"
       },
       "dependencies": [
         "openssl"
@@ -1204,7 +1253,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0-rc4/cmake-3.30.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0-rc4/cmake-3.30.0-rc4.tar.gz",
+        "sha256": "c96c19c6fcaa61698014235c965423ca19b500202beab4f4910678a3a3c7e2be"
       },
       "dependencies": [
         "openssl"
@@ -1226,7 +1276,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0-rc3/cmake-3.30.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0-rc3/cmake-3.30.0-rc3.tar.gz",
+        "sha256": "8af8b0dea0aceac241c9dcfb5bbf2277ebe6b4fdcd1f0cdf468729a7f5939a01"
       },
       "dependencies": [
         "openssl"
@@ -1248,7 +1299,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0-rc2/cmake-3.30.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0-rc2/cmake-3.30.0-rc2.tar.gz",
+        "sha256": "a49dbf95dab4611ea18739ed07ff1551d9c35a0289b805eabae3789d3181e4ad"
       },
       "dependencies": [
         "openssl"
@@ -1270,7 +1322,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0-rc1/cmake-3.30.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.30.0-rc1/cmake-3.30.0-rc1.tar.gz",
+        "sha256": "153d0bebd8485ba2af9bc5a1a739cf5e90801a99e399ea37265e4744b2d272bf"
       },
       "dependencies": [
         "openssl"
@@ -1292,7 +1345,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.9/cmake-3.29.9.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.9/cmake-3.29.9.tar.gz",
+        "sha256": "467701a2816573f8767741379cb138f0fff4acf364e15ef0b1b88734ac7fab5b"
       },
       "dependencies": [
         "openssl"
@@ -1314,7 +1368,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.8/cmake-3.29.8.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.8/cmake-3.29.8.tar.gz",
+        "sha256": "a23a352bcafe1e1ace8ebadfe65241096496e2f633d1072dcd959bd37c952fe9"
       },
       "dependencies": [
         "openssl"
@@ -1336,7 +1391,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.7/cmake-3.29.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.7/cmake-3.29.7.tar.gz",
+        "sha256": "2ded1b2fc35d512e9b923756c16d02ff38af4c510d0355ddcec313de5139c1f3"
       },
       "dependencies": [
         "openssl"
@@ -1358,7 +1414,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.6/cmake-3.29.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.6/cmake-3.29.6.tar.gz",
+        "sha256": "1391313003b83d48e2ab115a8b525a557f78d8c1544618b48d1d90184a10f0af"
       },
       "dependencies": [
         "openssl"
@@ -1380,7 +1437,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.5/cmake-3.29.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.5/cmake-3.29.5.tar.gz",
+        "sha256": "dd63da7d763c0db455ca232f2c443f5234fe0b11f8bd6958a81d29cc987dfd6e"
       },
       "dependencies": [
         "openssl"
@@ -1402,7 +1460,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.4/cmake-3.29.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.4/cmake-3.29.4.tar.gz",
+        "sha256": "b1b48d7100bdff0b46e8c8f6a3c86476dbe872c8df39c42b8d104298b3d56a2c"
       },
       "dependencies": [
         "openssl"
@@ -1424,7 +1483,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.3/cmake-3.29.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.3/cmake-3.29.3.tar.gz",
+        "sha256": "252aee1448d49caa04954fd5e27d189dd51570557313e7b281636716a238bccb"
       },
       "dependencies": [
         "openssl"
@@ -1446,7 +1506,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.2/cmake-3.29.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.2/cmake-3.29.2.tar.gz",
+        "sha256": "36db4b6926aab741ba6e4b2ea2d99c9193222132308b4dc824d4123cb730352e"
       },
       "dependencies": [
         "openssl"
@@ -1468,7 +1529,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.1/cmake-3.29.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.1/cmake-3.29.1.tar.gz",
+        "sha256": "7fb02e8f57b62b39aa6b4cf71e820148ba1a23724888494735021e32ab0eefcc"
       },
       "dependencies": [
         "openssl"
@@ -1490,7 +1552,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0/cmake-3.29.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0/cmake-3.29.0.tar.gz",
+        "sha256": "a0669630aae7baa4a8228048bf30b622f9e9fd8ee8cedb941754e9e38686c778"
       },
       "dependencies": [
         "openssl"
@@ -1512,7 +1575,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0-rc4/cmake-3.29.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0-rc4/cmake-3.29.0-rc4.tar.gz",
+        "sha256": "aa9c807d1841bd2e04276d6163ea4f2be4a330af3a510c85ad100338c70ae43a"
       },
       "dependencies": [
         "openssl"
@@ -1534,7 +1598,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0-rc3/cmake-3.29.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0-rc3/cmake-3.29.0-rc3.tar.gz",
+        "sha256": "a290597b2506adeb44f44ebd5d24bdaa468de02fc0e8c9d48db21d73d3dd5127"
       },
       "dependencies": [
         "openssl"
@@ -1556,7 +1621,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0-rc2/cmake-3.29.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0-rc2/cmake-3.29.0-rc2.tar.gz",
+        "sha256": "c1cd35364285415d75b44e29807f565fd478ae4053e3b0a3699ef5d983a7c2da"
       },
       "dependencies": [
         "openssl"
@@ -1578,7 +1644,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0-rc1/cmake-3.29.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.29.0-rc1/cmake-3.29.0-rc1.tar.gz",
+        "sha256": "b30dd84c40d4d967919a9444f02aac577f59dc3290b7ca76402456cd7150a3e6"
       },
       "dependencies": [
         "openssl"
@@ -1600,7 +1667,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.6/cmake-3.28.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.6/cmake-3.28.6.tar.gz",
+        "sha256": "c39c733900affc4eb0e9688b4d1a45435a732105d9bf9cc1e75dd2b9b81a36bb"
       },
       "dependencies": [
         "openssl"
@@ -1622,7 +1690,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.5/cmake-3.28.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.5/cmake-3.28.5.tar.gz",
+        "sha256": "a75d3487ffe817e116a2bf668bf1434af7fe5864cbd4c7e3dcf33dd1a470d659"
       },
       "dependencies": [
         "openssl"
@@ -1644,7 +1713,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.4/cmake-3.28.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.4/cmake-3.28.4.tar.gz",
+        "sha256": "eb9c787e078848dc493f4f83f8a4bbec857cd1f38ab6425ce8d2776a9f6aa6fb"
       },
       "dependencies": [
         "openssl"
@@ -1666,7 +1736,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.3/cmake-3.28.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.3/cmake-3.28.3.tar.gz",
+        "sha256": "72b7570e5c8593de6ac4ab433b73eab18c5fb328880460c86ce32608141ad5c1"
       },
       "dependencies": [
         "openssl"
@@ -1688,7 +1759,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.2/cmake-3.28.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.2/cmake-3.28.2.tar.gz",
+        "sha256": "1466f872dc1c226f373cf8fba4230ed216a8f108bd54b477b5ccdfd9ea2d124a"
       },
       "dependencies": [
         "openssl"
@@ -1710,7 +1782,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.1/cmake-3.28.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.1/cmake-3.28.1.tar.gz",
+        "sha256": "15e94f83e647f7d620a140a7a5da76349fc47a1bfed66d0f5cdee8e7344079ad"
       },
       "dependencies": [
         "openssl"
@@ -1732,7 +1805,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0/cmake-3.28.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0/cmake-3.28.0.tar.gz",
+        "sha256": "e1dcf9c817ae306e73a45c2ba6d280c65cf4ec00dd958eb144adaf117fb58e71"
       },
       "dependencies": [
         "openssl"
@@ -1754,7 +1828,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc6/cmake-3.28.0-rc6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc6/cmake-3.28.0-rc6.tar.gz",
+        "sha256": "db1c57c3eb5c83f6e223d96e79aff31b6fb25522e1fe343076ccee7089e77fb6"
       },
       "dependencies": [
         "openssl"
@@ -1776,7 +1851,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc5/cmake-3.28.0-rc5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc5/cmake-3.28.0-rc5.tar.gz",
+        "sha256": "f8bffee43c050771c5ba5a8a150b96addfaf273107db08d608bcd744cdbb955a"
       },
       "dependencies": [
         "openssl"
@@ -1798,7 +1874,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc4/cmake-3.28.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc4/cmake-3.28.0-rc4.tar.gz",
+        "sha256": "15dedd61634d50ac725ded3f17b41bf69371c29949bdbc9b4f6fc17ab9c61b43"
       },
       "dependencies": [
         "openssl"
@@ -1820,7 +1897,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc3/cmake-3.28.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc3/cmake-3.28.0-rc3.tar.gz",
+        "sha256": "87a2cc4f676fe6197b95adfc570fcea6fff5733618658e94e3794400510caf34"
       },
       "dependencies": [
         "openssl"
@@ -1842,7 +1920,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc2/cmake-3.28.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc2/cmake-3.28.0-rc2.tar.gz",
+        "sha256": "97192d87f6e0766b8ad1c6cc456079be416e3a55435880ba2d5543070737910c"
       },
       "dependencies": [
         "openssl"
@@ -1864,7 +1943,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc1/cmake-3.28.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.28.0-rc1/cmake-3.28.0-rc1.tar.gz",
+        "sha256": "8a1c928dc156d445fc1d8a8a6b7cf3f3738261b21076cf1ec09520dd9f954b6c"
       },
       "dependencies": [
         "openssl"
@@ -1886,7 +1966,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.9/cmake-3.27.9.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.9/cmake-3.27.9.tar.gz",
+        "sha256": "609a9b98572a6a5ea477f912cffb973109ed4d0a6a6b3f9e2353d2cdc048708e"
       },
       "dependencies": [
         "openssl"
@@ -1908,7 +1989,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.8/cmake-3.27.8.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.8/cmake-3.27.8.tar.gz",
+        "sha256": "fece24563f697870fbb982ea8bf17482c9d5f855d8c9bf0b82463d76c9e8d0cc"
       },
       "dependencies": [
         "openssl"
@@ -1930,7 +2012,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.7/cmake-3.27.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.7/cmake-3.27.7.tar.gz",
+        "sha256": "08f71a106036bf051f692760ef9558c0577c42ac39e96ba097e7662bd4158d8e"
       },
       "dependencies": [
         "openssl"
@@ -1952,7 +2035,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.6/cmake-3.27.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.6/cmake-3.27.6.tar.gz",
+        "sha256": "ef3056df528569e0e8956f6cf38806879347ac6de6a4ff7e4105dc4578732cfb"
       },
       "dependencies": [
         "openssl"
@@ -1974,7 +2058,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.5/cmake-3.27.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.5/cmake-3.27.5.tar.gz",
+        "sha256": "5175e8fe1ca9b1dd09090130db7201968bcce1595971ff9e9998c2f0765004c9"
       },
       "dependencies": [
         "openssl"
@@ -1996,7 +2081,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.4/cmake-3.27.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.4/cmake-3.27.4.tar.gz",
+        "sha256": "0a905ca8635ca81aa152e123bdde7e54cbe764fdd9a70d62af44cad8b92967af"
       },
       "dependencies": [
         "openssl"
@@ -2018,7 +2104,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.3/cmake-3.27.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.3/cmake-3.27.3.tar.gz",
+        "sha256": "66afdc0f181461b70b6fedcde9ecc4226c5cd184e7203617c83b7d8e47f49521"
       },
       "dependencies": [
         "openssl"
@@ -2040,7 +2127,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.2/cmake-3.27.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.2/cmake-3.27.2.tar.gz",
+        "sha256": "798e50085d423816fe96c9ef8bee5e50002c9eca09fed13e300de8a91d35c211"
       },
       "dependencies": [
         "openssl"
@@ -2062,7 +2150,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.1/cmake-3.27.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.1/cmake-3.27.1.tar.gz",
+        "sha256": "b1a6b0135fa11b94476e90f5b32c4c8fad480bf91cf22d0ded98ce22c5132004"
       },
       "dependencies": [
         "openssl"
@@ -2084,7 +2173,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0/cmake-3.27.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0/cmake-3.27.0.tar.gz",
+        "sha256": "aaeddb6b28b993d0a6e32c88123d728a17561336ab90e0bf45032383564d3cb8"
       },
       "dependencies": [
         "openssl"
@@ -2106,7 +2196,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc5/cmake-3.27.0-rc5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc5/cmake-3.27.0-rc5.tar.gz",
+        "sha256": "26dd280d746196fb80abaaa46afe1b06a0800fcc912a436eba83764b567ff2dc"
       },
       "dependencies": [
         "openssl"
@@ -2128,7 +2219,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc4/cmake-3.27.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc4/cmake-3.27.0-rc4.tar.gz",
+        "sha256": "7a31e4154af99b341f6e238ffb07b8f01d7192b2973cfa7f17bb011b3c13e9a2"
       },
       "dependencies": [
         "openssl"
@@ -2150,7 +2242,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc3/cmake-3.27.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc3/cmake-3.27.0-rc3.tar.gz",
+        "sha256": "bf3f189f1c7b91ab033ab29e81e27c561f72f85771beb79fbc82151ff38473ef"
       },
       "dependencies": [
         "openssl"
@@ -2172,7 +2265,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc2/cmake-3.27.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc2/cmake-3.27.0-rc2.tar.gz",
+        "sha256": "12c0b72f57b14a2657e562ab100e8e49013cc81c17bcf14ff5f5560e5c5c00c9"
       },
       "dependencies": [
         "openssl"
@@ -2194,7 +2288,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc1/cmake-3.27.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.27.0-rc1/cmake-3.27.0-rc1.tar.gz",
+        "sha256": "82865a22923e351a6f3824df3015f21442a9dc38644f0d6623ec4e550e36a84e"
       },
       "dependencies": [
         "openssl"
@@ -2216,7 +2311,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.6/cmake-3.26.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.6/cmake-3.26.6.tar.gz",
+        "sha256": "070b9a2422e666d2c1437e2dab239a236e8a63622d0a8d0ffe9e389613d2b76a"
       },
       "dependencies": [
         "openssl"
@@ -2238,7 +2334,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.5/cmake-3.26.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.5/cmake-3.26.5.tar.gz",
+        "sha256": "c0970b1e44a7fbca4322997ce05dac521b04748fe424922152faf22d20782bf9"
       },
       "dependencies": [
         "openssl"
@@ -2260,7 +2357,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.4/cmake-3.26.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.4/cmake-3.26.4.tar.gz",
+        "sha256": "313b6880c291bd4fe31c0aa51d6e62659282a521e695f30d5cc0d25abbd5c208"
       },
       "dependencies": [
         "openssl"
@@ -2282,7 +2380,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.3/cmake-3.26.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.3/cmake-3.26.3.tar.gz",
+        "sha256": "bbd8d39217509d163cb544a40d6428ac666ddc83e22905d3e52c925781f0f659"
       },
       "dependencies": [
         "openssl"
@@ -2304,7 +2403,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.2/cmake-3.26.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.2/cmake-3.26.2.tar.gz",
+        "sha256": "d54f25707300064308ef01d4d21b0f98f508f52dda5d527d882b9d88379f89a8"
       },
       "dependencies": [
         "openssl"
@@ -2326,7 +2426,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.1/cmake-3.26.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.1/cmake-3.26.1.tar.gz",
+        "sha256": "f29964290ad3ced782a1e58ca9fda394a82406a647e24d6afd4e6c32e42c412f"
       },
       "dependencies": [
         "openssl"
@@ -2348,7 +2449,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0/cmake-3.26.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0/cmake-3.26.0.tar.gz",
+        "sha256": "4256613188857e95700621f7cdaaeb954f3546a9249e942bc2f9b3c26e381365"
       },
       "dependencies": [
         "openssl"
@@ -2370,7 +2472,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc6/cmake-3.26.0-rc6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc6/cmake-3.26.0-rc6.tar.gz",
+        "sha256": "4911d5f4f62671f79532a9fdbc0d6c9bfc9621fbd38c051abf3aa5d5edb36a2e"
       },
       "dependencies": [
         "openssl"
@@ -2392,7 +2495,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc5/cmake-3.26.0-rc5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc5/cmake-3.26.0-rc5.tar.gz",
+        "sha256": "738ef8ef51f50c792882d34a9691cdc88f3f512e580aa4a62bddb7e998278024"
       },
       "dependencies": [
         "openssl"
@@ -2414,7 +2518,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc4/cmake-3.26.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc4/cmake-3.26.0-rc4.tar.gz",
+        "sha256": "67f49900002ebd0d26240a0a5f59880eb51fe56ae69c0caea427010542a2220b"
       },
       "dependencies": [
         "openssl"
@@ -2436,7 +2541,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc3/cmake-3.26.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc3/cmake-3.26.0-rc3.tar.gz",
+        "sha256": "4253f4d76b1f24b7ca7b6d790ea830bc6d86a431cebd36813f8ae2174564091d"
       },
       "dependencies": [
         "openssl"
@@ -2458,7 +2564,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc2/cmake-3.26.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc2/cmake-3.26.0-rc2.tar.gz",
+        "sha256": "e81282254eb7779754da9c9a0b13f38412ad89c092b56b1faf2a26de6b9acd2b"
       },
       "dependencies": [
         "openssl"
@@ -2480,7 +2587,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc1/cmake-3.26.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.26.0-rc1/cmake-3.26.0-rc1.tar.gz",
+        "sha256": "c45b61868beb5e7db074099f02ef58fbcee5d0c7223a694d4c7bd2245f456ae9"
       },
       "dependencies": [
         "openssl"
@@ -2502,7 +2610,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.3/cmake-3.25.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.3/cmake-3.25.3.tar.gz",
+        "sha256": "cc995701d590ca6debc4245e9989939099ca52827dd46b5d3592f093afe1901c"
       },
       "dependencies": [
         "openssl"
@@ -2524,7 +2633,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.2/cmake-3.25.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.2/cmake-3.25.2.tar.gz",
+        "sha256": "c026f22cb931dd532f648f087d587f07a1843c6e66a3dfca4fb0ea21944ed33c"
       },
       "dependencies": [
         "openssl"
@@ -2546,7 +2656,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.1/cmake-3.25.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.1/cmake-3.25.1.tar.gz",
+        "sha256": "1c511d09516af493694ed9baf13c55947a36389674d657a2d5e0ccedc6b291d8"
       },
       "dependencies": [
         "openssl"
@@ -2568,7 +2679,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0/cmake-3.25.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0/cmake-3.25.0.tar.gz",
+        "sha256": "306463f541555da0942e6f5a0736560f70c487178b9d94a5ae7f34d0538cdd48"
       },
       "dependencies": [
         "openssl"
@@ -2590,7 +2702,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0-rc4/cmake-3.25.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0-rc4/cmake-3.25.0-rc4.tar.gz",
+        "sha256": "fc11d1f7bbf6c83df53a7908d99ca9c33e7fb4499584e51421339b75bb2ca088"
       },
       "dependencies": [
         "openssl"
@@ -2612,7 +2725,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0-rc3/cmake-3.25.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0-rc3/cmake-3.25.0-rc3.tar.gz",
+        "sha256": "780397ce9e721df560312dc03e78c00ce012e8c4f038730d9dce8f926e8732dc"
       },
       "dependencies": [
         "openssl"
@@ -2634,7 +2748,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0-rc2/cmake-3.25.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0-rc2/cmake-3.25.0-rc2.tar.gz",
+        "sha256": "042cdf2c38ef3b3bf3f5578748d7449d671890ee364861daf8fa1039f11a9bb0"
       },
       "dependencies": [
         "openssl"
@@ -2656,7 +2771,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0-rc1/cmake-3.25.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.25.0-rc1/cmake-3.25.0-rc1.tar.gz",
+        "sha256": "9e1f6e3d3b951f2ff1508707c60bb349e202c92f0cb28106e2b0f4e5182b0561"
       },
       "dependencies": [
         "openssl"
@@ -2678,7 +2794,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.4/cmake-3.24.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.4/cmake-3.24.4.tar.gz",
+        "sha256": "32c9e499510eff7070d3f0adfbabe0afea2058608c5fa93e231beb49fbfa2296"
       },
       "dependencies": [
         "openssl"
@@ -2700,7 +2817,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.3/cmake-3.24.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.3/cmake-3.24.3.tar.gz",
+        "sha256": "b53aa10fa82bff84ccdb59065927b72d3bee49f4d86261249fc0984b3b367291"
       },
       "dependencies": [
         "openssl"
@@ -2722,7 +2840,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.2/cmake-3.24.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.2/cmake-3.24.2.tar.gz",
+        "sha256": "0d9020f06f3ddf17fb537dc228e1a56c927ee506b486f55fe2dc19f69bf0c8db"
       },
       "dependencies": [
         "openssl"
@@ -2744,7 +2863,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.1/cmake-3.24.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.1/cmake-3.24.1.tar.gz",
+        "sha256": "4931e277a4db1a805f13baa7013a7757a0cbfe5b7932882925c7061d9d1fa82b"
       },
       "dependencies": [
         "openssl"
@@ -2766,7 +2886,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0/cmake-3.24.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0/cmake-3.24.0.tar.gz",
+        "sha256": "c2b61f7cdecb1576cad25f918a8f42b8685d88a832fd4b62b9e0fa32e915a658"
       },
       "dependencies": [
         "openssl"
@@ -2788,7 +2909,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc5/cmake-3.24.0-rc5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc5/cmake-3.24.0-rc5.tar.gz",
+        "sha256": "ed65560b92ddcf48cddfad104b2c3f91d83fe67d134f7500682c7bbea8ab44c5"
       },
       "dependencies": [
         "openssl"
@@ -2810,7 +2932,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc4/cmake-3.24.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc4/cmake-3.24.0-rc4.tar.gz",
+        "sha256": "e8515b6d5ac6e5ccbf08d558547ba6ea2e3a1415bd7dc169cc7b8acc572aa4ae"
       },
       "dependencies": [
         "openssl"
@@ -2832,7 +2955,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc3/cmake-3.24.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc3/cmake-3.24.0-rc3.tar.gz",
+        "sha256": "1a0e6109f9e67140d75e594836f47a1a41066d6683a722f1bcc85f3ffee3ef7e"
       },
       "dependencies": [
         "openssl"
@@ -2854,7 +2978,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc2/cmake-3.24.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc2/cmake-3.24.0-rc2.tar.gz",
+        "sha256": "8e29c3b1f5d925d765eaae82f6aa00fc2e2a6a74714f44fd0e134094fd820158"
       },
       "dependencies": [
         "openssl"
@@ -2876,7 +3001,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc1/cmake-3.24.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.24.0-rc1/cmake-3.24.0-rc1.tar.gz",
+        "sha256": "fc301e4e9ca41a03db6af1c14e59b00b499f99c6d17d13e5cc96a4092dd8ffb6"
       },
       "dependencies": [
         "openssl"
@@ -2898,7 +3024,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.5/cmake-3.23.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.5/cmake-3.23.5.tar.gz",
+        "sha256": "f2944cde7a140b992ba5ccea2009a987a92413762250de22ebbace2319a0f47d"
       },
       "dependencies": [
         "openssl"
@@ -2920,7 +3047,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.4/cmake-3.23.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.4/cmake-3.23.4.tar.gz",
+        "sha256": "aa8b6c17a5adf04de06e42c06adc7e25b21e4fe8378f44f703a861e5f6ac59c7"
       },
       "dependencies": [
         "openssl"
@@ -2942,7 +3070,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.3/cmake-3.23.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.3/cmake-3.23.3.tar.gz",
+        "sha256": "06fefaf0ad94989724b56f733093c2623f6f84356e5beb955957f9ce3ee28809"
       },
       "dependencies": [
         "openssl"
@@ -2964,7 +3093,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.2/cmake-3.23.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.2/cmake-3.23.2.tar.gz",
+        "sha256": "f316b40053466f9a416adf981efda41b160ca859e97f6a484b447ea299ff26aa"
       },
       "dependencies": [
         "openssl"
@@ -2986,7 +3116,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.1/cmake-3.23.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.1/cmake-3.23.1.tar.gz",
+        "sha256": "33fd10a8ec687a4d0d5b42473f10459bb92b3ae7def2b745dc10b192760869f3"
       },
       "dependencies": [
         "openssl"
@@ -3008,7 +3139,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0/cmake-3.23.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0/cmake-3.23.0.tar.gz",
+        "sha256": "5ab0a12f702f44013be7e19534cd9094d65cc9fe7b2cd0f8c9e5318e0fe4ac82"
       },
       "dependencies": [
         "openssl"
@@ -3030,7 +3162,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc5/cmake-3.23.0-rc5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc5/cmake-3.23.0-rc5.tar.gz",
+        "sha256": "9a787abc4f4e43850c330d0860db7f268a2f5ec8ed1e65eb2d08d928f44ccb0e"
       },
       "dependencies": [
         "openssl"
@@ -3052,7 +3185,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc4/cmake-3.23.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc4/cmake-3.23.0-rc4.tar.gz",
+        "sha256": "1d2a2e472e09c425a07d8cb59bc4d030c5d8d71c88b885a62a975877b07fe15f"
       },
       "dependencies": [
         "openssl"
@@ -3074,7 +3208,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc3/cmake-3.23.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc3/cmake-3.23.0-rc3.tar.gz",
+        "sha256": "59c7ad4a511cbbfa45b8e7ba3d4a142b12c3c1681e4f0175a3b7cd8353f6d475"
       },
       "dependencies": [
         "openssl"
@@ -3096,7 +3231,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc2/cmake-3.23.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc2/cmake-3.23.0-rc2.tar.gz",
+        "sha256": "21933b949aa028184aadf818e28eb7ec3b5e35ddcfd20e34719015438e1a73c7"
       },
       "dependencies": [
         "openssl"
@@ -3118,7 +3254,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc1/cmake-3.23.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.23.0-rc1/cmake-3.23.0-rc1.tar.gz",
+        "sha256": "49ce8923bd356d014db43112ced27113e08d4f36276beb2c7c12fb55bfce2bbb"
       },
       "dependencies": [
         "openssl"
@@ -3140,7 +3277,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.6/cmake-3.22.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.6/cmake-3.22.6.tar.gz",
+        "sha256": "73933163670ea4ea95c231549007b0c7243282293506a2cf4443714826ad5ec3"
       },
       "dependencies": [
         "openssl"
@@ -3162,7 +3300,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.5/cmake-3.22.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.5/cmake-3.22.5.tar.gz",
+        "sha256": "d3987c3f7759fa0a401c5fcd5076be44a19613bfaa8baee1b5d1835750dc5375"
       },
       "dependencies": [
         "openssl"
@@ -3184,7 +3323,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.4/cmake-3.22.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.4/cmake-3.22.4.tar.gz",
+        "sha256": "5c55d0b0bc4c191549e3502b8f99a4fe892077611df22b4178cc020626e22a47"
       },
       "dependencies": [
         "openssl"
@@ -3206,7 +3346,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.3/cmake-3.22.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.3/cmake-3.22.3.tar.gz",
+        "sha256": "9f8469166f94553b6978a16ee29227ec49a2eb5ceb608275dec40d8ae0d1b5a0"
       },
       "dependencies": [
         "openssl"
@@ -3228,7 +3369,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.2/cmake-3.22.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.2/cmake-3.22.2.tar.gz",
+        "sha256": "3c1c478b9650b107d452c5bd545c72e2fad4e37c09b89a1984b9a2f46df6aced"
       },
       "dependencies": [
         "openssl"
@@ -3250,7 +3392,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.1/cmake-3.22.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.1/cmake-3.22.1.tar.gz",
+        "sha256": "0e998229549d7b3f368703d20e248e7ee1f853910d42704aa87918c213ea82c0"
       },
       "dependencies": [
         "openssl"
@@ -3272,7 +3415,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.0/cmake-3.22.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.0/cmake-3.22.0.tar.gz",
+        "sha256": "998c7ba34778d2dfdb3df8a695469e24b11e2bfa21fbe41b361a3f45e1c9345e"
       },
       "dependencies": [
         "openssl"
@@ -3294,7 +3438,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.0-rc3/cmake-3.22.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.0-rc3/cmake-3.22.0-rc3.tar.gz",
+        "sha256": "478ba620aaffc5cd5d9ca35b26cd2708964ee74978d61679d603ebe12c77e1d3"
       },
       "dependencies": [
         "openssl"
@@ -3316,7 +3461,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.0-rc2/cmake-3.22.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.0-rc2/cmake-3.22.0-rc2.tar.gz",
+        "sha256": "5f6f82b1921c00d53d3a97e91df35e9148d594caa6fd880f95ff3e0f46eb40b0"
       },
       "dependencies": [
         "openssl"
@@ -3338,7 +3484,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.0-rc1/cmake-3.22.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.22.0-rc1/cmake-3.22.0-rc1.tar.gz",
+        "sha256": "89ac7e8489da75ff4a1dba09e0b31c5a247932e879a25953043111c953fff7a6"
       },
       "dependencies": [
         "openssl"
@@ -3360,7 +3507,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.7/cmake-3.21.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.7/cmake-3.21.7.tar.gz",
+        "sha256": "3523c4a5afc61ac3d7c92835301cdf092129c9b672a6ee17e68c92e928c1375a"
       },
       "dependencies": [
         "openssl"
@@ -3382,7 +3530,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.6/cmake-3.21.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.6/cmake-3.21.6.tar.gz",
+        "sha256": "b7c3ac35ca7ed3cce8c192c9c873e6061aaecc8b2bc564290e629b10bff59f3c"
       },
       "dependencies": [
         "openssl"
@@ -3404,7 +3553,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.5/cmake-3.21.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.5/cmake-3.21.5.tar.gz",
+        "sha256": "c73587b5ab827d56c09f0a1e256b12743ff200495e31fc9686f2b9dc8a28897f"
       },
       "dependencies": [
         "openssl"
@@ -3426,7 +3576,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.4/cmake-3.21.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.4/cmake-3.21.4.tar.gz",
+        "sha256": "d9570a95c215f4c9886dd0f0564ca4ef8d18c30750f157238ea12669c2985978"
       },
       "dependencies": [
         "openssl"
@@ -3448,7 +3599,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.3/cmake-3.21.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.3/cmake-3.21.3.tar.gz",
+        "sha256": "d14d06df4265134ee42c4d50f5a60cb8b471b7b6a47da8e5d914d49dd783794f"
       },
       "dependencies": [
         "openssl"
@@ -3470,7 +3622,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.2/cmake-3.21.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.2/cmake-3.21.2.tar.gz",
+        "sha256": "94275e0b61c84bb42710f5320a23c6dcb2c6ee032ae7d2a616f53f68b3d21659"
       },
       "dependencies": [
         "openssl"
@@ -3492,7 +3645,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.1/cmake-3.21.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.1/cmake-3.21.1.tar.gz",
+        "sha256": "fac3915171d4dff25913975d712f76e69aef44bf738ba7b976793a458b4cfed4"
       },
       "dependencies": [
         "openssl"
@@ -3514,7 +3668,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.0/cmake-3.21.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.0/cmake-3.21.0.tar.gz",
+        "sha256": "4a42d56449a51f4d3809ab4d3b61fd4a96a469e56266e896ce1009b5768bd2ab"
       },
       "dependencies": [
         "openssl"
@@ -3536,7 +3691,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.0-rc3/cmake-3.21.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.0-rc3/cmake-3.21.0-rc3.tar.gz",
+        "sha256": "c9f1a8895c911165be50cba9646c420c7d27e4bfe3b8d8b30b34133fe70759c1"
       },
       "dependencies": [
         "openssl"
@@ -3558,7 +3714,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.0-rc2/cmake-3.21.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.0-rc2/cmake-3.21.0-rc2.tar.gz",
+        "sha256": "b15ad11bf3b468e51cad24a3230c595d2cf06f359c0d07b69b90bf8b36801601"
       },
       "dependencies": [
         "openssl"
@@ -3580,7 +3737,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.0-rc1/cmake-3.21.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.21.0-rc1/cmake-3.21.0-rc1.tar.gz",
+        "sha256": "4f2ac15bbcd679ff3d4e5fd22cf653e89629203c630b90ca7613fb42ba22f0b1"
       },
       "dependencies": [
         "openssl"
@@ -3602,7 +3760,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.6/cmake-3.20.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.6/cmake-3.20.6.tar.gz",
+        "sha256": "a0bd485e1a38dd13c0baec89d5f4adbf61c7fd32fddb38eabc69a75bc0b65d72"
       },
       "dependencies": [
         "openssl"
@@ -3624,7 +3783,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.5/cmake-3.20.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.5/cmake-3.20.5.tar.gz",
+        "sha256": "12c8040ef5c6f1bc5b8868cede16bb7926c18980f59779e299ab52cbc6f15bb0"
       },
       "dependencies": [
         "openssl"
@@ -3646,7 +3806,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.4/cmake-3.20.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.4/cmake-3.20.4.tar.gz",
+        "sha256": "87a4060298f2c6bb09d479de1400bc78195a5b55a65622a7dceeb3d1090a1b16"
       },
       "dependencies": [
         "openssl"
@@ -3668,7 +3829,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.3/cmake-3.20.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.3/cmake-3.20.3.tar.gz",
+        "sha256": "4d008ac3461e271fcfac26a05936f77fc7ab64402156fb371d41284851a651b8"
       },
       "dependencies": [
         "openssl"
@@ -3690,7 +3852,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.2/cmake-3.20.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.2/cmake-3.20.2.tar.gz",
+        "sha256": "aecf6ecb975179eb3bb6a4a50cae192d41e92b9372b02300f9e8f1d5f559544e"
       },
       "dependencies": [
         "openssl"
@@ -3712,7 +3875,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.1/cmake-3.20.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.1/cmake-3.20.1.tar.gz",
+        "sha256": "3f1808b9b00281df06c91dd7a021d7f52f724101000da7985a401678dfe035b0"
       },
       "dependencies": [
         "openssl"
@@ -3734,7 +3898,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0/cmake-3.20.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0/cmake-3.20.0.tar.gz",
+        "sha256": "9c06b2ddf7c337e31d8201f6ebcd3bba86a9a033976a9aee207fe0c6971f4755"
       },
       "dependencies": [
         "openssl"
@@ -3756,7 +3921,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc5/cmake-3.20.0-rc5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc5/cmake-3.20.0-rc5.tar.gz",
+        "sha256": "9e5e36afe6e59275265fbe6e6715878c508e7ba6632b0b52a54999fa9d88a73e"
       },
       "dependencies": [
         "openssl"
@@ -3778,7 +3944,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc4/cmake-3.20.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc4/cmake-3.20.0-rc4.tar.gz",
+        "sha256": "34cda5a38a627e799658d8bb15982701ca5e542e112d88396d42596a03037c7c"
       },
       "dependencies": [
         "openssl"
@@ -3800,7 +3967,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc3/cmake-3.20.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc3/cmake-3.20.0-rc3.tar.gz",
+        "sha256": "65e9a38f5d61437c7a36368b066b4c5a218712882d7a79ccde22eaf38417054b"
       },
       "dependencies": [
         "openssl"
@@ -3822,7 +3990,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc2/cmake-3.20.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc2/cmake-3.20.0-rc2.tar.gz",
+        "sha256": "b38777df03f9aaa44a89f2a57c10d8a0e4cc575dba6e1218293bcc3a8c65f895"
       },
       "dependencies": [
         "openssl"
@@ -3844,7 +4013,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc1/cmake-3.20.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.20.0-rc1/cmake-3.20.0-rc1.tar.gz",
+        "sha256": "8150b6092a73117d909f01deff877a0effe09aa6a8ee1b21a8a6357654c85a5a"
       },
       "dependencies": [
         "openssl"
@@ -3866,7 +4036,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.8/cmake-3.19.8.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.8/cmake-3.19.8.tar.gz",
+        "sha256": "09b4fa4837aae55c75fb170f6a6e2b44818deba48335d1969deddfbb34e30369"
       },
       "dependencies": [
         "openssl"
@@ -3888,7 +4059,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.7/cmake-3.19.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.7/cmake-3.19.7.tar.gz",
+        "sha256": "58a15f0d56a0afccc3cc5371234fce73fcc6c8f9dbd775d898e510b83175588e"
       },
       "dependencies": [
         "openssl"
@@ -3910,7 +4082,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.6/cmake-3.19.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.6/cmake-3.19.6.tar.gz",
+        "sha256": "ec87ab67c45f47c4285f204280c5cde48e1c920cfcfed1555b27fb3b1a1d20ba"
       },
       "dependencies": [
         "openssl"
@@ -3932,7 +4105,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.5/cmake-3.19.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.5/cmake-3.19.5.tar.gz",
+        "sha256": "c432296eb5dec6d71eae15d140f6297d63df44e9ffe3e453628d1dc8fc4201ce"
       },
       "dependencies": [
         "openssl"
@@ -3954,7 +4128,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.4/cmake-3.19.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.4/cmake-3.19.4.tar.gz",
+        "sha256": "7d0232b9f1c57e8de81f38071ef8203e6820fe7eec8ae46a1df125d88dbcc2e1"
       },
       "dependencies": [
         "openssl"
@@ -3976,7 +4151,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.3/cmake-3.19.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.3/cmake-3.19.3.tar.gz",
+        "sha256": "3faca7c131494a1e34d66e9f8972ff5369e48d419ea8ceaa3dc15b4c11367732"
       },
       "dependencies": [
         "openssl"
@@ -3998,7 +4174,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.2/cmake-3.19.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.2/cmake-3.19.2.tar.gz",
+        "sha256": "e3e0fd3b23b7fb13e1a856581078e0776ffa2df4e9d3164039c36d3315e0c7f0"
       },
       "dependencies": [
         "openssl"
@@ -4020,7 +4197,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.1/cmake-3.19.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.1/cmake-3.19.1.tar.gz",
+        "sha256": "1d266ea3a76ef650cdcf16c782a317cb4a7aa461617ee941e389cb48738a3aba"
       },
       "dependencies": [
         "openssl"
@@ -4042,7 +4220,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.0/cmake-3.19.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.0/cmake-3.19.0.tar.gz",
+        "sha256": "fdda688155aa7e72b7c63ef6f559fca4b6c07382ea6dca0beb5f45aececaf493"
       },
       "dependencies": [
         "openssl"
@@ -4064,7 +4243,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.0-rc3/cmake-3.19.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.0-rc3/cmake-3.19.0-rc3.tar.gz",
+        "sha256": "ac4ab078081b4e1877e4e9337e4456cad06344bb3cb450ba4cc97c8da18d5bce"
       },
       "dependencies": [
         "openssl"
@@ -4086,7 +4266,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.0-rc2/cmake-3.19.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.0-rc2/cmake-3.19.0-rc2.tar.gz",
+        "sha256": "afd907496dee8089aea80c1ac196ad4f973cb416994d3e80d10340b14d167a75"
       },
       "dependencies": [
         "openssl"
@@ -4108,7 +4289,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.0-rc1/cmake-3.19.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.19.0-rc1/cmake-3.19.0-rc1.tar.gz",
+        "sha256": "1a471c824fcf8b465e0829d4c9306c5b0b72b1f4d6d8c302dede1a854d6c4313"
       },
       "dependencies": [
         "openssl"
@@ -4130,7 +4312,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.6/cmake-3.18.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.6/cmake-3.18.6.tar.gz",
+        "sha256": "124f571ab70332da97a173cb794dfa09a5b20ccbb80a08e56570a500f47b6600"
       },
       "dependencies": [
         "openssl"
@@ -4152,7 +4335,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.5/cmake-3.18.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.5/cmake-3.18.5.tar.gz",
+        "sha256": "080bf24b0f73f4bf3ec368d2be1aa59369b9bb1cd693deeb6f18fe553ca74ab4"
       },
       "dependencies": [
         "openssl"
@@ -4174,7 +4358,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.4/cmake-3.18.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.4/cmake-3.18.4.tar.gz",
+        "sha256": "597c61358e6a92ecbfad42a9b5321ddd801fc7e7eca08441307c9138382d4f77"
       },
       "dependencies": [
         "openssl"
@@ -4196,7 +4381,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.3/cmake-3.18.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.3/cmake-3.18.3.tar.gz",
+        "sha256": "2c89f4e30af4914fd6fb5d00f863629812ada848eee4e2d29ec7e456d7fa32e5"
       },
       "dependencies": [
         "openssl"
@@ -4218,7 +4404,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.2/cmake-3.18.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.2/cmake-3.18.2.tar.gz",
+        "sha256": "5d4e40fc775d3d828c72e5c45906b4d9b59003c9433ff1b36a1cb552bbd51d7e"
       },
       "dependencies": [
         "openssl"
@@ -4240,7 +4427,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.1/cmake-3.18.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.1/cmake-3.18.1.tar.gz",
+        "sha256": "c0e3338bd37e67155b9d1e9526fec326b5c541f74857771b7ffed0c46ad62508"
       },
       "dependencies": [
         "openssl"
@@ -4262,7 +4450,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0/cmake-3.18.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0/cmake-3.18.0.tar.gz",
+        "sha256": "83b4ffcb9482a73961521d2bafe4a16df0168f03f56e6624c419c461e5317e29"
       },
       "dependencies": [
         "openssl"
@@ -4284,7 +4473,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0-rc4/cmake-3.18.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0-rc4/cmake-3.18.0-rc4.tar.gz",
+        "sha256": "4ba7618de4969345f9768a8d6b7fe0b01445a63ed8c5ee0ddfdca96e7b67951a"
       },
       "dependencies": [
         "openssl"
@@ -4306,7 +4496,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0-rc3/cmake-3.18.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0-rc3/cmake-3.18.0-rc3.tar.gz",
+        "sha256": "aaa877ed29204b8bb17d1182f39e2f91e3cbfc32f1f0909a63940a0120d9db2f"
       },
       "dependencies": [
         "openssl"
@@ -4328,7 +4519,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0-rc2/cmake-3.18.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0-rc2/cmake-3.18.0-rc2.tar.gz",
+        "sha256": "2c277d5f272ea19a653c9867f9e699a18778876aa9b55eb2eaecd2869f4ccb9a"
       },
       "dependencies": [
         "openssl"
@@ -4350,7 +4542,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0-rc1/cmake-3.18.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.18.0-rc1/cmake-3.18.0-rc1.tar.gz",
+        "sha256": "c4e3ae55af09e1384cc2aebf500355cfdbe1dc1e3c05050a81e8c4057a9bd7f3"
       },
       "dependencies": [
         "openssl"
@@ -4372,7 +4565,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.5/cmake-3.17.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.5/cmake-3.17.5.tar.gz",
+        "sha256": "8c3083d98fd93c1228d5e4e40dbff2dd88f4f7b73b9fa24a2938627b8bc28f1a"
       },
       "dependencies": [
         "openssl"
@@ -4394,7 +4588,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.4/cmake-3.17.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.4/cmake-3.17.4.tar.gz",
+        "sha256": "86985d73d0a63ec99c236aab5287316e252164f33d7c4cb160954a980c71f36f"
       },
       "dependencies": [
         "openssl"
@@ -4416,7 +4611,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.3/cmake-3.17.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.3/cmake-3.17.3.tar.gz",
+        "sha256": "0bd60d512275dc9f6ef2a2865426a184642ceb3761794e6b65bff233b91d8c40"
       },
       "dependencies": [
         "openssl"
@@ -4438,7 +4634,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.2/cmake-3.17.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.2/cmake-3.17.2.tar.gz",
+        "sha256": "fc77324c4f820a09052a7785549b8035ff8d3461ded5bbd80d252ae7d1cd3aa5"
       },
       "dependencies": [
         "openssl"
@@ -4460,7 +4657,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.1/cmake-3.17.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.1/cmake-3.17.1.tar.gz",
+        "sha256": "3aa9114485da39cbd9665a0bfe986894a282d5f0882b1dea960a739496620727"
       },
       "dependencies": [
         "openssl"
@@ -4482,7 +4680,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.0/cmake-3.17.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.0/cmake-3.17.0.tar.gz",
+        "sha256": "b74c05b55115eacc4fa2b77a814981dbda05cdc95a53e279fe16b7b272f00847"
       },
       "dependencies": [
         "openssl"
@@ -4504,7 +4703,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.0-rc3/cmake-3.17.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.0-rc3/cmake-3.17.0-rc3.tar.gz",
+        "sha256": "8e772e1b76e18824a2060586ad13e231f1806f9d1ee904c134d275dd12bb3971"
       },
       "dependencies": [
         "openssl"
@@ -4526,7 +4726,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.0-rc2/cmake-3.17.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.0-rc2/cmake-3.17.0-rc2.tar.gz",
+        "sha256": "855545267dbf2cbce78f9f71776657411bf7a8c387f0ba46da10855d51c48f36"
       },
       "dependencies": [
         "openssl"
@@ -4548,7 +4749,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.0-rc1/cmake-3.17.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.17.0-rc1/cmake-3.17.0-rc1.tar.gz",
+        "sha256": "09c2fa12441162cfb4349cb0451a506063955d27ac36fc47fb6345cd32215aed"
       },
       "dependencies": [
         "openssl"
@@ -4570,7 +4772,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.9/cmake-3.16.9.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.9/cmake-3.16.9.tar.gz",
+        "sha256": "1708361827a5a0de37d55f5c9698004c035abb1de6120a376d5d59a81630191f"
       },
       "dependencies": [
         "openssl"
@@ -4592,7 +4795,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.8/cmake-3.16.8.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.8/cmake-3.16.8.tar.gz",
+        "sha256": "177434021132686cb901fea7db9fa2345efe48d566b998961594d5cc346ac588"
       },
       "dependencies": [
         "openssl"
@@ -4614,7 +4818,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.7/cmake-3.16.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.7/cmake-3.16.7.tar.gz",
+        "sha256": "5f49c95a2933b1800f14840f3a389f4cef0b19093985a35053b43f38ec21358f"
       },
       "dependencies": [
         "openssl"
@@ -4636,7 +4841,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.6/cmake-3.16.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.6/cmake-3.16.6.tar.gz",
+        "sha256": "6f6ff1a197851b0fa8412ff5de602e6717a4eb9509b2c385b08589c4e7a16b62"
       },
       "dependencies": [
         "openssl"
@@ -4658,7 +4864,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5.tar.gz",
+        "sha256": "5f760b50b8ecc9c0c37135fae5fbf00a2fef617059aa9d61c1bb91653e5a8bfc"
       },
       "dependencies": [
         "openssl"
@@ -4680,7 +4887,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.4/cmake-3.16.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.4/cmake-3.16.4.tar.gz",
+        "sha256": "9bcc8c114d9da603af9512083ed7d4a39911d16105466beba165ba8fe939ac2c"
       },
       "dependencies": [
         "openssl"
@@ -4702,7 +4910,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.3/cmake-3.16.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.3/cmake-3.16.3.tar.gz",
+        "sha256": "e54f16df9b53dac30fd626415833a6e75b0e47915393843da1825b096ee60668"
       },
       "dependencies": [
         "openssl"
@@ -4724,7 +4933,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.2/cmake-3.16.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.2/cmake-3.16.2.tar.gz",
+        "sha256": "8c09786ec60ca2be354c29829072c38113de9184f29928eb9da8446a5f2ce6a9"
       },
       "dependencies": [
         "openssl"
@@ -4746,7 +4956,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.1/cmake-3.16.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.1/cmake-3.16.1.tar.gz",
+        "sha256": "a275b3168fa8626eca4465da7bb159ff07c8c6cb0fb7179be59e12cbdfa725fd"
       },
       "dependencies": [
         "openssl"
@@ -4768,7 +4979,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0/cmake-3.16.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0/cmake-3.16.0.tar.gz",
+        "sha256": "6da56556c63cab6e9a3e1656e8763ed4a841ac9859fefb63cbe79472e67e8c5f"
       },
       "dependencies": [
         "openssl"
@@ -4790,7 +5002,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0-rc4/cmake-3.16.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0-rc4/cmake-3.16.0-rc4.tar.gz",
+        "sha256": "9c1870fd1b360a15578f6371f4a695c97a2c47257335411f6ed9b9f9552ff268"
       },
       "dependencies": [
         "openssl"
@@ -4812,7 +5025,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0-rc3/cmake-3.16.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0-rc3/cmake-3.16.0-rc3.tar.gz",
+        "sha256": "95f3326fe7e810463be1cab93674a69b1f5ff410397cbbcbab7223ddd675c482"
       },
       "dependencies": [
         "openssl"
@@ -4834,7 +5048,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0-rc2/cmake-3.16.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0-rc2/cmake-3.16.0-rc2.tar.gz",
+        "sha256": "89aceae5a3eec69a38972bab433acff24dbe865cff33961ae0de3c44a858f162"
       },
       "dependencies": [
         "openssl"
@@ -4856,7 +5071,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0-rc1/cmake-3.16.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.16.0-rc1/cmake-3.16.0-rc1.tar.gz",
+        "sha256": "c7acba3398cb679ce739bab06cd527ac2eb5acd9d9d6323d3b6bfdd7fb4d17ae"
       },
       "dependencies": [
         "openssl"
@@ -4878,7 +5094,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.7/cmake-3.15.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.7/cmake-3.15.7.tar.gz",
+        "sha256": "71999d8a14c9b51708847371250a61533439a7331eb7702ac105cfb3cb1be54b"
       },
       "dependencies": [
         "openssl"
@@ -4900,7 +5117,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.6/cmake-3.15.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.6/cmake-3.15.6.tar.gz",
+        "sha256": "3fa17992ac97d3fc856ffba5d3b10578744ea5b4736818f01e6067f0253b2db5"
       },
       "dependencies": [
         "openssl"
@@ -4922,7 +5140,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.5/cmake-3.15.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.5/cmake-3.15.5.tar.gz",
+        "sha256": "fbdd7cef15c0ced06bb13024bfda0ecc0dedbcaaaa6b8a5d368c75255243beb4"
       },
       "dependencies": [
         "openssl"
@@ -4944,7 +5163,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.4/cmake-3.15.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.4/cmake-3.15.4.tar.gz",
+        "sha256": "8a211589ea21374e49b25fc1fc170e2d5c7462b795f1b29c84dd0e984301ed7a"
       },
       "dependencies": [
         "openssl"
@@ -4966,7 +5186,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.3/cmake-3.15.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.3/cmake-3.15.3.tar.gz",
+        "sha256": "13958243a01365b05652fa01b21d40fa834f70a9e30efa69c02604e64f58b8f5"
       },
       "dependencies": [
         "openssl"
@@ -4988,7 +5209,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.2/cmake-3.15.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.2/cmake-3.15.2.tar.gz",
+        "sha256": "539088cb29a68e6d6a8fba5c00951e5e5b1a92c68fa38a83e1ed2f355933f768"
       },
       "dependencies": [
         "openssl"
@@ -5010,7 +5232,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.1/cmake-3.15.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.1/cmake-3.15.1.tar.gz",
+        "sha256": "18dec548d8f8b04d53c60f9cedcebaa6762f8425339d1e2c889c383d3ccdd7f7"
       },
       "dependencies": [
         "openssl"
@@ -5032,7 +5255,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0/cmake-3.15.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0/cmake-3.15.0.tar.gz",
+        "sha256": "0678d74a45832cacaea053d85a5685f3ed8352475e6ddf9fcb742ffca00199b5"
       },
       "dependencies": [
         "openssl"
@@ -5054,7 +5278,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0-rc4/cmake-3.15.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0-rc4/cmake-3.15.0-rc4.tar.gz",
+        "sha256": "f9f56230876e1bca58dd485d1724461cbd8cafdaa484ead31ba70e789ce327f4"
       },
       "dependencies": [
         "openssl"
@@ -5076,7 +5301,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0-rc3/cmake-3.15.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0-rc3/cmake-3.15.0-rc3.tar.gz",
+        "sha256": "fdfd4b7527c85ad20f1128496ce9c012375982ad74793d0e72b837e9d02b9b72"
       },
       "dependencies": [
         "openssl"
@@ -5098,7 +5324,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0-rc2/cmake-3.15.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0-rc2/cmake-3.15.0-rc2.tar.gz",
+        "sha256": "91c22d494027e4926a2a5586420e19e46bb763faa9b02ff65ef4018ebe49dc61"
       },
       "dependencies": [
         "openssl"
@@ -5120,7 +5347,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0-rc1/cmake-3.15.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.15.0-rc1/cmake-3.15.0-rc1.tar.gz",
+        "sha256": "93f26a6fc81e42941f7f65ec485ee0f0db1527f1d0d573278dbddcacb796effb"
       },
       "dependencies": [
         "openssl"
@@ -5142,7 +5370,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.7/cmake-3.14.7.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.7/cmake-3.14.7.tar.gz",
+        "sha256": "9221993e0af3e6d10124d840ff24f5b2f3b884416fca04d3312cb0388dec1385"
       },
       "dependencies": [
         "openssl"
@@ -5164,7 +5393,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.6/cmake-3.14.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.6/cmake-3.14.6.tar.gz",
+        "sha256": "4e8ea11cabe459308671b476469eace1622e770317a15951d7b55a82ccaaccb9"
       },
       "dependencies": [
         "openssl"
@@ -5186,7 +5416,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.5/cmake-3.14.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.5/cmake-3.14.5.tar.gz",
+        "sha256": "505ae49ebe3c63c595fa5f814975d8b72848447ee13b6613b0f8b96ebda18c06"
       },
       "dependencies": [
         "openssl"
@@ -5208,7 +5439,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.4/cmake-3.14.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.4/cmake-3.14.4.tar.gz",
+        "sha256": "00b4dc9b0066079d10f16eed32ec592963a44e7967371d2f5077fd1670ff36d9"
       },
       "dependencies": [
         "openssl"
@@ -5230,7 +5462,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.3/cmake-3.14.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.3/cmake-3.14.3.tar.gz",
+        "sha256": "215d0b64e81307182b29b63e562edf30b3875b834efdad09b3fcb5a7d2f4b632"
       },
       "dependencies": [
         "openssl"
@@ -5252,7 +5485,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.2/cmake-3.14.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.2/cmake-3.14.2.tar.gz",
+        "sha256": "a3cbf562b99270c0ff192f692139e98c605f292bfdbc04d70da0309a5358e71e"
       },
       "dependencies": [
         "openssl"
@@ -5274,7 +5508,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.1/cmake-3.14.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.1/cmake-3.14.1.tar.gz",
+        "sha256": "7321be640406338fc12590609c42b0fae7ea12980855c1be363d25dcd76bb25f"
       },
       "dependencies": [
         "openssl"
@@ -5296,7 +5531,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0/cmake-3.14.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0/cmake-3.14.0.tar.gz",
+        "sha256": "aa76ba67b3c2af1946701f847073f4652af5cbd9f141f221c97af99127e75502"
       },
       "dependencies": [
         "openssl"
@@ -5318,7 +5554,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0-rc4/cmake-3.14.0-rc4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0-rc4/cmake-3.14.0-rc4.tar.gz",
+        "sha256": "8ec90cfaef2b45f70ec04c87ba9f364f90470ee49a14a5af161fead620a81b05"
       },
       "dependencies": [
         "openssl"
@@ -5340,7 +5577,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0-rc3/cmake-3.14.0-rc3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0-rc3/cmake-3.14.0-rc3.tar.gz",
+        "sha256": "957e59d6726dd84030768f7c84079bc7aa0151e4fd0fcce05f746946176f1991"
       },
       "dependencies": [
         "openssl"
@@ -5362,7 +5600,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0-rc2/cmake-3.14.0-rc2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0-rc2/cmake-3.14.0-rc2.tar.gz",
+        "sha256": "2a1c6b5264a30e1c1ba697cc3492f849dcb35ec6d640620d07512907fbe49999"
       },
       "dependencies": [
         "openssl"
@@ -5384,7 +5623,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0-rc1/cmake-3.14.0-rc1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.14.0-rc1/cmake-3.14.0-rc1.tar.gz",
+        "sha256": "d386e757eeb32ea75600cf4cd6c12a6d228281a327c953d268f64bd897e08748"
       },
       "dependencies": [
         "openssl"
@@ -5406,7 +5646,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.5/cmake-3.13.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.5/cmake-3.13.5.tar.gz",
+        "sha256": "526db6a4b47772d1943b2f86de693e712f9dacf3d7c13b19197c9bef133766a5"
       },
       "dependencies": [
         "openssl"
@@ -5428,7 +5669,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.4/cmake-3.13.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.4/cmake-3.13.4.tar.gz",
+        "sha256": "fdd928fee35f472920071d1c7f1a6a2b72c9b25e04f7a37b409349aef3f20e9b"
       },
       "dependencies": [
         "openssl"
@@ -5450,7 +5692,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.3/cmake-3.13.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.3/cmake-3.13.3.tar.gz",
+        "sha256": "665f905036b1f731a2a16f83fb298b1fb9d0f98c382625d023097151ad016b25"
       },
       "dependencies": [
         "openssl"
@@ -5472,7 +5715,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.2/cmake-3.13.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.2/cmake-3.13.2.tar.gz",
+        "sha256": "c925e7d2c5ba511a69f43543ed7b4182a7d446c274c7480d0e42cd933076ae25"
       },
       "dependencies": [
         "openssl"
@@ -5494,7 +5738,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.1/cmake-3.13.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.1/cmake-3.13.1.tar.gz",
+        "sha256": "befe1ce6d672f2881350e94d4e3cc809697dd2c09e5b708b76c1dae74e1b2210"
       },
       "dependencies": [
         "openssl"
@@ -5516,7 +5761,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.0/cmake-3.13.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.13.0/cmake-3.13.0.tar.gz",
+        "sha256": "4058b2f1a53c026564e8936698d56c3b352d90df067b195cb749a97a3d273c90"
       },
       "dependencies": [
         "openssl"
@@ -5538,7 +5784,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.4/cmake-3.12.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.4/cmake-3.12.4.tar.gz",
+        "sha256": "5255584bfd043eb717562cff8942d472f1c0e4679c4941d84baadaa9b28e3194"
       },
       "dependencies": [
         "openssl"
@@ -5560,7 +5807,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.3/cmake-3.12.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.3/cmake-3.12.3.tar.gz",
+        "sha256": "acbf13af31a741794106b76e5d22448b004a66485fc99f6d7df4d22e99da164a"
       },
       "dependencies": [
         "openssl"
@@ -5582,7 +5830,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.2/cmake-3.12.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.2/cmake-3.12.2.tar.gz",
+        "sha256": "0f97485799e51a7070cc11494f3e02349b0fc3a24cc12b082e737bf67a0581a4"
       },
       "dependencies": [
         "openssl"
@@ -5604,7 +5853,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.1/cmake-3.12.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.1/cmake-3.12.1.tar.gz",
+        "sha256": "c53d5c2ce81d7a957ee83e3e635c8cda5dfe20c9d501a4828ee28e1615e57ab2"
       },
       "dependencies": [
         "openssl"
@@ -5626,7 +5876,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.0/cmake-3.12.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.12.0/cmake-3.12.0.tar.gz",
+        "sha256": "d0781a90f6cdb9049d104ac16a150f9350b693498b9dea8a0331e799db6b9d69"
       },
       "dependencies": [
         "openssl"
@@ -5648,7 +5899,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.4/cmake-3.11.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.4/cmake-3.11.4.tar.gz",
+        "sha256": "8f864e9f78917de3e1483e256270daabc4a321741592c5b36af028e72bff87f5"
       },
       "dependencies": [
         "openssl"
@@ -5670,7 +5922,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.3/cmake-3.11.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.3/cmake-3.11.3.tar.gz",
+        "sha256": "287135b6beb7ffc1ccd02707271080bbf14c21d80c067ae2c0040e5f3508c39a"
       },
       "dependencies": [
         "openssl"
@@ -5692,7 +5945,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.2/cmake-3.11.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.2/cmake-3.11.2.tar.gz",
+        "sha256": "5ebc22bbcf2b4c7a20c4190d42c084cf38680a85b1a7980a2f1d5b4a52bf5248"
       },
       "dependencies": [
         "openssl"
@@ -5714,7 +5968,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.1/cmake-3.11.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.1/cmake-3.11.1.tar.gz",
+        "sha256": "57bebc6ca4d1d42c6385249d148d9216087e0fda57a47dc5c858790a70217d0c"
       },
       "dependencies": [
         "openssl"
@@ -5736,7 +5991,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.0/cmake-3.11.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.11.0/cmake-3.11.0.tar.gz",
+        "sha256": "c313bee371d4d255be2b4e96fd59b11d58bc550a7c78c021444ae565709a656b"
       },
       "dependencies": [
         "openssl"
@@ -5758,7 +6014,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.10.3/cmake-3.10.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.10.3/cmake-3.10.3.tar.gz",
+        "sha256": "0c3a1dcf0be03e40cf4f341dda79c96ffb6c35ae35f2f911845b72dab3559cf8"
       },
       "dependencies": [
         "openssl"
@@ -5780,7 +6037,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.10.2/cmake-3.10.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.10.2/cmake-3.10.2.tar.gz",
+        "sha256": "80d0faad4ab56de07aa21a7fc692c88c4ce6156d42b0579c6962004a70a3218b"
       },
       "dependencies": [
         "openssl"
@@ -5802,7 +6060,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.10.1/cmake-3.10.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.10.1/cmake-3.10.1.tar.gz",
+        "sha256": "7be36ee24b0f5928251b644d29f5ff268330a916944ef4a75e23ba01e7573284"
       },
       "dependencies": [
         "openssl"
@@ -5824,7 +6083,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.10.0/cmake-3.10.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.10.0/cmake-3.10.0.tar.gz",
+        "sha256": "b3345c17609ea0f039960ef470aa099de9942135990930a57c14575aae884987"
       },
       "dependencies": [
         "openssl"
@@ -5846,7 +6106,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.6/cmake-3.9.6.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.6/cmake-3.9.6.tar.gz",
+        "sha256": "7410851a783a41b521214ad987bb534a7e4a65e059651a2514e6ebfc8f46b218"
       },
       "dependencies": [
         "openssl"
@@ -5868,7 +6129,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.5/cmake-3.9.5.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.5/cmake-3.9.5.tar.gz",
+        "sha256": "6220c1683b4e6bb8f38688fa3ffb17a7cf39f36317c2ddfdc3f12f09d086c166"
       },
       "dependencies": [
         "openssl"
@@ -5890,7 +6152,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.4/cmake-3.9.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.4/cmake-3.9.4.tar.gz",
+        "sha256": "b5d86f12ae0072db520fdbdad67405f799eb728b610ed66043c20a92b4906ca1"
       },
       "dependencies": [
         "openssl"
@@ -5912,7 +6175,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.3/cmake-3.9.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.3/cmake-3.9.3.tar.gz",
+        "sha256": "8eaf75e1e932159aae98ab5e7491499545554be62a08cbcbc7c75c84b999f28a"
       },
       "dependencies": [
         "openssl"
@@ -5934,7 +6198,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.2/cmake-3.9.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.2/cmake-3.9.2.tar.gz",
+        "sha256": "954a5801a456ee48e76f01107c9a4961677dd0f3e115275bbd18410dc22ba3c1"
       },
       "dependencies": [
         "openssl"
@@ -5956,7 +6221,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.1/cmake-3.9.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.1/cmake-3.9.1.tar.gz",
+        "sha256": "d768ee83d217f91bb597b3ca2ac663da7a8603c97e1f1a5184bc01e0ad2b12bb"
       },
       "dependencies": [
         "openssl"
@@ -5978,7 +6244,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.0/cmake-3.9.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.9.0/cmake-3.9.0.tar.gz",
+        "sha256": "167701525183dbb722b9ffe69fb525aa2b81798cf12f5ce1c020c93394dfae0f"
       },
       "dependencies": [
         "openssl"
@@ -6000,7 +6267,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.8.2/cmake-3.8.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.8.2/cmake-3.8.2.tar.gz",
+        "sha256": "da3072794eb4c09f2d782fcee043847b99bb4cf8d4573978d9b2024214d6e92d"
       },
       "dependencies": [
         "openssl"
@@ -6022,7 +6290,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.8.1/cmake-3.8.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.8.1/cmake-3.8.1.tar.gz",
+        "sha256": "ce5d9161396e06501b00e52933783150a87c33080d4bdcef461b5b7fd24ac228"
       },
       "dependencies": [
         "openssl"
@@ -6044,7 +6313,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.8.0/cmake-3.8.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.8.0/cmake-3.8.0.tar.gz",
+        "sha256": "cab99162e648257343a20f61bcd0b287f5e88e36fcb2f1d77959da60b7f35969"
       },
       "dependencies": [
         "openssl"
@@ -6066,7 +6336,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.7.2/cmake-3.7.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.7.2/cmake-3.7.2.tar.gz",
+        "sha256": "dc1246c4e6d168ea4d6e042cfba577c1acd65feea27e56f5ff37df920c30cae0"
       },
       "dependencies": [
         "openssl"
@@ -6088,7 +6359,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.7.1/cmake-3.7.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.7.1/cmake-3.7.1.tar.gz",
+        "sha256": "449a5bce64dbd4d5b9517ebd1a1248ed197add6ad27934478976fd5f1f9330e1"
       },
       "dependencies": [
         "openssl"
@@ -6110,7 +6382,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.7.0/cmake-3.7.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.7.0/cmake-3.7.0.tar.gz",
+        "sha256": "ed63e05c41aeb6c036e503114ab15847f29c312f9f21f5f1a7060a4b4ec2fb31"
       },
       "dependencies": [
         "openssl"
@@ -6132,7 +6405,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.6.3/cmake-3.6.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.6.3/cmake-3.6.3.tar.gz",
+        "sha256": "7d73ee4fae572eb2d7cd3feb48971aea903bb30a20ea5ae8b4da826d8ccad5fe"
       },
       "dependencies": [
         "openssl"
@@ -6154,7 +6428,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.6.2/cmake-3.6.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.6.2/cmake-3.6.2.tar.gz",
+        "sha256": "189ae32a6ac398bb2f523ae77f70d463a6549926cde1544cd9cc7c6609f8b346"
       },
       "dependencies": [
         "openssl"
@@ -6176,7 +6451,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.6.1/cmake-3.6.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.6.1/cmake-3.6.1.tar.gz",
+        "sha256": "28ee98ec40427d41a45673847db7a905b59ce9243bb866eaf59dce0f58aaef11"
       },
       "dependencies": [
         "openssl"
@@ -6198,7 +6474,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.6.0/cmake-3.6.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.6.0/cmake-3.6.0.tar.gz",
+        "sha256": "fd05ed40cc40ef9ef99fac7b0ece2e0b871858a82feade48546f5d2940147670"
       },
       "dependencies": [
         "openssl"
@@ -6220,7 +6497,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.5.2/cmake-3.5.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.5.2/cmake-3.5.2.tar.gz",
+        "sha256": "92d8410d3d981bb881dfff2aed466da55a58d34c7390d50449aa59b32bb5e62a"
       },
       "dependencies": [
         "openssl"
@@ -6242,7 +6520,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.5.1/cmake-3.5.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.5.1/cmake-3.5.1.tar.gz",
+        "sha256": "93d651a754bcf6f0124669646391dd5774c0fc4d407c384e3ae76ef9a60477e8"
       },
       "dependencies": [
         "openssl"
@@ -6264,7 +6543,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.5.0/cmake-3.5.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.5.0/cmake-3.5.0.tar.gz",
+        "sha256": "92c83ad8a4fd6224cf6319a60b399854f55b38ebe9d297c942408b792b1a9efa"
       },
       "dependencies": [
         "openssl"
@@ -6286,7 +6566,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.4.3/cmake-3.4.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.4.3/cmake-3.4.3.tar.gz",
+        "sha256": "b73f8c1029611df7ed81796bf5ca8ba0ef41c6761132340c73ffe42704f980fa"
       },
       "dependencies": [
         "openssl"
@@ -6308,7 +6589,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.4.2/cmake-3.4.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.4.2/cmake-3.4.2.tar.gz",
+        "sha256": "da7cc34e1ce1d82e67a32ab081c02c2845534cd8bf2e09d88077a1b282e97392"
       },
       "dependencies": [
         "openssl"
@@ -6330,7 +6612,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.4.1/cmake-3.4.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.4.1/cmake-3.4.1.tar.gz",
+        "sha256": "d41462bdd80dc37f0d5608167b354bb3af8c068eee640be04c907154c5c113e2"
       },
       "dependencies": [
         "openssl"
@@ -6352,7 +6635,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.4.0/cmake-3.4.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.4.0/cmake-3.4.0.tar.gz",
+        "sha256": "a5b82bf6ace6c481cdb911fd5d372a302740cbefd387e05297cb37f7468d1cea"
       },
       "dependencies": [
         "openssl"
@@ -6374,7 +6658,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.3.2/cmake-3.3.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.3.2/cmake-3.3.2.tar.gz",
+        "sha256": "e75a178d6ebf182b048ebfe6e0657c49f0dc109779170bad7ffcb17463f2fc22"
       },
       "dependencies": [
         "openssl"
@@ -6396,7 +6681,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.3.1/cmake-3.3.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.3.1/cmake-3.3.1.tar.gz",
+        "sha256": "cd65022c6a0707f1c7112f99e9c981677fdd5518f7ddfa0f778d4cee7113e3d6"
       },
       "dependencies": [
         "openssl"
@@ -6418,7 +6704,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.3.0/cmake-3.3.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.3.0/cmake-3.3.0.tar.gz",
+        "sha256": "857c2f755fe0794d038d6fa462a173d05b210ac2c07ff82f0af853acef231a34"
       },
       "dependencies": [
         "openssl"
@@ -6440,7 +6727,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.2.3/cmake-3.2.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.2.3/cmake-3.2.3.tar.gz",
+        "sha256": "a1ebcaf6d288eb4c966714ea457e3b9677cdfde78820d0f088712d7320850297"
       },
       "dependencies": [
         "openssl"
@@ -6462,7 +6750,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.2.2/cmake-3.2.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.2.2/cmake-3.2.2.tar.gz",
+        "sha256": "ade94e6e36038774565f2aed8866415443444fb7a362eb0ea5096e40d5407c78"
       },
       "dependencies": [
         "openssl"
@@ -6484,7 +6773,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.2.1/cmake-3.2.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.2.1/cmake-3.2.1.tar.gz",
+        "sha256": "759f1cf6b1a26b037726a9acca6da501235c20ad3671df29d43f29052ef1502c"
       },
       "dependencies": [
         "openssl"
@@ -6506,7 +6796,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.2.0/cmake-3.2.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.2.0/cmake-3.2.0.tar.gz",
+        "sha256": "504b409047b65cbf7d46ec27a9922150ca9dc8d36a10d9b2f779b8a115eead01"
       },
       "dependencies": [
         "openssl"
@@ -6528,7 +6819,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.1.3/cmake-3.1.3.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.1.3/cmake-3.1.3.tar.gz",
+        "sha256": "45f4d3fa8a2f61cc092ae461aac4cac1bab4ac6706f98274ea7f314dd315c6d0"
       },
       "dependencies": [
         "openssl"
@@ -6550,7 +6842,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.1.2/cmake-3.1.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.1.2/cmake-3.1.2.tar.gz",
+        "sha256": "2b210f7d867a1e716c1895357ebe63c7b9ae61fdb5f2d300ab2f01795f085b35"
       },
       "dependencies": [
         "openssl"
@@ -6572,7 +6865,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.1.1/cmake-3.1.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.1.1/cmake-3.1.1.tar.gz",
+        "sha256": "b58694e545d51cde5756a894f53107e3d9e469360e1d92e7f6892b55ebc0bebf"
       },
       "dependencies": [
         "openssl"
@@ -6594,7 +6888,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.1.0/cmake-3.1.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.1.0/cmake-3.1.0.tar.gz",
+        "sha256": "8bdc3fa3f2da81bc10c772a6b64cc9052acc2901d42e1e1b2588b40df224aad9"
       },
       "dependencies": [
         "openssl"
@@ -6616,7 +6911,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.0.2/cmake-3.0.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.0.2/cmake-3.0.2.tar.gz",
+        "sha256": "6b4ea61eadbbd9bec0ccb383c29d1f4496eacc121ef7acf37c7a24777805693e"
       },
       "dependencies": [
         "openssl"
@@ -6638,7 +6934,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.0.1/cmake-3.0.1.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.0.1/cmake-3.0.1.tar.gz",
+        "sha256": "ea11a8fb6679496de4e198ab93007968faa638663691cdf731ae2d4ed74e00c2"
       },
       "dependencies": [
         "openssl"
@@ -6660,7 +6957,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v3.0.0/cmake-3.0.0.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v3.0.0/cmake-3.0.0.tar.gz",
+        "sha256": "99a34b7f74000404feffd82fba9d9e0cd623428c74b6a4851a0dee1c272606c0"
       },
       "dependencies": [
         "openssl"
@@ -6682,7 +6980,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v2.8.12.2/cmake-2.8.12.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v2.8.12.2/cmake-2.8.12.2.tar.gz",
+        "sha256": "8c6574e9afabcb9fc66f463bb1f2f051958d86c85c37fccf067eb1a44a120e5e"
       },
       "dependencies": [
         "openssl"
@@ -6704,7 +7003,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v2.8.10.2/cmake-2.8.10.2.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v2.8.10.2/cmake-2.8.10.2.tar.gz",
+        "sha256": "ce524fb39da06ee6d47534bbcec6e0b50422e18b62abc4781a4ba72ea2910eb1"
       },
       "dependencies": [
         "openssl"
@@ -6726,7 +7026,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v2.6.4/cmake-2.6.4.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v2.6.4/cmake-2.6.4.tar.gz",
+        "sha256": "9cdd2152e37b05d0d40d334a1bb2dfc0250021797360f971c6ea3d457ac9fdf2"
       },
       "dependencies": [
         "openssl"
@@ -6748,7 +7049,8 @@
       "description": "Cross-platform build system generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Kitware/CMake/releases/download/v2.4.8/cmake-2.4.8.tar.gz"
+        "url": "https://github.com/Kitware/CMake/releases/download/v2.4.8/cmake-2.4.8.tar.gz",
+        "sha256": "f20607d4f33376ea648307681630574662d0c3f59d88a7a02ad547b6320631f1"
       },
       "dependencies": [
         "openssl"

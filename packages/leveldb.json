@@ -58,7 +58,8 @@
       "description": "Fast key-value storage library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/google/leveldb/archive/1.21.tar.gz"
+        "url": "https://github.com/google/leveldb/archive/1.21.tar.gz",
+        "sha256": "e0fbd238047b9e82ec26a2b808f826b60e12b4fcb5d1a18c7b3d6edf357b4026"
       },
       "dependencies": [
         "snappy"

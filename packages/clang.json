@@ -16,7 +16,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.7/clang-21.1.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.7/clang-21.1.7.src.tar.xz",
+        "sha256": "eeb5296f46eacc0a1fe6c47a1af9e8d4eb2a5da7254fd8dbc4fc1f1be74315a1"
       },
       "dependencies": [
         "llvm"
@@ -38,7 +39,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.6/clang-21.1.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.6/clang-21.1.6.src.tar.xz",
+        "sha256": "348ace5d715c4caa6fb89b4c6fe07c21650e10b2fac37d8b0db75c0b11be9011"
       },
       "dependencies": [
         "llvm"
@@ -60,7 +62,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.5/clang-21.1.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.5/clang-21.1.5.src.tar.xz",
+        "sha256": "eee4de3b3f01ea6dd6b0936ac8be319eef0a65d0022def258c70110e3743807c"
       },
       "dependencies": [
         "llvm"
@@ -82,7 +85,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.4/clang-21.1.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.4/clang-21.1.4.src.tar.xz",
+        "sha256": "3e8e25a7478bfb0ef510fff35d1a43bdfb62c7727bf98bb43ad33deef2f9f1a2"
       },
       "dependencies": [
         "llvm"
@@ -104,7 +108,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.3/clang-21.1.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.3/clang-21.1.3.src.tar.xz",
+        "sha256": "a70518c2d4c90b8b170732e1342a9854ec2babc310b41d5556a83f4b55a63d1d"
       },
       "dependencies": [
         "llvm"
@@ -126,7 +131,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.2/clang-21.1.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.2/clang-21.1.2.src.tar.xz",
+        "sha256": "5050e2028bb4d7ca80aadc6f4ae84d15b73747880520957ae1e907065a406c10"
       },
       "dependencies": [
         "llvm"
@@ -148,7 +154,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.1/clang-21.1.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.1/clang-21.1.1.src.tar.xz",
+        "sha256": "65a19a75440c6d0f92138d82432e7a201677fad5cecf39d3200eaa2f458c29e3"
       },
       "dependencies": [
         "llvm"
@@ -170,7 +177,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.0/clang-21.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.0/clang-21.1.0.src.tar.xz",
+        "sha256": "4c8d148d4c5931c65116d1a5fdebd9d9579c3d135f36551b1cad53e220986cb2"
       },
       "dependencies": [
         "llvm"
@@ -192,7 +200,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.8/clang-20.1.8.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.8/clang-20.1.8.src.tar.xz",
+        "sha256": "b7a1b7b0af7b9c7596af6bd46e36d11321926eaa66a7a7dc957ab0a1375ee4b0"
       },
       "dependencies": [
         "llvm"
@@ -214,7 +223,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.7/clang-20.1.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.7/clang-20.1.7.src.tar.xz",
+        "sha256": "cb74965a2481008ae405419357a55fda2df6fa3aee262a0a9293a558532a29ae"
       },
       "dependencies": [
         "llvm"
@@ -236,7 +246,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.6/clang-20.1.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.6/clang-20.1.6.src.tar.xz",
+        "sha256": "49a16d6b6878a6bdd9ead2d31ffb94c792675607471afa40096fbd48b3cbab66"
       },
       "dependencies": [
         "llvm"
@@ -258,7 +269,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.5/clang-20.1.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.5/clang-20.1.5.src.tar.xz",
+        "sha256": "97025772b25c6694db049d3c4be5a72d926299aa1a9b861f490d66750e31c9dd"
       },
       "dependencies": [
         "llvm"
@@ -280,7 +292,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.4/clang-20.1.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.4/clang-20.1.4.src.tar.xz",
+        "sha256": "f26454224190c2090e5d21be8700abbc56592a0c0764291a5c358f2974f1fde3"
       },
       "dependencies": [
         "llvm"
@@ -302,7 +315,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.3/clang-20.1.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.3/clang-20.1.3.src.tar.xz",
+        "sha256": "3cddfd12c81a64d2e6036478417e0314278aec3a76e1d197c6fa444a07ed6bfc"
       },
       "dependencies": [
         "llvm"
@@ -324,7 +338,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.2/clang-20.1.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.2/clang-20.1.2.src.tar.xz",
+        "sha256": "65031207d088937d0ffdf4d7dd7167cae640b7c9188fc0be3d7e286a89b7787c"
       },
       "dependencies": [
         "llvm"
@@ -346,7 +361,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.1/clang-20.1.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.1/clang-20.1.1.src.tar.xz",
+        "sha256": "7d4e838cfd97a6322df376a9e54889afc4bae4e7bb7636b452f5816e5c71dc8b"
       },
       "dependencies": [
         "llvm"
@@ -368,7 +384,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.0/clang-20.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.0/clang-20.1.0.src.tar.xz",
+        "sha256": "fa505976804aad1625406b6df69ab2dd94b9a98a2c3abab10f1e7fc1d53853fe"
       },
       "dependencies": [
         "llvm"
@@ -390,7 +407,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.7/clang-19.1.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.7/clang-19.1.7.src.tar.xz",
+        "sha256": "11e5e4ecab5338b9914de3b83a4622cb200de466b7c56ba675afb72fa7d64675"
       },
       "dependencies": [
         "llvm"
@@ -412,7 +430,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.6/clang-19.1.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.6/clang-19.1.6.src.tar.xz",
+        "sha256": "6358cbb3e14687ca2f3465c61cffc65589b448aaa912ec2c163ef9fc046e8a89"
       },
       "dependencies": [
         "llvm"
@@ -434,7 +453,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.5/clang-19.1.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.5/clang-19.1.5.src.tar.xz",
+        "sha256": "e7dfc8050407b5cc564c1c1afe19517255c9229cccd886dbd5bac9b652828d85"
       },
       "dependencies": [
         "llvm"
@@ -456,7 +476,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.4/clang-19.1.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.4/clang-19.1.4.src.tar.xz",
+        "sha256": "b6d123a4435f1869af709f3288c4c4db48173acaf621088400d91521bc5aa225"
       },
       "dependencies": [
         "llvm"
@@ -478,7 +499,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.3/clang-19.1.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.3/clang-19.1.3.src.tar.xz",
+        "sha256": "0a0dd316931f2cac7090d2aa434b5d0c332fe19b801c6c94f109053b52b35cc1"
       },
       "dependencies": [
         "llvm"
@@ -500,7 +522,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.2/clang-19.1.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.2/clang-19.1.2.src.tar.xz",
+        "sha256": "54aa3514c96a28b26482e84c44916fb3eac7c3bca2d1721d67154b52e84433c1"
       },
       "dependencies": [
         "llvm"
@@ -522,7 +545,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.1/clang-19.1.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.1/clang-19.1.1.src.tar.xz",
+        "sha256": "73881ccf065c35ca67752c2d4b6dd0157140330eef318fb80f1a62681145cf7c"
       },
       "dependencies": [
         "llvm"
@@ -544,7 +568,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.0/clang-19.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.0/clang-19.1.0.src.tar.xz",
+        "sha256": "03c3be44ff8e602213222fb99645c239965623d2bf2a6e4d210249520112377e"
       },
       "dependencies": [
         "llvm"
@@ -566,7 +591,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.8/clang-18.1.8.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.8/clang-18.1.8.src.tar.xz",
+        "sha256": "5724fe0a13087d5579104cedd2f8b3bc10a212fb79a0fcdac98f4880e19f4519"
       },
       "dependencies": [
         "llvm"
@@ -588,7 +614,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.7/clang-18.1.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.7/clang-18.1.7.src.tar.xz",
+        "sha256": "c9191e4896e43425a8fbbb29e3b25b3a83050781809fbd4d0ad2382bc4a5c43d"
       },
       "dependencies": [
         "llvm"
@@ -610,7 +637,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.6/clang-18.1.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.6/clang-18.1.6.src.tar.xz",
+        "sha256": "54e0817f918b90b5f94684e9729ac2f9d3820fce040d6395d71c1f19ffa3b03c"
       },
       "dependencies": [
         "llvm"
@@ -632,7 +660,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.5/clang-18.1.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.5/clang-18.1.5.src.tar.xz",
+        "sha256": "82deec53b4535ae30fce3bcbb1a946020aaf8bdedc4f34ec025e29ee70678f1d"
       },
       "dependencies": [
         "llvm"
@@ -654,7 +683,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.4/clang-18.1.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.4/clang-18.1.4.src.tar.xz",
+        "sha256": "5b11ddda23d3e6d5c17f0d20acdfa8890100d35120e99b4786fdcf4f36593c5c"
       },
       "dependencies": [
         "llvm"
@@ -676,7 +706,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.3/clang-18.1.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.3/clang-18.1.3.src.tar.xz",
+        "sha256": "e43e1729713ac0241aa026fa2f98bb54e74a196a6fed60ab4819134a428eb6d8"
       },
       "dependencies": [
         "llvm"
@@ -698,7 +729,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.2/clang-18.1.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.2/clang-18.1.2.src.tar.xz",
+        "sha256": "80a5fbb936089360c5adff018df7bf5f2fbf2143b1d9102916717bb282142503"
       },
       "dependencies": [
         "llvm"
@@ -720,7 +752,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.1/clang-18.1.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.1/clang-18.1.1.src.tar.xz",
+        "sha256": "412a482b81a969846b127552f8fa2251c7d57a82337f848fe7fea8e6ce614836"
       },
       "dependencies": [
         "llvm"
@@ -742,7 +775,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.0/clang-18.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.0/clang-18.1.0.src.tar.xz",
+        "sha256": "c5cb0cedec2817914e66bb86ea4c6588ddf53b183e89b2997741d005f9553cbe"
       },
       "dependencies": [
         "llvm"
@@ -764,7 +798,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.6/clang-17.0.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.6/clang-17.0.6.src.tar.xz",
+        "sha256": "a78f668a726ae1d3d9a7179996d97b12b90fb76ab9442a43110b972ff7ad9029"
       },
       "dependencies": [
         "llvm"
@@ -786,7 +821,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.5/clang-17.0.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.5/clang-17.0.5.src.tar.xz",
+        "sha256": "66b45502b9d570fda7feefe3595e34f0bf0c49df84f4298c7735289427f17bcb"
       },
       "dependencies": [
         "llvm"
@@ -808,7 +844,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.4/clang-17.0.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.4/clang-17.0.4.src.tar.xz",
+        "sha256": "56c99515be2f245848dacc60fe85fe9de66cdc438ea0a1b82640e68384d0e432"
       },
       "dependencies": [
         "llvm"
@@ -830,7 +867,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.3/clang-17.0.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.3/clang-17.0.3.src.tar.xz",
+        "sha256": "605a6a091e9d14721ba00048b7409fb73119a60756c959a19a177c8e057d947c"
       },
       "dependencies": [
         "llvm"
@@ -852,7 +890,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.2/clang-17.0.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.2/clang-17.0.2.src.tar.xz",
+        "sha256": "ce1c16b766894b3281038e4b2c4280f1b8c42fd5cc95ba355bba0f5ff47e23fa"
       },
       "dependencies": [
         "llvm"
@@ -874,7 +913,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.1/clang-17.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.1/clang-17.0.1.src.tar.xz",
+        "sha256": "af5dd15ff53dd6b483e64cac2f0a15fbbb7b80a672ed768f7ca30c781978ef39"
       },
       "dependencies": [
         "llvm"
@@ -896,7 +936,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.6/clang-16.0.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.6/clang-16.0.6.src.tar.xz",
+        "sha256": "1186b6e6eefeadd09912ed73b3729e85b59f043724bb2818a95a2ec024571840"
       },
       "dependencies": [
         "llvm"
@@ -918,7 +959,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.5/clang-16.0.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.5/clang-16.0.5.src.tar.xz",
+        "sha256": "f4bb3456c415f01e929d96983b851c49d02b595bf4f99edbbfc55626437775a7"
       },
       "dependencies": [
         "llvm"
@@ -940,7 +982,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.4/clang-16.0.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.4/clang-16.0.4.src.tar.xz",
+        "sha256": "56f5797c20834769d4bf6c35b1677cebf31d27ad34d5c9b8d9f0237c1d11b51a"
       },
       "dependencies": [
         "llvm"
@@ -962,7 +1005,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.3/clang-16.0.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.3/clang-16.0.3.src.tar.xz",
+        "sha256": "5fa9a398a7d3274d1d38e9f7c01c068f7d6d80f08de45d01c40f7177cdb20097"
       },
       "dependencies": [
         "llvm"
@@ -984,7 +1028,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.2/clang-16.0.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.2/clang-16.0.2.src.tar.xz",
+        "sha256": "7e23a207307336ef217e6f55c4501f9b9bd7b8bd80f6dce7148f2a9c028da0fc"
       },
       "dependencies": [
         "llvm"
@@ -1006,7 +1051,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.1/clang-16.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.1/clang-16.0.1.src.tar.xz",
+        "sha256": "20cb1413846d75a5f57c7209f441801b63df38360142d98bf2b3dd3865301a91"
       },
       "dependencies": [
         "llvm"
@@ -1028,7 +1074,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.0/clang-16.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.0/clang-16.0.0.src.tar.xz",
+        "sha256": "86d1348c8bb1ef13edecec19a0e68dc0db9b18b78f5de48d52ae7983edb9598f"
       },
       "dependencies": [
         "llvm"
@@ -1050,7 +1097,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.7/clang-15.0.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.7/clang-15.0.7.src.tar.xz",
+        "sha256": "a6b673ef15377fb46062d164e8ddc4d05c348ff8968f015f7f4af03f51000067"
       },
       "dependencies": [
         "llvm"
@@ -1072,7 +1120,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.6/clang-15.0.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.6/clang-15.0.6.src.tar.xz",
+        "sha256": "10119ae195f1b4f979fe42e67b781e175b0c0d4e982fd6a2f44c4aa7fc925233"
       },
       "dependencies": [
         "llvm"
@@ -1094,7 +1143,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.5/clang-15.0.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.5/clang-15.0.5.src.tar.xz",
+        "sha256": "3737d1d81253bc7608443661ac616bdc06f8833d313f4c3e22ed0eecc55b1238"
       },
       "dependencies": [
         "llvm"
@@ -1116,7 +1166,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.4/clang-15.0.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.4/clang-15.0.4.src.tar.xz",
+        "sha256": "701f8ff9b9727d12be456256e2811c5452259282c387728e2bcd95da90c5af45"
       },
       "dependencies": [
         "llvm"
@@ -1138,7 +1189,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.3/clang-15.0.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.3/clang-15.0.3.src.tar.xz",
+        "sha256": "96036052694e703d159c995bda203b59d1ff185c6879189b9eba837726e1738c"
       },
       "dependencies": [
         "llvm"
@@ -1160,7 +1212,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.2/clang-15.0.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.2/clang-15.0.2.src.tar.xz",
+        "sha256": "e5ddf021e744be6d838f7be1f7b745b670fb812c371c6dc2d0d584bdabd8a119"
       },
       "dependencies": [
         "llvm"
@@ -1182,7 +1235,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.1/clang-15.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.1/clang-15.0.1.src.tar.xz",
+        "sha256": "76f8bee6cf97daf7e553936f66195df917c99d58944113aa3f7ee8d9eb80051d"
       },
       "dependencies": [
         "llvm"
@@ -1204,7 +1258,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.0/clang-15.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.0/clang-15.0.0.src.tar.xz",
+        "sha256": "d29689aea6c2f882618442c74fc89a8f131dbb1cc318921fa962a82c9f70ff65"
       },
       "dependencies": [
         "llvm"
@@ -1226,7 +1281,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.6/clang-14.0.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.6/clang-14.0.6.src.tar.xz",
+        "sha256": "2b5847b6a63118b9efe5c85548363c81ffe096b66c3b3675e953e26342ae4031"
       },
       "dependencies": [
         "llvm"
@@ -1248,7 +1304,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.5/clang-14.0.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.5/clang-14.0.5.src.tar.xz",
+        "sha256": "a8e2e3ce217f4c2682c3fe2d2691f826cf1f0ab0a1dff4b5b8f6264baa1f2a79"
       },
       "dependencies": [
         "llvm"
@@ -1270,7 +1327,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.4/clang-14.0.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.4/clang-14.0.4.src.tar.xz",
+        "sha256": "922bdc8341491d4f54548c51bafd77c0e737a3146fe33c762bce31a0fd151591"
       },
       "dependencies": [
         "llvm"
@@ -1292,7 +1350,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.3/clang-14.0.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.3/clang-14.0.3.src.tar.xz",
+        "sha256": "f85c55f192cb35b9d6af1f998b7d5abe90e369f8b16445503ffab1b02e75a6f0"
       },
       "dependencies": [
         "llvm"
@@ -1314,7 +1373,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.2/clang-14.0.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.2/clang-14.0.2.src.tar.xz",
+        "sha256": "960578b785ed66a418248dd26ce49fcc10240e5d97bba4b0670a14d0d2c86592"
       },
       "dependencies": [
         "llvm"
@@ -1336,7 +1396,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.1/clang-14.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.1/clang-14.0.1.src.tar.xz",
+        "sha256": "844f8ed5c54438fc533d0a16e0aacf75f84b98a59a53d084853d2dbec2fd92a1"
       },
       "dependencies": [
         "llvm"
@@ -1358,7 +1419,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.0/clang-14.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.0/clang-14.0.0.src.tar.xz",
+        "sha256": "f5d7ffb86ed57f97d7c471d542c4e5685db4b75fb817c4c3f027bfa49e561b9b"
       },
       "dependencies": [
         "llvm"
@@ -1380,7 +1442,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.1/clang-13.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.1/clang-13.0.1.src.tar.xz",
+        "sha256": "787a9e2d99f5c8720aa1773e4be009461cd30d3bd40fdd24591e473467c917c9"
       },
       "dependencies": [
         "llvm"
@@ -1402,7 +1465,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/clang-13.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/clang-13.0.0.src.tar.xz",
+        "sha256": "5d611cbb06cfb6626be46eb2f23d003b2b80f40182898daa54b1c4e8b5b9e17e"
       },
       "dependencies": [
         "llvm"
@@ -1424,7 +1488,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.1/clang-12.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.1/clang-12.0.1.src.tar.xz",
+        "sha256": "6e912133bcf56e9cfe6a346fa7e5c52c2cde3e4e48b7a6cc6fcc7c75047da45f"
       },
       "dependencies": [
         "llvm"
@@ -1446,7 +1511,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.0/clang-12.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.0/clang-12.0.0.src.tar.xz",
+        "sha256": "e26e452e91d4542da3ebbf404f024d3e1cbf103f4cd110c26bf0a19621cca9ed"
       },
       "dependencies": [
         "llvm"
@@ -1468,7 +1534,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.1.0/clang-11.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.1.0/clang-11.1.0.src.tar.xz",
+        "sha256": "0a8288f065d1f57cb6d96da4d2965cbea32edc572aa972e466e954d17148558b"
       },
       "dependencies": [
         "llvm"
@@ -1490,7 +1557,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.1/clang-11.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.1/clang-11.0.1.src.tar.xz",
+        "sha256": "73f572c2eefc5a155e01bcd84815751d722a4d3925f53c144acfb93eeb274b4d"
       },
       "dependencies": [
         "llvm"
@@ -1512,7 +1580,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.0/clang-11.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.0/clang-11.0.0.src.tar.xz",
+        "sha256": "0f96acace1e8326b39f220ba19e055ba99b0ab21c2475042dbc6a482649c5209"
       },
       "dependencies": [
         "llvm"
@@ -1534,7 +1603,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.1/clang-10.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.1/clang-10.0.1.src.tar.xz",
+        "sha256": "f99afc382b88e622c689b6d96cadfa6241ef55dca90e87fc170352e12ddb2b24"
       },
       "dependencies": [
         "llvm"
@@ -1556,7 +1626,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.0/clang-10.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.0/clang-10.0.0.src.tar.xz",
+        "sha256": "885b062b00e903df72631c5f98b9579ed1ed2790f74e5646b4234fa084eacb21"
       },
       "dependencies": [
         "llvm"
@@ -1578,7 +1649,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-9.0.1/clang-9.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-9.0.1/clang-9.0.1.src.tar.xz",
+        "sha256": "5778512b2e065c204010f88777d44b95250671103e434f9dc7363ab2e3804253"
       },
       "dependencies": [
         "llvm"
@@ -1600,7 +1672,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-8.0.1/cfe-8.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-8.0.1/cfe-8.0.1.src.tar.xz",
+        "sha256": "70effd69f7a8ab249f66b0a68aba8b08af52aa2ab710dfb8a0fba102685b1646"
       },
       "dependencies": [
         "llvm"
@@ -1622,7 +1695,8 @@
       "description": "C language family frontend for LLVM",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-7.1.0/cfe-7.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-7.1.0/cfe-7.1.0.src.tar.xz",
+        "sha256": "e97dc472aae52197a4d5e0185eb8f9e04d7575d2dc2b12194ddc768e0f8a846d"
       },
       "dependencies": [
         "llvm"
