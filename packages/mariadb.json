@@ -10,22 +10,27 @@
   "dependencies": [
     "openssl",
     "zlib",
-    "zstd"
+    "zstd",
+    "pcre2"
   ],
   "build_dependencies": [
     "cmake",
     "make",
     "coreutils",
-    "bison"
+    "bison",
+    "fmt",
+    "pkg-config"
   ],
   "build_system": "cmake",
   "cmake_args": [
     "-DCMAKE_BUILD_TYPE=Release",
     "-DWITH_SSL=system",
     "-DWITH_ZLIB=system",
-    "-DWITH_ZSTD=system",
     "-DPLUGIN_ROCKSDB=NO",
-    "-DPLUGIN_MROONGA=NO"
+    "-DPLUGIN_MROONGA=NO",
+    "-DPLUGIN_COLUMNSTORE=NO",
+    "-DWITH_LIBFMT=system",
+    "-DWITH_PCRE=system"
   ],
   "env": {}
 }
