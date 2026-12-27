@@ -28,7 +28,8 @@ def good(name, **over):
     data = {
         "name": name,
         "version": "1.0",
-        "source": {"type": "tarball", "url": f"https://example.com/{name}-1.0.tar.gz"},
+        "source": {"type": "tarball", "url": f"https://example.com/{name}-1.0.tar.gz",
+                   "sha256": "ab" * 32},
         "build_system": "make",
     }
     data.update(over)

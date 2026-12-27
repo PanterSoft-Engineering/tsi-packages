@@ -119,6 +119,12 @@ def validate_version(version, index, path):
             print(f"❌ {label}: version {ver!r} appears nowhere in its URL ({url})")
             ok = False
 
+    # Without one, whatever the host serves is built, and TSI cannot cache the result.
+    if source_type in ("tarball", "zip"):
+        if not re.fullmatch(r"[0-9a-f]{64}", str(source.get("sha256", ""))):
+            print(f"❌ {label}: source needs a sha256 (run add-checksums.py --all-versions {Path(path).stem})")
+            ok = False
+
     mirrors = (source or {}).get("mirrors", [])
     if not isinstance(mirrors, list) or not all(isinstance(m, str) for m in mirrors):
         print(f"❌ {label}: source.mirrors must be an array of URLs")
@@ -128,9 +134,6 @@ def validate_version(version, index, path):
             if ver and not any(sp and sp in m for sp in version_spellings(ver)):
                 print(f"❌ {label}: version {ver!r} appears nowhere in its mirror ({m})")
                 ok = False
-        if mirrors and not (source or {}).get("sha256"):
-            print(f"❌ {label}: source.mirrors needs a sha256, so that every host serves the same file")
-            ok = False
 
     platforms = version.get("platforms", [])
     if isinstance(platforms, list):

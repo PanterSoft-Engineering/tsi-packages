@@ -20,6 +20,7 @@ Package format and fields are documented in the [TSI documentation](https://gith
 ## Contributing
 
 - **Adding or editing packages:** Submit a pull request that adds or modifies JSON files under `packages/`.
+- **Checksums:** every version from an archive needs a `sha256`. `python3 scripts/add-checksums.py --all-versions yourpackage` records the missing ones; compare the newest with the one upstream publishes, if there is one.
 - **Validation:** The Package Validation workflow runs on every pull request and checks JSON syntax, required fields, source types, build systems, and that all dependencies reference existing packages in this repository.
 - **Test build:** The Test Build Packages workflow runs on a pull request when package definitions change and really builds each changed package (latest version only) on **Linux-x86_64, Linux-aarch64, macOS-aarch64 and macOS-x86_64**. All four must pass: building on one architecture proves nothing about the others. TSI is built from source in CI; known slow packages (e.g. gcc, llvm) are skipped. See `scripts/README.md` for the changed-packages script.
 - **Validate before you push:** from a TSI checkout with this repository as its `tsi-packages` submodule, `make validate PKGS="yourpackage"` builds it in containers on `linux/arm64` and `linux/amd64` locally, so you find an architecture-specific break before CI does.
@@ -30,7 +31,7 @@ Package format and fields are documented in the [TSI documentation](https://gith
 
 | Workflow | When | What it proves |
 |---|---|---|
-| `package-validation` | every PR, `main` | schema, `platforms` values, duplicate package names, duplicate/misordered version entries, a version that appears nowhere in its own URL, unresolvable deps, script self-checks, shellcheck, actionlint, and that **changed** packages' sources are pinned and reachable |
+| `package-validation` | every PR, `main` | schema, a checksum for every archive version, `platforms` values, duplicate package names, duplicate/misordered version entries, a version that appears nowhere in its own URL, unresolvable deps, script self-checks, shellcheck, actionlint, and that **changed** packages' sources are pinned and reachable |
 | `test-build-packages` | every PR touching packages, `main` | changed packages really build on Linux-x86_64, Linux-aarch64, macOS-aarch64 and macOS-x86_64, **and** their installed binaries can actually load |
 | `verify-sources` | weekly | every package's default source still downloads and still matches its recorded sha256 |
 | `validate-all-packages` | weekly + manual | the whole catalogue built on all four platforms (each slow package in a job of its own), regenerating `PACKAGES_STATUS.md` |

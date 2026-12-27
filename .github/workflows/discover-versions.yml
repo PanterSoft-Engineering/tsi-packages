@@ -109,7 +109,7 @@ jobs:
           KEPT=""
           DROPPED=""
           for pkg in $(git diff --name-only -- packages/ | sed -n 's|^packages/||; s|\.json$||p'); do
-            if python3 scripts/add-checksums.py "$pkg" \
+            if python3 scripts/add-checksums.py --all-versions "$pkg" \
                && python3 scripts/add-checksums.py --check "$pkg" \
                && python3 scripts/validate-packages.py "packages/$pkg.json"; then
               KEPT="$KEPT $pkg"
