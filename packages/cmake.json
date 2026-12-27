@@ -19,7 +19,7 @@
       "build_system": "custom",
       "build_commands": [
         "./bootstrap --prefix=$TSI_INSTALL_DIR --no-system-curl --parallel=$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1) -- -DBUILD_CursesDialog=OFF -DCMAKE_DISABLE_FIND_PACKAGE_Libidn2=ON",
-        "make -j$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1)",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
         "make install"
       ],
       "bootstrapping": true,
@@ -43,7 +43,7 @@
       "build_system": "custom",
       "build_commands": [
         "./bootstrap --prefix=$TSI_INSTALL_DIR --no-system-curl --parallel=$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1) -- -DCMAKE_DISABLE_FIND_PACKAGE_Libidn2=ON",
-        "make -j$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1)",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
         "make install"
       ],
       "bootstrapping": true,
@@ -67,7 +67,7 @@
       "build_system": "custom",
       "build_commands": [
         "./bootstrap --prefix=$TSI_INSTALL_DIR --no-system-curl --parallel=$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1) -- -DCMAKE_DISABLE_FIND_PACKAGE_Libidn2=ON",
-        "make -j$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1)",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
         "make install"
       ],
       "bootstrapping": true,
@@ -91,7 +91,7 @@
       "build_system": "custom",
       "build_commands": [
         "./bootstrap --prefix=$TSI_INSTALL_DIR --no-system-curl --parallel=$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1) -- -DCMAKE_DISABLE_FIND_PACKAGE_Libidn2=ON",
-        "make -j$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1)",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
         "make install"
       ],
       "bootstrapping": true,
@@ -115,7 +115,7 @@
       "build_system": "custom",
       "build_commands": [
         "./bootstrap --prefix=$TSI_INSTALL_DIR --no-system-curl --parallel=$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1) -- -DCMAKE_DISABLE_FIND_PACKAGE_Libidn2=ON",
-        "make -j$(nproc 2>/dev/null || sysctl -n hw.ncpu || echo 1)",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
         "make install"
       ],
       "bootstrapping": true,

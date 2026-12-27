@@ -19,7 +19,7 @@
   "build_system": "custom",
   "build_commands": [
     "./configure --prefix=$TSI_INSTALL_DIR --enable-shared --disable-static --disable-doc --enable-zlib --enable-bzlib --enable-lzma --disable-sdl2 --disable-libxcb --disable-xlib --extra-cflags=\"$CPPFLAGS\" --extra-ldflags=\"$LDFLAGS\"",
-    "make -j$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 2)",
+    "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
     "make install"
   ],
   "env": {}
