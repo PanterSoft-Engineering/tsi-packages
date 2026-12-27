@@ -17,7 +17,7 @@
       ],
       "build_system": "custom",
       "build_commands": [
-        "cmake -S . -B build-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$TSI_INSTALL_DIR",
+        "cmake -S . -B build-cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF -DCMAKE_INSTALL_PREFIX=$TSI_INSTALL_DIR",
         "cmake --build build-cmake",
         "cmake --install build-cmake"
       ],
@@ -39,7 +39,7 @@
       ],
       "build_system": "custom",
       "build_commands": [
-        "cmake -S . -B build-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=$TSI_INSTALL_DIR",
+        "cmake -S . -B build-cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF -DCMAKE_INSTALL_PREFIX=$TSI_INSTALL_DIR",
         "cmake --build build-cmake",
         "cmake --install build-cmake"
       ],
@@ -54,10 +54,14 @@
         "sha256": "f08641d00099a9e40d44ec0146f841c472ae58b7e6dd517bee3945cfd923cedf"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -70,10 +74,14 @@
         "sha256": "821bdff48a3f683bc4bb3b6f0b5fe7b2d647cf65d52aeb63328c91a6c6df285a"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -86,10 +94,14 @@
         "sha256": "8b2c86cd483dc7fcb7975c5ec7329135d210099a89bc7db0590a07b0bbfe49a5"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -102,10 +114,14 @@
         "sha256": "31747ae633213f1eda3842686f83c2aa1412e0f5691d1c14dbbcc67fe7400cea"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -118,10 +134,14 @@
         "sha256": "3c6ba2e66400fe3f1ae83deb4b235faf3137ec20bd5b08c29bfc368db143e4c6"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -134,10 +154,14 @@
         "sha256": "ce35865411f0490368a8fc383f29071de6690cbadc27704734978221f25e2bed"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -150,10 +174,14 @@
         "sha256": "a6b6f7ac360d4aabd54e299cc1d8fa7b234cd81b9401693da21221c62569a23e"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -166,10 +194,14 @@
         "sha256": "3810318b08489435f8efc19c05525e80a993af5a55baa0dfeae0465a9d45f99f"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -182,10 +214,14 @@
         "sha256": "5d7ec75828f8d3fd1a0c2f31b5b0cea780cdfe1031359228c428c1a48bfcd5b9"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -198,10 +234,14 @@
         "sha256": "86b8700c3d0880c2b44c2ff67ce42774aaf8c28cbf57725cb881569288c1c6f4"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -214,10 +254,14 @@
         "sha256": "2edda0a5421ace3cf428309211270772dd35a91af60c96f93f90df6bc41b16d9"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -230,10 +274,14 @@
         "sha256": "51581de53cf4705b89eb6b14a85baa73288ad08bff256e7d30d529155813be19"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -246,10 +294,14 @@
         "sha256": "b43e88fb068fe4d92a3dfd9eb4d19755dae5c33415db2e9b7b61b4659009cde7"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -262,10 +314,15 @@
         "sha256": "7c953b5a7c26cfcd082882e3f3e2cd08fee8848ad228bb47223b18ea18777ec0"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "sed 's/CalledProcessError, e:/CalledProcessError as e:/' configure.py > configure.py3 && mv configure.py3 configure.py",
+        "python3 configure.py --bootstrap",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -278,10 +335,14 @@
         "sha256": "fba77b9ed4b4dd0e86c4513776938dc64bd4508dc2055b04c0c6df68bcfa397d"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -294,10 +355,14 @@
         "sha256": "701cab33c5c69bcdeedad7a3f7bff4c3e61d38e8c2a0ab79d86e3b702de4c317"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -310,10 +375,14 @@
         "sha256": "e71066b1db7b68f0aada6e93639ae8986844491d18bbca209338853d706f6099"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -326,10 +395,14 @@
         "sha256": "6212af69c2bdb9b6e7a4a5b45802483aebfb5d8967e437981fa66f0da3d17a3e"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -342,10 +415,14 @@
         "sha256": "859a5b3c9fed0b5a6d553cb24e7ccf83e33630d7ae38b36ff23f912b2fe51785"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -358,10 +435,14 @@
         "sha256": "3a626a9dede12f139f634a4dad2e1d54632cfdd6e8591d852abf49ce17428eb4"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -374,10 +455,14 @@
         "sha256": "6fbbb5f1abac438c17270febef2c2d256c461b12f1fef769c04cb841d7fe651e"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -390,10 +475,14 @@
         "sha256": "813a1e650f50ed6e97d353bbce331348d39eb7fdad4fba53e4a99be7da939e72"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -406,10 +495,14 @@
         "sha256": "7c4158106489bf515f9e11a7aff4442af937f4a15f8d3335966887c8f1bdec05"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     },
@@ -422,10 +515,15 @@
         "sha256": "1fcd8a6c89970b2d4847b338cb2987ebb55eef15d5ec8a155859cbb59266a630"
       },
       "dependencies": [],
-      "build_dependencies": [],
+      "build_dependencies": [
+        "python",
+        "coreutils"
+      ],
       "build_system": "custom",
       "build_commands": [
-        "python3 configure.py --bootstrap"
+        "python3 -W ignore -m lib2to3 -w -n bootstrap.py configure.py misc/ninja_syntax.py",
+        "python3 bootstrap.py",
+        "mkdir -p $TSI_INSTALL_DIR/bin && cp ninja $TSI_INSTALL_DIR/bin/ninja"
       ],
       "env": {}
     }
