@@ -4841,64 +4841,6 @@
       "env": {}
     },
     {
-      "version": "3.11.2",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.11.2.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF",
-        "-DPORTABLE=1"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.1",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.11.1.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF",
-        "-DPORTABLE=1"
-      ],
-      "env": {}
-    },
-    {
       "version": "3.11",
       "description": "Persistent key-value store",
       "source": {
@@ -4928,69 +4870,11 @@
       "env": {}
     },
     {
-      "version": "3.10.2",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.10.2.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF",
-        "-DPORTABLE=1"
-      ],
-      "env": {}
-    },
-    {
       "version": "3.10",
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
         "url": "https://github.com/facebook/rocksdb/archive/v3.10.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF",
-        "-DPORTABLE=1"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.9.1",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.9.1.tar.gz"
       },
       "dependencies": [
         "snappy",
@@ -5073,69 +4957,11 @@
       "env": {}
     },
     {
-      "version": "3.6.2",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.6.2.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF",
-        "-DPORTABLE=1"
-      ],
-      "env": {}
-    },
-    {
       "version": "3.6.1",
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
         "url": "https://github.com/facebook/rocksdb/archive/v3.6.1.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF",
-        "-DPORTABLE=1"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.5.1",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.5.1.tar.gz"
       },
       "dependencies": [
         "snappy",
@@ -5281,64 +5107,6 @@
       "source": {
         "type": "tarball",
         "url": "https://github.com/facebook/rocksdb/archive/v3.1.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF",
-        "-DPORTABLE=1"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.fb",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.0.fb.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF",
-        "-DPORTABLE=1"
-      ],
-      "env": {}
-    },
-    {
-      "version": "2.8.fb",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v2.8.fb.tar.gz"
       },
       "dependencies": [
         "snappy",
