@@ -1,4 +1,4 @@
-# source: CI 2026-12-20
+# source: CI 2026-12-28
 boost		not built here (slow)
 llvm		not built here (slow)
 clang		not built here (slow)
@@ -93,7 +93,7 @@ gawk	ok
 grep	ok	
 sed	ok	
 pcre2	ok	
-fish	ok	
+fish	fail	
 flac	ok	
 flatbuffers	ok	
 flex	ok	
