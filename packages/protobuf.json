@@ -99,7 +99,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v33.1/protobuf-33.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v33.1/protobuf-33.1.tar.gz",
+        "sha256": "fda132cb0c86400381c0af1fe98bd0f775cb566cb247cdcc105e344e00acc30e"
       },
       "dependencies": [
         "zlib"
@@ -121,7 +122,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v33.0/protobuf-33.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v33.0/protobuf-33.0.tar.gz",
+        "sha256": "cbc536064706b628dcfe507bef386ef3e2214d563657612296f1781aa155ee07"
       },
       "dependencies": [
         "zlib"
@@ -143,7 +145,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v33.0-rc2/protobuf-33.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v33.0-rc2/protobuf-33.0-rc2.tar.gz",
+        "sha256": "ec717699573d29ba5bd941bea8eabdf2c2a5238fef8a9b389d971a397d723ef6"
       },
       "dependencies": [
         "zlib"
@@ -165,7 +168,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v33.0-rc1/protobuf-33.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v33.0-rc1/protobuf-33.0-rc1.tar.gz",
+        "sha256": "ba295a54aa885c85a22b4783ab360f0b45b3f978e1a0f03970833ce53b75ae0d"
       },
       "dependencies": [
         "zlib"
@@ -187,7 +191,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v32.1/protobuf-32.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v32.1/protobuf-32.1.tar.gz",
+        "sha256": "3feeabd077a112b56af52519bc4ece90e28b4583f4fc2549c95d765985e0fd3c"
       },
       "dependencies": [
         "zlib"
@@ -209,7 +214,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v32.0/protobuf-32.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v32.0/protobuf-32.0.tar.gz",
+        "sha256": "9dfdf08129f025a6c5802613b8ee1395044fecb71d38210ca59ecad283ef68bb"
       },
       "dependencies": [
         "zlib"
@@ -231,7 +237,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v32.0-rc2/protobuf-32.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v32.0-rc2/protobuf-32.0-rc2.tar.gz",
+        "sha256": "fd0066b67ccb2f7646f80c41fe6f76d58186300f12a4e2ae9eeb3d43ebdf9c3a"
       },
       "dependencies": [
         "zlib"
@@ -253,7 +260,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v32.0-rc1/protobuf-32.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v32.0-rc1/protobuf-32.0-rc1.tar.gz",
+        "sha256": "1df37f7349ca08a77d9d0e62866b200d9e92dd1a48e39cf86d9e1fe76fa37352"
       },
       "dependencies": [
         "zlib"
@@ -275,7 +283,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.1/protobuf-31.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.1/protobuf-31.1.tar.gz",
+        "sha256": "12bfd76d27b9ac3d65c00966901609e020481b9474ef75c7ff4601ac06fa0b82"
       },
       "dependencies": [
         "zlib"
@@ -297,7 +306,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.0/protobuf-31.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.0/protobuf-31.0.tar.gz",
+        "sha256": "29372fc269325b491126d204931eda436bf9a593f46b3467fac42c40f9b32944"
       },
       "dependencies": [
         "zlib"
@@ -319,7 +329,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.0-rc2/protobuf-31.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.0-rc2/protobuf-31.0-rc2.tar.gz",
+        "sha256": "5ca9ee7ada8ff143e1d31382cff71f27fe5cb38149dcc8587d589fcd0327204e"
       },
       "dependencies": [
         "zlib"
@@ -341,7 +352,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.0-rc1/protobuf-31.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v31.0-rc1/protobuf-31.0-rc1.tar.gz",
+        "sha256": "cae99b2a637ec987f9bf0ae3e696654925eaedcbe74894a393470e9fb4805439"
       },
       "dependencies": [
         "zlib"
@@ -363,7 +375,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.2/protobuf-30.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.2/protobuf-30.2.tar.gz",
+        "sha256": "fb06709acc393cc36f87c251bb28a5500a2e12936d4346099f2c6240f6c7a941"
       },
       "dependencies": [
         "zlib"
@@ -385,7 +398,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.1/protobuf-30.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.1/protobuf-30.1.tar.gz",
+        "sha256": "1451b03faec83aed17cdc71671d1bbdfd72e54086b827f5f6fd02bf7a4041b68"
       },
       "dependencies": [
         "zlib"
@@ -407,7 +421,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.0/protobuf-30.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.0/protobuf-30.0.tar.gz",
+        "sha256": "9df0e9e8ebe39f4fbbb9cf7db3d811287fe3616b2f191eb2bf5eaa12539c881f"
       },
       "dependencies": [
         "zlib"
@@ -429,7 +444,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.0-rc2/protobuf-30.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.0-rc2/protobuf-30.0-rc2.tar.gz",
+        "sha256": "356c1143fe38fe9f7cc7168b1ab23566d8faee2cd5309e035666815eb4f0463e"
       },
       "dependencies": [
         "zlib"
@@ -451,7 +467,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.0-rc1/protobuf-30.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v30.0-rc1/protobuf-30.0-rc1.tar.gz",
+        "sha256": "e787459d3d5be3bced7b2e1b17e6e83f8a66cb827ca1654e071f3bacb16f8605"
       },
       "dependencies": [
         "zlib"
@@ -473,7 +490,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.5/protobuf-29.5.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.5/protobuf-29.5.tar.gz",
+        "sha256": "a191d2afdd75997ba59f62019425016703daed356a9d92f7425f4741439ae544"
       },
       "dependencies": [
         "zlib"
@@ -495,7 +513,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.4/protobuf-29.4.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.4/protobuf-29.4.tar.gz",
+        "sha256": "6bd9dcc91b17ef25c26adf86db71c67ec02431dc92e9589eaf82e22889230496"
       },
       "dependencies": [
         "zlib"
@@ -517,7 +536,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.3/protobuf-29.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.3/protobuf-29.3.tar.gz",
+        "sha256": "008a11cc56f9b96679b4c285fd05f46d317d685be3ab524b2a310be0fbad987e"
       },
       "dependencies": [
         "zlib"
@@ -539,7 +559,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.2/protobuf-29.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.2/protobuf-29.2.tar.gz",
+        "sha256": "63150aba23f7a90fd7d87bdf514e459dd5fe7023fdde01b56ac53335df64d4bd"
       },
       "dependencies": [
         "zlib"
@@ -561,7 +582,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.1/protobuf-29.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.1/protobuf-29.1.tar.gz",
+        "sha256": "3d32940e975c4ad9b8ba69640e78f5527075bae33ca2890275bf26b853c0962c"
       },
       "dependencies": [
         "zlib"
@@ -583,7 +605,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.0/protobuf-29.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.0/protobuf-29.0.tar.gz",
+        "sha256": "10a0d58f39a1a909e95e00e8ba0b5b1dc64d02997f741151953a2b3659f6e78c"
       },
       "dependencies": [
         "zlib"
@@ -605,7 +628,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.0-rc3/protobuf-29.0-rc3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.0-rc3/protobuf-29.0-rc3.tar.gz",
+        "sha256": "92571ddbab033a5c8facf71cf3c7987cbfeeea472db8bd3f92e94e8d1450c34a"
       },
       "dependencies": [
         "zlib"
@@ -627,7 +651,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.0-rc2/protobuf-29.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.0-rc2/protobuf-29.0-rc2.tar.gz",
+        "sha256": "ce5d00b78450a0ca400bf360ac00c0d599cc225f049d986a27e9a4e396c5a84a"
       },
       "dependencies": [
         "zlib"
@@ -649,7 +674,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.0-rc1/protobuf-29.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v29.0-rc1/protobuf-29.0-rc1.tar.gz",
+        "sha256": "32247eed6fa8c9792d2667b9fb306e8403736097226b478711d7f3bfece6fbda"
       },
       "dependencies": [
         "zlib"
@@ -671,7 +697,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.3/protobuf-28.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.3/protobuf-28.3.tar.gz",
+        "sha256": "7c3ebd7aaedd86fa5dc479a0fda803f602caaf78d8aff7ce83b89e1b8ae7442a"
       },
       "dependencies": [
         "zlib"
@@ -693,7 +720,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.2/protobuf-28.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.2/protobuf-28.2.tar.gz",
+        "sha256": "b2340aa47faf7ef10a0328190319d3f3bee1b24f426d4ce8f4253b6f27ce16db"
       },
       "dependencies": [
         "zlib"
@@ -715,7 +743,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.1/protobuf-28.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.1/protobuf-28.1.tar.gz",
+        "sha256": "3b8bf6e96499a744bd014c60b58f797715a758093abf859f1d902194b8e1f8c9"
       },
       "dependencies": [
         "zlib"
@@ -737,7 +766,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.0/protobuf-28.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.0/protobuf-28.0.tar.gz",
+        "sha256": "13e7749c30bc24af6ee93e092422f9dc08491c7097efa69461f88eb5f61805ce"
       },
       "dependencies": [
         "zlib"
@@ -759,7 +789,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.0-rc3/protobuf-28.0-rc3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.0-rc3/protobuf-28.0-rc3.tar.gz",
+        "sha256": "8cd0f294bd4fa96b8996f97d68b3d1eac7abc7f8d206022bc99ea3da9fbe755e"
       },
       "dependencies": [
         "zlib"
@@ -781,7 +812,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.0-rc2/protobuf-28.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.0-rc2/protobuf-28.0-rc2.tar.gz",
+        "sha256": "acdad258deafda1c64df144ab501a9c5c676a00f096fde8ab7f0b70d0ab7db44"
       },
       "dependencies": [
         "zlib"
@@ -803,7 +835,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.0-rc1/protobuf-28.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v28.0-rc1/protobuf-28.0-rc1.tar.gz",
+        "sha256": "3c6de11cec5ca052c9e60b2a4e35a275f69bd55f380708914d8e0a019b389387"
       },
       "dependencies": [
         "zlib"
@@ -825,7 +858,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.5/protobuf-27.5.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.5/protobuf-27.5.tar.gz",
+        "sha256": "79cc6d09d02706c5a73e900ea842b5b3dae160f371b6654774947fe781851423"
       },
       "dependencies": [
         "zlib"
@@ -847,7 +881,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.4/protobuf-27.4.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.4/protobuf-27.4.tar.gz",
+        "sha256": "023e2bb164b234af644c5049c6dac1d9c9f6dd2acb133b960d9009105b4226bd"
       },
       "dependencies": [
         "zlib"
@@ -869,7 +904,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.3/protobuf-27.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.3/protobuf-27.3.tar.gz",
+        "sha256": "1535151efbc7893f38b0578e83cac584f2819974f065698976989ec71c1af84a"
       },
       "dependencies": [
         "zlib"
@@ -891,7 +927,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.2/protobuf-27.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.2/protobuf-27.2.tar.gz",
+        "sha256": "e4ff2aeb767da6f4f52485c2e72468960ddfe5262483879ef6ad552e52757a77"
       },
       "dependencies": [
         "zlib"
@@ -913,7 +950,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.1/protobuf-27.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.1/protobuf-27.1.tar.gz",
+        "sha256": "6fbe2e6f703bcd3a246529c2cab586ca12a98c4e641f5f71d51fde09eb48e9e7"
       },
       "dependencies": [
         "zlib"
@@ -935,7 +973,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.0/protobuf-27.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.0/protobuf-27.0.tar.gz",
+        "sha256": "da288bf1daa6c04d03a9051781caa52aceb9163586bff9aa6cfb12f69b9395aa"
       },
       "dependencies": [
         "zlib"
@@ -957,7 +996,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.0-rc3/protobuf-27.0-rc3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.0-rc3/protobuf-27.0-rc3.tar.gz",
+        "sha256": "694b0aba93c4dd83e7f5156dff9e43308f0d5ccfe56ead69c7be944b871334c3"
       },
       "dependencies": [
         "zlib"
@@ -979,7 +1019,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.0-rc2/protobuf-27.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.0-rc2/protobuf-27.0-rc2.tar.gz",
+        "sha256": "ada66bb00bee9dba5e288086f7e15311c2140aca75e8561352ee46646c1b0c60"
       },
       "dependencies": [
         "zlib"
@@ -1001,7 +1042,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.0-rc1/protobuf-27.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v27.0-rc1/protobuf-27.0-rc1.tar.gz",
+        "sha256": "ee79528aa438d1d65c98f6d0a7bbcf62f3dd1f3411c170118a5668b432040887"
       },
       "dependencies": [
         "zlib"
@@ -1023,7 +1065,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.1/protobuf-26.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.1/protobuf-26.1.tar.gz",
+        "sha256": "4fc5ff1b2c339fb86cd3a25f0b5311478ab081e65ad258c6789359cd84d421f8"
       },
       "dependencies": [
         "zlib"
@@ -1045,7 +1088,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.0/protobuf-26.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.0/protobuf-26.0.tar.gz",
+        "sha256": "e32100a8013870d24ffc37dad6781a61e5d0c99501bcb04d39c340a1c44a8e63"
       },
       "dependencies": [
         "zlib"
@@ -1067,7 +1111,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.0-rc3/protobuf-26.0-rc3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.0-rc3/protobuf-26.0-rc3.tar.gz",
+        "sha256": "74be2b20bb38e5f91e60da19ec4bf59b877ff7583907446cc2080c05aebc60e7"
       },
       "dependencies": [
         "zlib"
@@ -1089,7 +1134,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.0-rc2/protobuf-26.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.0-rc2/protobuf-26.0-rc2.tar.gz",
+        "sha256": "002b7ac93e86fb00437a2d94fdbc65b2b952112b2820f084ff5a7396248aea9c"
       },
       "dependencies": [
         "zlib"
@@ -1111,7 +1157,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.0-rc1/protobuf-26.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v26.0-rc1/protobuf-26.0-rc1.tar.gz",
+        "sha256": "8d8f46e645bbc1194e0a410ca416ad023dc0b483e6bc8a5353e1edc9a156805d"
       },
       "dependencies": [
         "zlib"
@@ -1133,7 +1180,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.8/protobuf-25.8.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.8/protobuf-25.8.tar.gz",
+        "sha256": "15a034460107cf403338c34fa4e07df8ab4fda7ee2785bea83854d6fdd705c90"
       },
       "dependencies": [
         "zlib"
@@ -1155,7 +1203,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.7/protobuf-25.7.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.7/protobuf-25.7.tar.gz",
+        "sha256": "cc392ae718591c6108d743590b30c9c781a1ffe3d159e468a746bcb99ead834e"
       },
       "dependencies": [
         "zlib"
@@ -1177,7 +1226,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.6/protobuf-25.6.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.6/protobuf-25.6.tar.gz",
+        "sha256": "ecfeb9f673e63321b4871c1cee6b5adeb0ef711d08a0c5bb1945271767df65bf"
       },
       "dependencies": [
         "zlib"
@@ -1199,7 +1249,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.5/protobuf-25.5.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.5/protobuf-25.5.tar.gz",
+        "sha256": "3cf7d5b17c4ff04fe9f038104e9d0cae6da09b8ce271c13e44f8ac69f51e4e0f"
       },
       "dependencies": [
         "zlib"
@@ -1221,7 +1272,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.4/protobuf-25.4.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.4/protobuf-25.4.tar.gz",
+        "sha256": "af9236a5b5b0f641b20f5511c1e4527efa981ac91d7342c6b1033f4f03bc5d21"
       },
       "dependencies": [
         "zlib"
@@ -1243,7 +1295,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.3/protobuf-25.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.3/protobuf-25.3.tar.gz",
+        "sha256": "d19643d265b978383352b3143f04c0641eea75a75235c111cc01a1350173180e"
       },
       "dependencies": [
         "zlib"
@@ -1265,7 +1318,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.2/protobuf-25.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.2/protobuf-25.2.tar.gz",
+        "sha256": "8ff511a64fc46ee792d3fe49a5a1bcad6f7dc50dfbba5a28b0e5b979c17f9871"
       },
       "dependencies": [
         "zlib"
@@ -1287,7 +1341,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.1/protobuf-25.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.1/protobuf-25.1.tar.gz",
+        "sha256": "9bd87b8280ef720d3240514f884e56a712f2218f0d693b48050c836028940a42"
       },
       "dependencies": [
         "zlib"
@@ -1309,7 +1364,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.0/protobuf-25.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.0/protobuf-25.0.tar.gz",
+        "sha256": "7beed9c511d632cff7c22ac0094dd7720e550153039d5da7e059bcceb488474a"
       },
       "dependencies": [
         "zlib"
@@ -1331,7 +1387,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.0-rc2/protobuf-25.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.0-rc2/protobuf-25.0-rc2.tar.gz",
+        "sha256": "a5a78185ff58c58da834d2f3e753962ef1dbea93ce83dc339be166fbfd4a33de"
       },
       "dependencies": [
         "zlib"
@@ -1353,7 +1410,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.0-rc1/protobuf-25.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v25.0-rc1/protobuf-25.0-rc1.tar.gz",
+        "sha256": "88a724228593fb482dbb98fdce36156a91c41b96b54948e4b10f783a5a664479"
       },
       "dependencies": [
         "zlib"
@@ -1375,7 +1433,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.4/protobuf-24.4.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.4/protobuf-24.4.tar.gz",
+        "sha256": "616bb3536ac1fff3fb1a141450fa28b875e985712170ea7f1bfe5e5fc41e2cd8"
       },
       "dependencies": [
         "zlib"
@@ -1397,7 +1456,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.3/protobuf-24.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.3/protobuf-24.3.tar.gz",
+        "sha256": "07d69502e58248927b58c7d7e7424135272ba5b2852a753ab6b67e62d2d29355"
       },
       "dependencies": [
         "zlib"
@@ -1419,7 +1479,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.2/protobuf-24.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.2/protobuf-24.2.tar.gz",
+        "sha256": "39b52572da90ad54c883a828cb2ca68e5ac918aa75d36c3e55c9c76b94f0a4f7"
       },
       "dependencies": [
         "zlib"
@@ -1441,7 +1502,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.1/protobuf-24.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.1/protobuf-24.1.tar.gz",
+        "sha256": "0930b1a6eb840a2295dfcb13bb5736d1292c3e0d61a90391181399327be7d8f1"
       },
       "dependencies": [
         "zlib"
@@ -1463,7 +1525,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.0/protobuf-24.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.0/protobuf-24.0.tar.gz",
+        "sha256": "850357336189c470e429e9bdffca92229d8cd5b7f84aa2f3b4c5fdb80ce8351b"
       },
       "dependencies": [
         "zlib"
@@ -1485,7 +1548,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.0-rc3/protobuf-24.0-rc3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.0-rc3/protobuf-24.0-rc3.tar.gz",
+        "sha256": "7162c236fa644fa810195a92b4c723067f2597f9c3825e1738830181f8e2707f"
       },
       "dependencies": [
         "zlib"
@@ -1507,7 +1571,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.0-rc2/protobuf-24.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.0-rc2/protobuf-24.0-rc2.tar.gz",
+        "sha256": "c035970284dfe5417b6271490f49cc424948b886b56906c6ccb1b0d5a9e8cb14"
       },
       "dependencies": [
         "zlib"
@@ -1529,7 +1594,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.0-rc1/protobuf-24.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v24.0-rc1/protobuf-24.0-rc1.tar.gz",
+        "sha256": "276aa6d06ebab50c1045153d7ade83138c49e69119870d5c62c4f1dd9bbb2f2d"
       },
       "dependencies": [
         "zlib"
@@ -1551,7 +1617,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.4/protobuf-23.4.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.4/protobuf-23.4.tar.gz",
+        "sha256": "a700a49470d301f1190a487a923b5095bf60f08f4ae4cac9f5f7c36883d17971"
       },
       "dependencies": [
         "zlib"
@@ -1573,7 +1640,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.3/protobuf-23.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.3/protobuf-23.3.tar.gz",
+        "sha256": "3a5f47ad3aa10192c5577ff086b24b9739a36937c34ceab6db912a16a3ef7f8e"
       },
       "dependencies": [
         "zlib"
@@ -1595,7 +1663,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.2/protobuf-23.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.2/protobuf-23.2.tar.gz",
+        "sha256": "ddf8c9c1ffccb7e80afd183b3bd32b3b62f7cc54b106be190bf49f2bc09daab5"
       },
       "dependencies": [
         "zlib"
@@ -1617,7 +1686,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.1/protobuf-23.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.1/protobuf-23.1.tar.gz",
+        "sha256": "72bae766561149f8507a81647f91fc519d2a60309613f004ed307cb5f9b1242b"
       },
       "dependencies": [
         "zlib"
@@ -1639,7 +1709,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.0/protobuf-23.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.0/protobuf-23.0.tar.gz",
+        "sha256": "b29fc5fc13926f347b7a8b676ae1e63f7ccdb92c2fc8ca326bc3a883dcc168ac"
       },
       "dependencies": [
         "zlib"
@@ -1661,7 +1732,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.0-rc3/protobuf-23.0-rc3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.0-rc3/protobuf-23.0-rc3.tar.gz",
+        "sha256": "bf1733aa6eb7725e91085d7d28c24717550884330bd3bf52b81cfce888da74ff"
       },
       "dependencies": [
         "zlib"
@@ -1683,7 +1755,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.0-rc2/protobuf-23.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.0-rc2/protobuf-23.0-rc2.tar.gz",
+        "sha256": "5b1c190c76db49da5714682ff53dcabd9d4d47cc577fc9070c1aa9a68cc0dc99"
       },
       "dependencies": [
         "zlib"
@@ -1705,7 +1778,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.0-rc1/protobuf-23.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v23.0-rc1/protobuf-23.0-rc1.tar.gz",
+        "sha256": "9ed985680571e56c76b2d5eb64f73114360d25ea97ed07ba413d8e7aa2a89191"
       },
       "dependencies": [
         "zlib"
@@ -1727,7 +1801,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.5/protobuf-22.5.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.5/protobuf-22.5.tar.gz",
+        "sha256": "26859db86e2516bf447b5c73ad484c72016376dad179d96591d489911e09cdc2"
       },
       "dependencies": [
         "zlib"
@@ -1749,7 +1824,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.4/protobuf-22.4.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.4/protobuf-22.4.tar.gz",
+        "sha256": "518978c930ce1cede2e48e698e9933e92946c002477748c3c54f0ddf21b31608"
       },
       "dependencies": [
         "zlib"
@@ -1771,7 +1847,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.3/protobuf-22.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.3/protobuf-22.3.tar.gz",
+        "sha256": "4101e11ef41afa91cac1bd95483cb781626781ae1a331501ed8379f2d82ca9bc"
       },
       "dependencies": [
         "zlib"
@@ -1793,7 +1870,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.2/protobuf-22.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.2/protobuf-22.2.tar.gz",
+        "sha256": "1ff680568f8e537bb4be9813bac0c1d87848d5be9d000ebe30f0bc2d7aabe045"
       },
       "dependencies": [
         "zlib"
@@ -1815,7 +1893,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.1/protobuf-22.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.1/protobuf-22.1.tar.gz",
+        "sha256": "d0454de964d49aacc5473f894afd58ef9f61698cc39e644d465d60adf5fd5ba5"
       },
       "dependencies": [
         "zlib"
@@ -1837,7 +1916,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.0/protobuf-22.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.0/protobuf-22.0.tar.gz",
+        "sha256": "e340f39fad1e35d9237540bcd6a2592ccac353e5d21d0f0521f6ab77370e0142"
       },
       "dependencies": [
         "zlib"
@@ -1859,7 +1939,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.0-rc3/protobuf-22.0-rc3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.0-rc3/protobuf-22.0-rc3.tar.gz",
+        "sha256": "950b045c45792a41bd899058b21123f6f4589f59d01aa2b16550eb42c7ab86de"
       },
       "dependencies": [
         "zlib"
@@ -1881,7 +1962,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.0-rc2/protobuf-22.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v22.0-rc2.tar.gz",
+        "sha256": "4d9f024ce9b1651535f243e05e2aee8df57177f2ed4cf63d5989082a096cafb5"
       },
       "dependencies": [
         "zlib"
@@ -1903,7 +1985,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v22.0-rc1/protobuf-22.0-rc1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v22.0-rc1.tar.gz",
+        "sha256": "3c656cdf1705d663740fdb3e18b4973f1442cb8bd3460f6dde9eec8db97793d7"
       },
       "dependencies": [
         "zlib"
@@ -1925,7 +2008,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.12/protobuf-21.12.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.12/protobuf-cpp-3.21.12.tar.gz",
+        "sha256": "4eab9b524aa5913c6fffb20b2a8abf5ef7f95a80bc0701f3a6dbb4c607f73460"
       },
       "dependencies": [
         "zlib"
@@ -1947,7 +2031,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.11/protobuf-21.11.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.11/protobuf-all-21.11.tar.gz",
+        "sha256": "f045f136e61e367a9436571b6676b94e5e16631a06c864146688c3aaf7df794b"
       },
       "dependencies": [
         "zlib"
@@ -1969,7 +2054,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.10/protobuf-21.10.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.10/protobuf-cpp-3.21.10.tar.gz",
+        "sha256": "7482ebfa862b1691cac2cb02ea1ffc56ff7f82c928dc876360f35579423c1465"
       },
       "dependencies": [
         "zlib"
@@ -1991,7 +2077,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.9/protobuf-21.9.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.9/protobuf-cpp-3.21.9.tar.gz",
+        "sha256": "bddc5dd16da45c89a510704683e02ba08c30af78fe092d255cf25b9b01259405"
       },
       "dependencies": [
         "zlib"
@@ -2013,7 +2100,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.8/protobuf-21.8.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.8/protobuf-cpp-3.21.8.tar.gz",
+        "sha256": "f6251f2d00aad41b34c1dfa3d752713cb1bb1b7020108168a4deaa206ba8ed42"
       },
       "dependencies": [
         "zlib"
@@ -2035,7 +2123,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.7/protobuf-21.7.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.7/protobuf-cpp-3.21.7.tar.gz",
+        "sha256": "70de993af0b4f2ddacce59e62ba6d7b7e48faf48beb1b0d5f1ac0e1fb0a68423"
       },
       "dependencies": [
         "zlib"
@@ -2057,7 +2146,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.6/protobuf-21.6.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.6/protobuf-cpp-3.21.6.tar.gz",
+        "sha256": "a3c4c104b98a21a577ce5ecc0d9b9f43a359b917d0bcf69467b70dc27416dfdc"
       },
       "dependencies": [
         "zlib"
@@ -2079,7 +2169,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.5/protobuf-21.5.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.5/protobuf-cpp-3.21.5.tar.gz",
+        "sha256": "58c8a18b4ec22655535c493155c5465a8903e8249094ceead87e00763bdbc44f"
       },
       "dependencies": [
         "zlib"
@@ -2101,7 +2192,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.4/protobuf-21.4.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.4/protobuf-cpp-3.21.4.tar.gz",
+        "sha256": "a9fd8043fef746e8d8cca9f023fb7ba6d3d102eab6dd35a04ce7157d1928726b"
       },
       "dependencies": [
         "zlib"
@@ -2123,7 +2215,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.3/protobuf-21.3.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.3/protobuf-cpp-3.21.3.tar.gz",
+        "sha256": "c98a4f17ed57e9e4dafc4a52e76ee012f9a6a13750488b20b4c370a3eb1561fc"
       },
       "dependencies": [
         "zlib"
@@ -2145,7 +2238,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.2/protobuf-21.2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.2/protobuf-cpp-3.21.2.tar.gz",
+        "sha256": "c8944d00f72d850c91f1873213b09724c74a798ba3d5c23dc3c39f279a25c7d4"
       },
       "dependencies": [
         "zlib"
@@ -2167,7 +2261,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.1/protobuf-21.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.1/protobuf-cpp-3.21.1.tar.gz",
+        "sha256": "9ccabf07bd087bca3bb37067e04bf1d7377f0d60311cf3d2aa88e7af4c49a177"
       },
       "dependencies": [
         "zlib"
@@ -2189,7 +2284,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0/protobuf-21.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0/protobuf-cpp-3.21.0.tar.gz",
+        "sha256": "28e74a8a241a91c0a6aec997d0d6efda9bc0baa0ed7acfaf392555b88bca8b7c"
       },
       "dependencies": [
         "zlib"
@@ -2211,7 +2307,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0-rc2/protobuf-21.0-rc2.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v21.0-rc2.tar.gz",
+        "sha256": "7cc4d2030d5af4f698904920d68b6af9892dc8fca4d5119d4f230462e4c78d1a"
       },
       "dependencies": [
         "zlib"
@@ -2233,117 +2330,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0-rc1/protobuf-21.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.20.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.20.3/protobuf-3.20.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.20.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.20.2/protobuf-3.20.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.20.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.20.1/protobuf-3.20.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.20.1-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.20.1-rc1/protobuf-3.20.1-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.20.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protobuf-3.20.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v21.0-rc1/protobuf-cpp-3.21.0-rc-1.tar.gz",
+        "sha256": "6ea3a63784ee8ea94e8284795084814dcf8b536b4c348222bfdac62b1f7a6d20"
       },
       "dependencies": [
         "zlib"
@@ -2365,2031 +2353,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0-rc2/protobuf-3.20.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.20.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0-rc1/protobuf-3.20.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.6",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.6/protobuf-3.19.6.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.5",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.5/protobuf-3.19.5.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.4",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.4/protobuf-3.19.4.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.3/protobuf-3.19.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.2/protobuf-3.19.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.1/protobuf-3.19.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.0/protobuf-3.19.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.0-rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.0-rc2/protobuf-3.19.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.19.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.19.0-rc1/protobuf-3.19.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.18.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.18.3/protobuf-3.18.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.18.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.18.2/protobuf-3.18.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.18.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.18.1/protobuf-3.18.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.18.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.18.0/protobuf-3.18.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.18.0-rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.18.0-rc2/protobuf-3.18.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.18.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.18.0-rc1/protobuf-3.18.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.17.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.17.3/protobuf-3.17.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.17.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.17.2/protobuf-3.17.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.17.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.17.1/protobuf-3.17.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.17.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.17.0/protobuf-3.17.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.17.0-rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.17.0-rc2/protobuf-3.17.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.17.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.17.0-rc1/protobuf-3.17.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.16.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.16.3/protobuf-3.16.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.16.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.16.1/protobuf-3.16.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.16.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.16.0/protobuf-3.16.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.16.0-rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.16.0-rc2/protobuf-3.16.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.16.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.16.0-rc1/protobuf-3.16.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.8",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.8/protobuf-3.15.8.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.7",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.7/protobuf-3.15.7.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.6",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.6/protobuf-3.15.6.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.5",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.5/protobuf-3.15.5.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.4",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.4/protobuf-3.15.4.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.3/protobuf-3.15.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.2/protobuf-3.15.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.1/protobuf-3.15.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.0/protobuf-3.15.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.0-rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.0-rc2/protobuf-3.15.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.15.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.15.0-rc1/protobuf-3.15.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.14.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.14.0/protobuf-3.14.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.14.0-rc3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.14.0-rc3/protobuf-3.14.0-rc3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.14.0-rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.14.0-rc2/protobuf-3.14.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.14.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.14.0-rc1/protobuf-3.14.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.13.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.13.0/protobuf-3.13.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.13.0-rc3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.13.0-rc3/protobuf-3.13.0-rc3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.12.4",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.12.4/protobuf-3.12.4.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.12.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.12.3/protobuf-3.12.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.12.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.12.2/protobuf-3.12.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.12.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.12.1/protobuf-3.12.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.12.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.12.0/protobuf-3.12.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.12.0-rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.12.0-rc2/protobuf-3.12.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.12.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.12.0-rc1/protobuf-3.12.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.4",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.11.4/protobuf-3.11.4.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.11.3/protobuf-3.11.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.11.2/protobuf-3.11.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.11.1/protobuf-3.11.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.11.0/protobuf-3.11.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.0-rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.11.0-rc2/protobuf-3.11.0-rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.11.0-rc1/protobuf-3.11.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.10.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.10.1/protobuf-3.10.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.10.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.10.0/protobuf-3.10.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.10.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.10.0-rc1/protobuf-3.10.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.9.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.9.2/protobuf-3.9.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.9.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.9.1/protobuf-3.9.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.9.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.9.0/protobuf-3.9.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.9.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.9.0-rc1/protobuf-3.9.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.8.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.8.0/protobuf-3.8.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.8.0-rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.8.0-rc1/protobuf-3.8.0-rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.7.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.7.1/protobuf-3.7.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.7.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0/protobuf-3.7.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.7.0-rc.3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0-rc.3/protobuf-3.7.0-rc.3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.7.0rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0rc2/protobuf-3.7.0rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.7.0rc1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0rc1/protobuf-3.7.0rc1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.6.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/protobuf-3.6.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.6.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.6.0/protobuf-3.6.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.5.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.5.1/protobuf-3.5.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.5.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.5.0/protobuf-3.5.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.4.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.4.1/protobuf-3.4.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.4.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.4.0/protobuf-3.4.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.3.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.3.0/protobuf-3.3.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.2.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.2.0/protobuf-3.2.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.2.0rc2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.2.0rc2/protobuf-3.2.0rc2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.1.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.1.0/protobuf-3.1.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.1/protobuf-3.1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.2/protobuf-3.0.2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0/protobuf-3.0.0.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0-beta-4",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-beta-4/protobuf-3.0.0-beta-4.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0-beta-3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-beta-3/protobuf-3.0.0-beta-3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0-beta-2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-beta-2/protobuf-3.0.0-beta-2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0-beta-1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-beta-1/protobuf-3.0.0-beta-1.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0-alpha-3",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-alpha-3/protobuf-3.0.0-alpha-3.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0-alpha-2",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-alpha-2/protobuf-3.0.0-alpha-2.tar.gz"
-      },
-      "dependencies": [
-        "zlib"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-Dprotobuf_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.0-alpha-1",
-      "description": "Protocol Buffers data serialization",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v3.0.0-alpha-1/protobuf-3.0.0-alpha-1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v3.20.0-rc2.tar.gz",
+        "sha256": "19d1e6ea7d58ec0964aa616042c359a1d7b9e5d2517d6c9b69335fcebd16bd9c"
       },
       "dependencies": [
         "zlib"
@@ -4411,7 +2376,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v2.6.1/protobuf-2.6.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v2.6.1/protobuf-2.6.1.tar.gz",
+        "sha256": "dbbd7bdd2381633995404de65a945ff1a7610b0da14593051b4738c90c6dd164"
       },
       "dependencies": [
         "zlib"
@@ -4433,7 +2399,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v2.6.0/protobuf-2.6.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v2.6.0/protobuf-2.6.0.tar.gz",
+        "sha256": "cd087148a8651aaaf49e6e47df9491f3cd4cc58d3add0ac7d7b834ad808f4f13"
       },
       "dependencies": [
         "zlib"
@@ -4455,7 +2422,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v2.5.0/protobuf-2.5.0.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v2.5.0/protobuf-2.5.0.tar.gz",
+        "sha256": "c55aa3dc538e6fd5eaf732f4eb6b98bdcb7cedb5b91d3b5bdcf29c98c293f58e"
       },
       "dependencies": [
         "zlib"
@@ -4477,7 +2445,8 @@
       "description": "Protocol Buffers data serialization",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v2.4.1/protobuf-2.4.1.tar.gz"
+        "url": "https://github.com/protocolbuffers/protobuf/releases/download/v2.4.1/protobuf-2.4.1.tar.gz",
+        "sha256": "eac6969b617f397247e805267da2b0db3ff9e5a9163b123503a192fbb5776567"
       },
       "dependencies": [
         "zlib"

@@ -25,7 +25,23 @@
     "-Dwrap_mode=nodownload",
     "-Dtests=disabled",
     "-Dfreetype=enabled",
-    "-Dfontconfig=enabled"
+    "-Dfontconfig=enabled",
+    "-Dauto_features=disabled",
+    "-Dzlib=enabled",
+    "-Dpng=enabled"
   ],
-  "env": {}
+  "configure_args_darwin": [
+    "-Dwrap_mode=nodownload",
+    "-Dtests=disabled",
+    "-Dfreetype=enabled",
+    "-Dfontconfig=enabled",
+    "-Dauto_features=disabled",
+    "-Dzlib=enabled",
+    "-Dpng=enabled",
+    "-Dquartz=enabled"
+  ],
+  "env": {},
+  "patches": [
+    "cairo-no-lzo.patch"
+  ]
 }

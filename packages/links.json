@@ -18,7 +18,7 @@
   "env": {},
   "build_commands": [
     "sed -i.orig 's/strchr(/(strchr)(/g' ftp.c",
-    "./configure --prefix=$TSI_INSTALL_DIR --without-x --without-directfb --without-libevent",
+    "./configure --prefix=$TSI_INSTALL_DIR --without-x --without-directfb --without-libevent --without-gpm --without-brotli --without-zstd --without-bzip2 --without-lzma --without-lzip",
     "make",
     "make install"
   ]

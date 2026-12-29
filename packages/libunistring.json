@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/libunistring/libunistring-1.3.tar.xz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/libunistring/libunistring-1.3.tar.xz",
+      "https://ftpmirror.gnu.org/gnu/libunistring/libunistring-1.3.tar.xz"
+    ],
     "sha256": "f245786c831d25150f3dfb4317cda1acc5e3f79a5da4ad073ddca58886569527"
   },
   "dependencies": [],

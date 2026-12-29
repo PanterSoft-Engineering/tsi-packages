@@ -23,5 +23,8 @@
     "-DCMAKE_BUILD_TYPE=Release",
     "-DENABLE_SSL=ON"
   ],
-  "env": {}
+  "env": {},
+  "platforms": [
+    "none"
+  ]
 }

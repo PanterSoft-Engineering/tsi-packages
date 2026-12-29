@@ -39,7 +39,8 @@
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
         "-DROCKSDB_BUILD_SHARED=OFF",
-        "-DFAIL_ON_WARNINGS=OFF"
+        "-DFAIL_ON_WARNINGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -81,7 +82,8 @@
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
         "-DROCKSDB_BUILD_SHARED=OFF",
-        "-DFAIL_ON_WARNINGS=OFF"
+        "-DFAIL_ON_WARNINGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -122,7 +124,8 @@
         "-DWITH_ZLIB=ON",
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
-        "-DROCKSDB_BUILD_SHARED=OFF"
+        "-DROCKSDB_BUILD_SHARED=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -163,7 +166,8 @@
         "-DWITH_ZLIB=ON",
         "-DWITH_ZSTD=ON",
         "-DWITH_BZ2=ON",
-        "-DROCKSDB_BUILD_SHARED=OFF"
+        "-DROCKSDB_BUILD_SHARED=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -172,7 +176,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v10.6.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v10.6.2.tar.gz",
+        "sha256": "14c619b8a10f994aa6061bd12182b20270c4c27c2f3d9cb4376d57f3cd1c5d7f"
       },
       "dependencies": [
         "snappy",
@@ -191,7 +196,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -200,7 +206,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v10.5.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v10.5.1.tar.gz",
+        "sha256": "7ec942baab802b2845188d02bc5d4e42c29236e61bcbc08f5b3a6bdd92290c22"
       },
       "dependencies": [
         "snappy",
@@ -219,7 +226,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -228,7 +236,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v10.4.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v10.4.2.tar.gz",
+        "sha256": "afccfab496556904900afacf7d99887f1d50cb893e5d2288bd502db233adacac"
       },
       "dependencies": [
         "snappy",
@@ -247,7 +256,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -256,7 +266,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v10.2.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v10.2.1.tar.gz",
+        "sha256": "d1ddfd3551e649f7e2d180d5a6a006d90cfde56dcfe1e548c58d95b7f1c87049"
       },
       "dependencies": [
         "snappy",
@@ -275,7 +286,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -284,7 +296,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v10.1.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v10.1.3.tar.gz",
+        "sha256": "df44cbca43d2002726ebbdd5caeae1701dcdf0500d4c2065d6fca261b4706a37"
       },
       "dependencies": [
         "snappy",
@@ -303,7 +316,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -312,7 +326,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v10.0.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v10.0.1.tar.gz",
+        "sha256": "3fdc9ca996971c4c039959866382c4a3a6c8ade4abf888f3b2ff77153e07bf28"
       },
       "dependencies": [
         "snappy",
@@ -331,7 +346,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -340,7 +356,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.11.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.11.2.tar.gz",
+        "sha256": "0466a3c220464410687c45930f3fa944052229c894274fddb7d821397f2b8fba"
       },
       "dependencies": [
         "snappy",
@@ -359,7 +376,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -368,7 +386,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.10.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.10.0.tar.gz",
+        "sha256": "fdccab16133c9d927a183c2648bcea8d956fb41eb1df2aacaa73eb0b95e43724"
       },
       "dependencies": [
         "snappy",
@@ -387,7 +406,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -396,7 +416,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.9.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.9.3.tar.gz",
+        "sha256": "126c8409e98a3acea57446fb17faf22767f8ac763a4516288dd7c05422e33df2"
       },
       "dependencies": [
         "snappy",
@@ -415,7 +436,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -424,7 +446,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.8.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.8.4.tar.gz",
+        "sha256": "361aeaa07ceee64fb69c49daa94339db93a4200b321e20bd61c1fe311f8ba12b"
       },
       "dependencies": [
         "snappy",
@@ -443,7 +466,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -452,7 +476,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.7.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.7.4.tar.gz",
+        "sha256": "9b810c81731835fda0d4bbdb51d3199d901fa4395733ab63752d297da84c5a47"
       },
       "dependencies": [
         "snappy",
@@ -471,7 +496,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -480,7 +506,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.7.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.7.3.tar.gz",
+        "sha256": "acfabb989cbfb5b5c4d23214819b059638193ec33dad2d88373c46448d16d38b"
       },
       "dependencies": [
         "snappy",
@@ -499,7 +526,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -508,7 +536,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.6.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.6.2.tar.gz",
+        "sha256": "66f27ae174297cf669e71292bd6d9793b37a4efe34ba97a52c2fe711889f1693"
       },
       "dependencies": [
         "snappy",
@@ -527,7 +556,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -536,7 +566,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.6.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.6.1.tar.gz",
+        "sha256": "98cf497c1d6d0a927142d2002a0b6b4816a0998c74fda9ae7b1bdaf6b784e895"
       },
       "dependencies": [
         "snappy",
@@ -555,7 +586,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -564,7 +596,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.5.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.5.2.tar.gz",
+        "sha256": "b20780586d3df4a3c5bcbde341a2c1946b03d18237960bda5bc5e9538f42af40"
       },
       "dependencies": [
         "snappy",
@@ -583,7 +616,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -592,7 +626,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.4.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.4.0.tar.gz",
+        "sha256": "1f829976aa24b8ba432e156f52c9e0f0bd89c46dc0cc5a9a628ea70571c1551c"
       },
       "dependencies": [
         "snappy",
@@ -611,7 +646,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -620,7 +656,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.3.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.3.1.tar.gz",
+        "sha256": "e63f1be162998c0f49a538a7fe3fcac0e40cad77ee47d5592a65bca50f7c4620"
       },
       "dependencies": [
         "snappy",
@@ -639,7 +676,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -648,7 +686,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.2.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.2.1.tar.gz",
+        "sha256": "bb20fd9a07624e0dc1849a8e65833e5421960184f9c469d508b58ed8f40a780f"
       },
       "dependencies": [
         "snappy",
@@ -667,7 +706,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -676,7 +716,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.1.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.1.1.tar.gz",
+        "sha256": "54ca90dd782a988cd3ebc3e0e9ba9b4efd563d7eb78c5e690c2403f1b7d4a87a"
       },
       "dependencies": [
         "snappy",
@@ -695,7 +736,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -704,7 +746,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.1.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.1.0.tar.gz",
+        "sha256": "3c225e45bf6f6367cf5a4413f71abc4a3427627790e6d58c57adc2daa4b6309d"
       },
       "dependencies": [
         "snappy",
@@ -723,7 +766,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -732,7 +776,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.0.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.0.1.tar.gz",
+        "sha256": "766e976adc52a866b5b274ed0fef28ca890ad983081c0c56b460f53dc105e41d"
       },
       "dependencies": [
         "snappy",
@@ -751,7 +796,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -760,7 +806,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v9.0.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v9.0.0.tar.gz",
+        "sha256": "013aac178aa12837cbfa3b1e20e9e91ff87962ab7fdd044fd820e859f8964f9b"
       },
       "dependencies": [
         "snappy",
@@ -779,7 +826,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -788,7 +836,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.11.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.11.4.tar.gz",
+        "sha256": "1b84c7d7214360fd536349917c57ebd5030d5b4fc214a343ba628b0c6e3d2711"
       },
       "dependencies": [
         "snappy",
@@ -807,7 +856,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -816,7 +866,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.11.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.11.3.tar.gz",
+        "sha256": "3b51d1d907ea13fab430bf052618610994f08cd8ed0b1341c3e89fe02e199f8e"
       },
       "dependencies": [
         "snappy",
@@ -835,7 +886,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -844,7 +896,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.10.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.10.2.tar.gz",
+        "sha256": "44b6ec2f4723a0d495762da245d4a59d38704e0d9d3d31c45af4014bee853256"
       },
       "dependencies": [
         "snappy",
@@ -863,7 +916,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -872,7 +926,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.10.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.10.0.tar.gz",
+        "sha256": "2dc107551cc864dbcf7908fdee96f2318cbb680df2b3fe1f85b0d545c2b5673b"
       },
       "dependencies": [
         "snappy",
@@ -891,7 +946,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -900,7 +956,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.9.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.9.1.tar.gz",
+        "sha256": "c22d2097e7aa75629612fd020499bdae0d3e321c7bc4361960c42aaf9cbd6dc1"
       },
       "dependencies": [
         "snappy",
@@ -919,7 +976,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -928,7 +986,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.8.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.8.1.tar.gz",
+        "sha256": "056c7e21ad8ae36b026ac3b94b9d6e0fcc60e1d937fc80330921e4181be5c36e"
       },
       "dependencies": [
         "snappy",
@@ -947,7 +1006,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -956,7 +1016,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.7.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.7.3.tar.gz",
+        "sha256": "7d95aff5e6bcaaacad4dcaffbf7eb921d763e5f1fae840bce3e3083a60683e47"
       },
       "dependencies": [
         "snappy",
@@ -975,7 +1036,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -984,7 +1046,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.6.7.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.6.7.tar.gz",
+        "sha256": "cdb2fc3c6a556f20591f564cb8e023e56828469aa3f76e1d9535c443ba1f0c1a"
       },
       "dependencies": [
         "snappy",
@@ -1003,7 +1066,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1012,7 +1076,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.5.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.5.4.tar.gz",
+        "sha256": "d0c9a70a42d38c9684557ed4741910b5fea2ffbf95db8d52edfae1c03f1cc4e9"
       },
       "dependencies": [
         "snappy",
@@ -1031,7 +1096,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1040,7 +1106,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.5.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.5.3.tar.gz",
+        "sha256": "ed4230500b9ca20bc7918c32166b2d0d46a8695c59991821daa586d55689d785"
       },
       "dependencies": [
         "snappy",
@@ -1059,7 +1126,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1068,7 +1136,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.4.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.4.4.tar.gz",
+        "sha256": "7c24d0677c5bb94eeb1430ab7e03fff49f623bd8d9bfbfc138c826892dd450f4"
       },
       "dependencies": [
         "snappy",
@@ -1087,7 +1156,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1096,7 +1166,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.3.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.3.3.tar.gz",
+        "sha256": "554e3647bf7918c299c84c0bd14b7d341bc4fbbb5c797d6c74f7d33b8ac9825c"
       },
       "dependencies": [
         "snappy",
@@ -1115,7 +1186,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1124,7 +1196,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.3.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.3.2.tar.gz",
+        "sha256": "b55d6da6f562eb79bad7fdc9c368efc9ea4bfa239e69cead37923fc845a43fba"
       },
       "dependencies": [
         "snappy",
@@ -1143,7 +1216,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1152,7 +1226,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.1.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.1.1.tar.gz",
+        "sha256": "9102704e169cfb53e7724a30750eeeb3e71307663852f01fa08d5a320e6155a8"
       },
       "dependencies": [
         "snappy",
@@ -1171,7 +1246,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1180,7 +1256,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v8.0.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v8.0.0.tar.gz",
+        "sha256": "05ff6b0e89bffdf78b5a9d6fca46cb06bde6189f5787b9eeaef0511b782c1033"
       },
       "dependencies": [
         "snappy",
@@ -1199,7 +1276,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1208,7 +1286,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.10.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.10.2.tar.gz",
+        "sha256": "4619ae7308cd3d11cdd36f0bfad3fb03a1ad399ca333f192b77b6b95b08e2f78"
       },
       "dependencies": [
         "snappy",
@@ -1227,7 +1306,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1236,7 +1316,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.9.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.9.2.tar.gz",
+        "sha256": "886378093098a1b2521b824782db7f7dd86224c232cf9652fcaf88222420b292"
       },
       "dependencies": [
         "snappy",
@@ -1255,7 +1336,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1264,7 +1346,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.8.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.8.3.tar.gz",
+        "sha256": "b85408a374770897332bf15e51620a5f35720dd416a4749e3899057f9cfaf84d"
       },
       "dependencies": [
         "snappy",
@@ -1283,7 +1366,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1292,7 +1376,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.7.8.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.7.8.tar.gz",
+        "sha256": "ddfdb98a1d549e68724cc56a675f1697b2d9756cc181dfc98ff74001ab4baf50"
       },
       "dependencies": [
         "snappy",
@@ -1311,7 +1396,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1320,7 +1406,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.7.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.7.3.tar.gz",
+        "sha256": "b8ac9784a342b2e314c821f6d701148912215666ac5e9bdbccd93cf3767cb611"
       },
       "dependencies": [
         "snappy",
@@ -1339,7 +1426,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1348,7 +1436,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.7.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.7.2.tar.gz",
+        "sha256": "85ac702405568be4d3ad485fba81b39a5c3de956224c2583528e00ed77cf07fd"
       },
       "dependencies": [
         "snappy",
@@ -1367,7 +1456,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1376,7 +1466,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.6.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.6.0.tar.gz",
+        "sha256": "ee91f5043dc7d28b092a09800a12c011b099a5515ffb3939841b6fb0327d6eae"
       },
       "dependencies": [
         "snappy",
@@ -1395,7 +1486,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1404,7 +1496,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.5.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.5.3.tar.gz",
+        "sha256": "c9f8cb3f14622a9bb2ead81093720d0660784352f7f53f44a990dc850a0caca1"
       },
       "dependencies": [
         "snappy",
@@ -1423,7 +1516,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1432,7 +1526,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.4.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.4.5.tar.gz",
+        "sha256": "af237cbdde7b7b7a0ee8a5858e9d49ed71964801cf768052ce0cdfd302943cc2"
       },
       "dependencies": [
         "snappy",
@@ -1451,7 +1546,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1460,7 +1556,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.4.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.4.4.tar.gz",
+        "sha256": "285bb9cf00cc4fcb2097f8e263b77dfdbf61e42cf370847eceef7fea58754740"
       },
       "dependencies": [
         "snappy",
@@ -1479,7 +1576,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1488,7 +1586,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.4.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.4.3.tar.gz",
+        "sha256": "ca1fedc931d2232603a84db6120b6e9158bc1f14ef113291624dc357500e48ab"
       },
       "dependencies": [
         "snappy",
@@ -1507,7 +1606,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1516,7 +1616,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.3.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.3.1.tar.gz",
+        "sha256": "51a44b8f151d1a39793a8cf37d9de248b980f9aaed0c7bbeee06304e4d7b8d95"
       },
       "dependencies": [
         "snappy",
@@ -1535,7 +1636,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1544,7 +1646,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.2.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.2.2.tar.gz",
+        "sha256": "c4ea6bd2e3ffe3f0f8921c699234d59108c9122d61b0ba2aa78358642a7b614e"
       },
       "dependencies": [
         "snappy",
@@ -1563,7 +1666,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1572,7 +1676,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.1.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.1.2.tar.gz",
+        "sha256": "4dded5503a87098d55084dbb1f88eebbf1078ea4b827e9508fdb4c9fccb98977"
       },
       "dependencies": [
         "snappy",
@@ -1591,7 +1696,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1600,7 +1706,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.1.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.1.1.tar.gz",
+        "sha256": "a6dce3e1c73bfc9f526709339bd200055225a0e877837f9beecdfab00f861856"
       },
       "dependencies": [
         "snappy",
@@ -1619,7 +1726,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1628,7 +1736,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.0.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.0.4.tar.gz",
+        "sha256": "b1282e07a6b736c0d8c2a7ff69c5a53abbaac1ea6a8b3a07235370cb1f8eb160"
       },
       "dependencies": [
         "snappy",
@@ -1647,7 +1756,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1656,7 +1766,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.0.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.0.3.tar.gz",
+        "sha256": "85bcdcd4adcd77eed6748804d5672d5725b5d2a469694e2a3dbd21b175cf4fd2"
       },
       "dependencies": [
         "snappy",
@@ -1675,7 +1786,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1684,7 +1796,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.0.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.0.2.tar.gz",
+        "sha256": "d808c87074aef7a4ea8e329b1b3de718a95cf2895dbe606036d75e66af10d05a"
       },
       "dependencies": [
         "snappy",
@@ -1703,7 +1816,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1712,7 +1826,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v7.0.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v7.0.1.tar.gz",
+        "sha256": "f1547be4dd76ca30d74e8d1377b893d36ecb7b526ffd835638ad34feb79be174"
       },
       "dependencies": [
         "snappy",
@@ -1731,7 +1846,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1740,7 +1856,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.29.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.29.5.tar.gz",
+        "sha256": "ddbf84791f0980c0bbce3902feb93a2c7006f6f53bfd798926143e31d4d756f0"
       },
       "dependencies": [
         "snappy",
@@ -1759,7 +1876,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1768,7 +1886,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.29.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.29.4.tar.gz",
+        "sha256": "e93002ebf6250b0bdbde7ea81492bff562a88680bf3cf42b56c716b6e9c5c96b"
       },
       "dependencies": [
         "snappy",
@@ -1787,7 +1906,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1796,7 +1916,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.29.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.29.3.tar.gz",
+        "sha256": "724e4cba2db6668ff6a21ecabcce0782cd0c8e386796e7e9a14a8260e0600abd"
       },
       "dependencies": [
         "snappy",
@@ -1815,7 +1936,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1824,7 +1946,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.28.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.28.2.tar.gz",
+        "sha256": "186a833fa36e85bd9b0b7f0577c01da42d8de82115cc4df775befb03aff98485"
       },
       "dependencies": [
         "snappy",
@@ -1843,7 +1966,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1852,7 +1976,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.27.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.27.3.tar.gz",
+        "sha256": "ee29901749b9132692b26f0a6c1d693f47d1a9ed8e3771e60556afe80282bf58"
       },
       "dependencies": [
         "snappy",
@@ -1871,7 +1996,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1880,7 +2006,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.26.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.26.1.tar.gz",
+        "sha256": "5aeb94677bdd4ead46eb4cefc3dbb5943141fb3ce0ba627cfd8cbabeed6475e7"
       },
       "dependencies": [
         "snappy",
@@ -1899,7 +2026,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1908,7 +2036,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.26.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.26.0.tar.gz",
+        "sha256": "b793066463da71d31a46f31946e4fca435a7c3e73435e2bb1d062d95e0a20116"
       },
       "dependencies": [
         "snappy",
@@ -1927,7 +2056,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1936,7 +2066,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.25.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.25.3.tar.gz",
+        "sha256": "ba454cf196281441f205a009e74ca8023cff555cca55869471a59bb29316eb7e"
       },
       "dependencies": [
         "snappy",
@@ -1955,7 +2086,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1964,7 +2096,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.25.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.25.1.tar.gz",
+        "sha256": "a9eae1b29a1bf3ba3d5b5522f2766d4437563aa833496d64d0a47648343e3276"
       },
       "dependencies": [
         "snappy",
@@ -1983,7 +2116,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -1992,7 +2126,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.24.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.24.2.tar.gz",
+        "sha256": "cdecddd9dff271d8087b47f239e4f0dc96b6ff9b7da4dd7ccbbb109bd5db43d1"
       },
       "dependencies": [
         "snappy",
@@ -2011,7 +2146,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2020,7 +2156,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.23.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.23.3.tar.gz",
+        "sha256": "1617532c5c02af0f8922f91e09eb566a79dfeb67d254b3ecc6908b240b6822e9"
       },
       "dependencies": [
         "snappy",
@@ -2039,7 +2176,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2048,7 +2186,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.22.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.22.1.tar.gz",
+        "sha256": "2df8f34a44eda182e22cf84dee7a14f17f55d305ff79c06fb3cd1e5f8831e00d"
       },
       "dependencies": [
         "snappy",
@@ -2067,7 +2206,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2076,7 +2216,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.20.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.20.3.tar.gz",
+        "sha256": "c6502c7aae641b7e20fafa6c2b92273d935d2b7b2707135ebd9a67b092169dca"
       },
       "dependencies": [
         "snappy",
@@ -2095,7 +2236,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2104,7 +2246,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.19.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.19.3.tar.gz",
+        "sha256": "5c19ffefea2bbe4c275d0c60194220865f508f371c64f42e802b4a85f065af5b"
       },
       "dependencies": [
         "snappy",
@@ -2123,7 +2266,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2132,7 +2276,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.17.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.17.3.tar.gz",
+        "sha256": "bdd4790516f5ae17f83882dca1316f4dcaf4b245edbd641e7ec4ac3444c3c841"
       },
       "dependencies": [
         "snappy",
@@ -2151,7 +2296,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2160,7 +2306,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.16.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.16.4.tar.gz",
+        "sha256": "fbad8fba3a05bf0363e29b8b6c9be7f267b74f479d495f2ca1ab80b760942f3d"
       },
       "dependencies": [
         "snappy",
@@ -2179,7 +2326,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2188,7 +2336,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.16.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.16.3.tar.gz",
+        "sha256": "cb253ba05d5ef2d9ed54248a407b5b8a4d5cbe20147f594f503123e96abd3b26"
       },
       "dependencies": [
         "snappy",
@@ -2207,7 +2356,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2216,7 +2366,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.15.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.15.5.tar.gz",
+        "sha256": "d7b994e1eb4dff9dfefcd51a63f86630282e1927fc42a300b93c573c853aa5d0"
       },
       "dependencies": [
         "snappy",
@@ -2235,7 +2386,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2244,7 +2396,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.15.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.15.4.tar.gz",
+        "sha256": "845bc4597c69797b6731fb592d4e6e8b7995573f8ad2eea5cd34128715db750f"
       },
       "dependencies": [
         "snappy",
@@ -2263,7 +2416,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2272,7 +2426,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.15.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.15.2.tar.gz",
+        "sha256": "79d554d8a109575f80d827026ecd2fca50b7f79b0af3d0c376afb755db465d4e"
       },
       "dependencies": [
         "snappy",
@@ -2291,7 +2446,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2300,7 +2456,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.14.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.14.6.tar.gz",
+        "sha256": "fa61c55735a4911f36001a98aa2f5df1ffe4b019c492133d0019f912191209ce"
       },
       "dependencies": [
         "snappy",
@@ -2319,7 +2476,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2328,7 +2486,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.14.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.14.5.tar.gz",
+        "sha256": "885399c11e303d3fa46e75d75e97a97a7eeaa71304e7f5c069590161dbbcff0d"
       },
       "dependencies": [
         "snappy",
@@ -2347,7 +2506,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2356,7 +2516,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.13.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.13.3.tar.gz",
+        "sha256": "b86741983c5842716128efc2eecc1a2f3bc86ba5125cf3111fb58d26fb195ff0"
       },
       "dependencies": [
         "snappy",
@@ -2375,7 +2536,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2384,7 +2546,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.12.7.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.12.7.tar.gz",
+        "sha256": "fee38528108b6b49f813b9f055584b123ff0debbc3f39584d4a663c46075a6e9"
       },
       "dependencies": [
         "snappy",
@@ -2403,7 +2566,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2412,7 +2576,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.12.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.12.6.tar.gz",
+        "sha256": "32b1b3b6ea67ab5de52f505d193a132b209846a37785e37e3afc118d50a384ec"
       },
       "dependencies": [
         "snappy",
@@ -2431,7 +2596,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2440,7 +2606,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.11.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.11.6.tar.gz",
+        "sha256": "7ff7cb277cad1dc4d1516c61470816e21c7c6e4dbb9a6e517dd590f2f2732b56"
       },
       "dependencies": [
         "snappy",
@@ -2459,7 +2626,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2468,7 +2636,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.11.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.11.4.tar.gz",
+        "sha256": "6793ef000a933af4a834b59b0cd45d3a03a3aac452a68ae669fb916ddd270532"
       },
       "dependencies": [
         "snappy",
@@ -2487,7 +2656,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2496,7 +2666,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.10.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.10.2.tar.gz",
+        "sha256": "514b315c64159dd767bbbf6430d33313903c0c9240d4249bddead5c4297d128f"
       },
       "dependencies": [
         "snappy",
@@ -2515,7 +2686,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2524,7 +2696,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.10.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.10.1.tar.gz",
+        "sha256": "d573d2f15cdda883714f7e0bc87b814a8d4a53a82edde558f08f940e905541ee"
       },
       "dependencies": [
         "snappy",
@@ -2543,7 +2716,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2552,7 +2726,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.8.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.8.1.tar.gz",
+        "sha256": "ca192a06ed3bcb9f09060add7e9d0daee1ae7a8705a3d5ecbe41867c5e2796a2"
       },
       "dependencies": [
         "snappy",
@@ -2571,7 +2746,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2580,7 +2756,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.7.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.7.3.tar.gz",
+        "sha256": "c4d1397b58e4801b5fd7c3dd9175e6ae84541119cbebb739fe17d998f1829e81"
       },
       "dependencies": [
         "snappy",
@@ -2599,7 +2776,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2608,7 +2786,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.6.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/refs/tags/v6.6.4.tar.gz",
+        "sha256": "feab859ee355fbe7beffd7085904b63f560417f450f83cc34310e6dadff936f6"
       },
       "dependencies": [
         "snappy",
@@ -2627,7 +2806,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2636,7 +2816,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.6.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.6.3.tar.gz",
+        "sha256": "619a962a491323bc79921f6cb2ac46bd291c08abe7307dc3626820e6fe3639a3"
       },
       "dependencies": [
         "snappy",
@@ -2655,7 +2836,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2664,7 +2846,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.5.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.5.3.tar.gz",
+        "sha256": "6dc023a11d61d00c8391bd44f26ba7db06c44be228c10b552edc84e02d7fbde2"
       },
       "dependencies": [
         "snappy",
@@ -2683,7 +2866,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2692,7 +2876,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.5.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.5.2.tar.gz",
+        "sha256": "a923e36aa1cdd1429ae93a0b26baf477c714060ce7dd1c52e873754e1468d7ff"
       },
       "dependencies": [
         "snappy",
@@ -2711,7 +2896,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2720,7 +2906,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.4.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.4.6.tar.gz",
+        "sha256": "540bbf9369a31e0891fcb4056a36ffa439c59fc179aa0b1f46e3478417f97643"
       },
       "dependencies": [
         "snappy",
@@ -2739,7 +2926,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2748,7 +2936,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.3.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.3.6.tar.gz",
+        "sha256": "9878beb4e9b74a5f0d9500772235a39066fd019ba7af9ae6afe483ca713e3c7c"
       },
       "dependencies": [
         "snappy",
@@ -2767,7 +2956,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2776,7 +2966,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.2.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.2.4.tar.gz",
+        "sha256": "7f34d1b55501f5273d11cd064bd34aef87c51ff114452968b86457f06cdb8ced"
       },
       "dependencies": [
         "snappy",
@@ -2795,7 +2986,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2804,7 +2996,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.2.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.2.2.tar.gz",
+        "sha256": "3e7365cb2a35982e95e5e5dd0b3352dc78573193dafca02788572318c38483fb"
       },
       "dependencies": [
         "snappy",
@@ -2823,7 +3016,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2832,7 +3026,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.1.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.1.2.tar.gz",
+        "sha256": "df93f3b66caa1cbe1c2862c99c33e18a5c5b24a64fb51dfe8ef805e3c9fd1cad"
       },
       "dependencies": [
         "snappy",
@@ -2851,7 +3046,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2860,7 +3056,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.1.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.1.1.tar.gz",
+        "sha256": "f98abad7feeb40a0a77de4b3b7a58e70c9cd7f2780c40d9bd268adb12f095ee3"
       },
       "dependencies": [
         "snappy",
@@ -2879,7 +3076,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2888,7 +3086,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.0.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.0.2.tar.gz",
+        "sha256": "89e0832f1fb00ac240a9438d4bbdae37dd3e52f7c15c3f646dc26887da16f342"
       },
       "dependencies": [
         "snappy",
@@ -2907,7 +3106,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2916,7 +3116,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v6.0.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v6.0.1.tar.gz",
+        "sha256": "9a9aca15bc3617729d976ceb98f6cbd64c6c25c4d92f374b4897aa2d2faa07cf"
       },
       "dependencies": [
         "snappy",
@@ -2935,7 +3136,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2944,7 +3146,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.18.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.18.4.tar.gz",
+        "sha256": "f7751266ebc031403037d16ab4f89e136696f4018e0b1451f3bd1fcc6d033a80"
       },
       "dependencies": [
         "snappy",
@@ -2963,7 +3166,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -2972,7 +3176,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.18.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.18.3.tar.gz",
+        "sha256": "7fb6738263d3f2b360d7468cf2ebe333f3109f3ba1ff80115abd145d75287254"
       },
       "dependencies": [
         "snappy",
@@ -2991,7 +3196,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3000,7 +3206,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.17.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.17.2.tar.gz",
+        "sha256": "101f05858650a810c90e4872338222a1a3bf3b24de7b7d74466814e6a95c2d28"
       },
       "dependencies": [
         "snappy",
@@ -3019,7 +3226,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3028,7 +3236,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.16.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.16.6.tar.gz",
+        "sha256": "f0739edce1707568bdfb36a77638fd5bae287ca21763ce3e56cf0bfae8fff033"
       },
       "dependencies": [
         "snappy",
@@ -3047,7 +3256,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3056,7 +3266,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.15.10.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.15.10.tar.gz",
+        "sha256": "26d5d4259fa352ae1604b5b4d275f947cacc006f4f7d2ef0b815056601b807c0"
       },
       "dependencies": [
         "snappy",
@@ -3075,7 +3286,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3084,7 +3296,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.14.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.14.3.tar.gz",
+        "sha256": "c7019a645fc23df0adfe97ef08e793a36149bff2f57ef3b6174cbb0c8c9867b1"
       },
       "dependencies": [
         "snappy",
@@ -3103,7 +3316,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3112,7 +3326,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.14.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.14.2.tar.gz",
+        "sha256": "25a5a087891681c7399f3558bc3da78e1a88937ef0a4e7454452e9cba11bf391"
       },
       "dependencies": [
         "snappy",
@@ -3131,7 +3346,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3140,7 +3356,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.13.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.13.4.tar.gz",
+        "sha256": "a1e1df858124961d9211134c98925cd478fd1c1863d38685fd74f42c44b656c2"
       },
       "dependencies": [
         "snappy",
@@ -3159,7 +3376,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3168,7 +3386,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.13.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.13.3.tar.gz",
+        "sha256": "a5bff08010041bb28eaad062e7c4b6963f1dbed2c71078d39587fc3e2a250cbe"
       },
       "dependencies": [
         "snappy",
@@ -3187,7 +3406,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3196,7 +3416,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.13.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.13.2.tar.gz",
+        "sha256": "3e2846dc360f370249c79e0e0ff9b7e4122b0abdf8f9c1f656ecbdd09bf3bf55"
       },
       "dependencies": [
         "snappy",
@@ -3215,7 +3436,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3224,7 +3446,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.13.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.13.1.tar.gz",
+        "sha256": "a99bf51e1da76d8b6487c1dd694311f4e26031071be7802e76fb926154ff33d2"
       },
       "dependencies": [
         "snappy",
@@ -3243,7 +3466,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3252,7 +3476,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.12.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.12.5.tar.gz",
+        "sha256": "97ee9a0162bca38c0d303f7d4f3965337155eb74efd6270224a1d13e267dd7c8"
       },
       "dependencies": [
         "snappy",
@@ -3271,7 +3496,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3280,7 +3506,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.12.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.12.4.tar.gz",
+        "sha256": "6e8d0844adc37da331844ac4b21ae33ba1f5265d8914c745760d9209a57e9cc9"
       },
       "dependencies": [
         "snappy",
@@ -3299,7 +3526,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3308,7 +3536,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.12.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.12.2.tar.gz",
+        "sha256": "39e0517be20b6f22e9f95e9fbb15fbf2ca59cc57ae94ebb1119a579755e1fed5"
       },
       "dependencies": [
         "snappy",
@@ -3327,7 +3556,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3336,7 +3566,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.11.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.11.3.tar.gz",
+        "sha256": "7ad637ae3223df1a2d617373e46249c820f8e1eba4804abbcb944d34be40d004"
       },
       "dependencies": [
         "snappy",
@@ -3355,7 +3586,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3364,7 +3596,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.11.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.11.2.tar.gz",
+        "sha256": "f9e08951c78c81a453ae7e55c9e04cabe3cfcf121bbc56c1554fae581a800a5c"
       },
       "dependencies": [
         "snappy",
@@ -3383,7 +3616,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3392,7 +3626,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.10.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.10.4.tar.gz",
+        "sha256": "84242197aa396cd36b104cba27eb4f2ae949c9c4112270ec29ccef947297e742"
       },
       "dependencies": [
         "snappy",
@@ -3411,7 +3646,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3420,7 +3656,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.10.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.10.3.tar.gz",
+        "sha256": "ca83e444f42df39e8641c7d1e7e0aaa8835cf7fd4fd7441e763c511785ada34f"
       },
       "dependencies": [
         "snappy",
@@ -3439,7 +3676,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3448,7 +3686,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.10.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.10.2.tar.gz",
+        "sha256": "939a50281372f60b0c36054b7ff32b7b5a745ebc76db9b70c4eed56647de178c"
       },
       "dependencies": [
         "snappy",
@@ -3467,7 +3706,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3476,7 +3716,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.9.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.9.2.tar.gz",
+        "sha256": "784023d5fea572e860938ec9041e064c9ca529a129574d7fccb74618c7e0dad8"
       },
       "dependencies": [
         "snappy",
@@ -3495,7 +3736,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3504,7 +3746,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.8.8.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.8.8.tar.gz",
+        "sha256": "16d6de983fe6f1649356975c0a1f74feb994f2fc1de1961e4d6998c8d61e3ef9"
       },
       "dependencies": [
         "snappy",
@@ -3523,7 +3766,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3532,7 +3776,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.8.7.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.8.7.tar.gz",
+        "sha256": "4edc86a51bf7bd0ca1c4eb6c41b89b2e58e535ac74ec9b92b62866957abc4152"
       },
       "dependencies": [
         "snappy",
@@ -3551,7 +3796,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3560,7 +3806,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.8.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.8.6.tar.gz",
+        "sha256": "d6fe7596d195447749ee5cd9d34d340cd1fb6fa62a04ea07b0aaeeda110e3a49"
       },
       "dependencies": [
         "snappy",
@@ -3579,7 +3826,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3588,7 +3836,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.8.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.8.tar.gz",
+        "sha256": "d8361d19b3d3e5d7a97c6427b7e39d136541dd88ee58b239ee730bb506a6c9f2"
       },
       "dependencies": [
         "snappy",
@@ -3607,7 +3856,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3616,7 +3866,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.7.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.7.5.tar.gz",
+        "sha256": "c3f7437605b34cd7c5ebc2bdfda06df2ac131a01a3634cb94e467fb89f994dbd"
       },
       "dependencies": [
         "snappy",
@@ -3635,7 +3886,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3644,7 +3896,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.7.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.7.3.tar.gz",
+        "sha256": "4868cc95ab9b5dafd7c25f7ffb9fc1c70090fad688e339bfd9180ebb0734ea48"
       },
       "dependencies": [
         "snappy",
@@ -3663,7 +3916,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3672,7 +3926,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.7.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.7.2.tar.gz",
+        "sha256": "5b90c2ab6881f2f81db454eb044e79e0b78cb5e18b92b4afcb294d196a649806"
       },
       "dependencies": [
         "snappy",
@@ -3691,7 +3946,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3700,7 +3956,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.7.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.7.1.tar.gz",
+        "sha256": "a15393af1cae8935cee5d77f3fff74e12b1f46a4521e99b3c335bc1fe48fbd00"
       },
       "dependencies": [
         "snappy",
@@ -3719,7 +3976,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3728,7 +3986,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.6.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.6.2.tar.gz",
+        "sha256": "3a60b97749170c199e941662211c771e3a9f0cc75c78190586098120b874e6e1"
       },
       "dependencies": [
         "snappy",
@@ -3747,7 +4006,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3756,7 +4016,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.6.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.6.1.tar.gz",
+        "sha256": "9165c3d032d0578536aaaf80e7986ca0cc3491a1c5e644038697f2d3cdfc7c93"
       },
       "dependencies": [
         "snappy",
@@ -3775,7 +4036,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3784,7 +4046,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.5.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.5.6.tar.gz",
+        "sha256": "433b3e13afd9c0296f4ff1d81669fb53f1b2dca325bfdf7e57f30b9bda5b0f35"
       },
       "dependencies": [
         "snappy",
@@ -3803,7 +4066,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3812,7 +4076,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.5.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.5.5.tar.gz",
+        "sha256": "ecbb9adf4624c959c7c87df6818e412ffd43dece11bbf2f1ed9950af9db52d9f"
       },
       "dependencies": [
         "snappy",
@@ -3831,7 +4096,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3840,7 +4106,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.5.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.5.4.tar.gz",
+        "sha256": "304422087a266e1cb5fbfd06b51f1324b9c659fcc803dc7c99586d3b913727a4"
       },
       "dependencies": [
         "snappy",
@@ -3859,7 +4126,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3868,7 +4136,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.5.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.5.3.tar.gz",
+        "sha256": "a6fce56d0a2192553ddf6f11f11671776ceb99c3d41853b6483da37fe5945a63"
       },
       "dependencies": [
         "snappy",
@@ -3887,7 +4156,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3896,7 +4166,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.5.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.5.2.tar.gz",
+        "sha256": "c505d8b4aab235346f5555f00a900a45d4912ba902b49228acbcbc61d50163e7"
       },
       "dependencies": [
         "snappy",
@@ -3915,7 +4186,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3924,7 +4196,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.5.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.5.1.tar.gz",
+        "sha256": "b8d8848bc2fd08905c034e5fb4d471fe137237825a19dfbe251d23b25df1ed3b"
       },
       "dependencies": [
         "snappy",
@@ -3943,7 +4216,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3952,7 +4226,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.4.10.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.4.10.tar.gz",
+        "sha256": "fc119bd79695de1f54e5c8af2c303060b998baebd2e16e01e05b1ff825618287"
       },
       "dependencies": [
         "snappy",
@@ -3971,7 +4246,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -3980,7 +4256,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.4.7.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.4.7.tar.gz",
+        "sha256": "c8253fb121b24cbac69820d23ea5e3638a4da2001665e180c2b76f656ddf9031"
       },
       "dependencies": [
         "snappy",
@@ -3999,7 +4276,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4008,7 +4286,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.4.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.4.6.tar.gz",
+        "sha256": "999aa15b12e55b8217446361df739cf31b952706c96c44db6cf0863d5e1368f7"
       },
       "dependencies": [
         "snappy",
@@ -4027,7 +4306,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4036,7 +4316,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.4.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.4.5.tar.gz",
+        "sha256": "fa19f671811959c13d62539f1e10a68ed0542dd512a46a2853b5dabc6bdbc8b5"
       },
       "dependencies": [
         "snappy",
@@ -4055,7 +4336,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4064,7 +4346,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.3.6.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.3.6.tar.gz",
+        "sha256": "125db540f266949927f1f0c0fec96808d964d3d2eca76132511cec8b72028490"
       },
       "dependencies": [
         "snappy",
@@ -4083,7 +4366,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4092,7 +4376,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.3.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.3.5.tar.gz",
+        "sha256": "4d927072dc9243d35cc16ee59495645e4b7e963e5b4459f39a6619ad79c9e989"
       },
       "dependencies": [
         "snappy",
@@ -4111,7 +4396,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4120,7 +4406,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.3.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.3.4.tar.gz",
+        "sha256": "4e49c70dd7a0f67c23d3ea989da1affc52bcfbda52dd6d0c3419a503f6a3baaa"
       },
       "dependencies": [
         "snappy",
@@ -4139,7 +4426,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4148,7 +4436,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.3.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.3.3.tar.gz",
+        "sha256": "0a0e060310c0a210abe2a20a602dbf242b1873a19dbfcc768489cf4c90d2059b"
       },
       "dependencies": [
         "snappy",
@@ -4167,7 +4456,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4176,7 +4466,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.2.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.2.1.tar.gz",
+        "sha256": "cb27afeaa3dea4369e7b982ce336c16ec2848879e7275043b94e9b42570158ec"
       },
       "dependencies": [
         "snappy",
@@ -4195,7 +4486,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4204,7 +4496,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.1.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.1.4.tar.gz",
+        "sha256": "3ee7e791d12d5359d0cf61c8c22713811dfda024afdd724cdf66ca022992be35"
       },
       "dependencies": [
         "snappy",
@@ -4223,7 +4516,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4232,7 +4526,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.1.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.1.2.tar.gz",
+        "sha256": "b0ba1cd2eba224228d2c1336fd0216e365ee41ff9c1029582fe41daa46d0abe1"
       },
       "dependencies": [
         "snappy",
@@ -4251,7 +4546,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4260,7 +4556,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.0.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.0.2.tar.gz",
+        "sha256": "5e39d2131ebdb92c30eda3d32861f489f4843fad50cc2fbd5d234bc4415948ca"
       },
       "dependencies": [
         "snappy",
@@ -4279,7 +4576,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4288,7 +4586,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v5.0.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v5.0.1.tar.gz",
+        "sha256": "a47c6ed3bbc80c3564bf77aa9c482cec2d35cec20693d48354722e6b3051324e"
       },
       "dependencies": [
         "snappy",
@@ -4307,7 +4606,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4316,7 +4616,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.13.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.13.5.tar.gz",
+        "sha256": "3384655107f59a6ee9a52a54d0631d9ae96c722e411bafe6c4547ec4fc201534"
       },
       "dependencies": [
         "snappy",
@@ -4335,7 +4636,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4344,7 +4646,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.11.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.11.2.tar.gz",
+        "sha256": "9374be06fdfccbbdbc60de90b72b5db7040e1bc4e12532e4c67aaec8181b45be"
       },
       "dependencies": [
         "snappy",
@@ -4363,7 +4666,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4372,7 +4676,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.9.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.9.tar.gz",
+        "sha256": "7c96c7e7facc11c15f57c608a3b256af79283accb5988d7b2f4f810e29c68c0b"
       },
       "dependencies": [
         "snappy",
@@ -4391,7 +4696,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4400,7 +4706,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.8.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.8.tar.gz",
+        "sha256": "dd129782c32adc80a1201c727a05e2f6d637c71941a4f797fb39e2ebe279415d"
       },
       "dependencies": [
         "snappy",
@@ -4419,7 +4726,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4428,7 +4736,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.6.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.6.1.tar.gz",
+        "sha256": "b6cf3d99b552fb5daae4710952640810d3d810aa677821a9c7166a870669c572"
       },
       "dependencies": [
         "snappy",
@@ -4447,7 +4756,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4456,7 +4766,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.5.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.5.1.tar.gz",
+        "sha256": "c6a23a82352dd6bb6bd580db51beafe4c5efa382b16b722c100ce2e7d1a5e497"
       },
       "dependencies": [
         "snappy",
@@ -4475,7 +4786,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4484,7 +4796,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.4.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.4.1.tar.gz",
+        "sha256": "de66814668f7517b83cbdb1ef491a474a6e5278d0f464c03b36eaf3f847d2079"
       },
       "dependencies": [
         "snappy",
@@ -4503,7 +4816,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4512,7 +4826,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.3.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.3.1.tar.gz",
+        "sha256": "853935ddb4df7cce0b89d0684e107348a49c25aa05f1e00866a99eaf3cabb97a"
       },
       "dependencies": [
         "snappy",
@@ -4531,7 +4846,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4540,7 +4856,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.2.tar.gz",
+        "sha256": "83d89ca5b7574328b2380132413ba1e1e6fe5688d1cf1c85f1d2910d93e68f4c"
       },
       "dependencies": [
         "snappy",
@@ -4559,7 +4876,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4568,7 +4886,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.1.tar.gz",
+        "sha256": "4455836284279c5a5cf22017d3f15893ee6bbf2a61a7244902667df0485f0fe7"
       },
       "dependencies": [
         "snappy",
@@ -4587,7 +4906,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4596,7 +4916,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v4.0.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v4.0.tar.gz",
+        "sha256": "4447d780d2f7ab1e9ad0a1b7515bb321c7b87744017ae041ee67d468ce6e7e5d"
       },
       "dependencies": [
         "snappy",
@@ -4615,7 +4936,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4624,7 +4946,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.13.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.13.1.tar.gz",
+        "sha256": "87929a973d7bf68b88770dde7fffc50915b4d278fb9562f7e702e059ce0be0c1"
       },
       "dependencies": [
         "snappy",
@@ -4643,7 +4966,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4652,7 +4976,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.12.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.12.1.tar.gz",
+        "sha256": "c789ae8689dcd02721c89a7e7c713748ecc31487e6072a92f42d24e7e793762f"
       },
       "dependencies": [
         "snappy",
@@ -4671,63 +4996,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.2",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.11.2.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.11.1",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.11.1.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4736,7 +5006,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.11.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.11.tar.gz",
+        "sha256": "e99f895efd0417992f7491572bb0be4c31fba3a17776ebbbdf3b632fb5641696"
       },
       "dependencies": [
         "snappy",
@@ -4755,35 +5026,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.10.2",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.10.2.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4792,7 +5036,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.10.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.10.tar.gz",
+        "sha256": "69014675eb1bd517c21ef92eac067cf3ac010ee6103bffccec11ceb771c4f7b7"
       },
       "dependencies": [
         "snappy",
@@ -4811,35 +5056,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.9.1",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.9.1.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4848,7 +5066,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.8.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.8.tar.gz",
+        "sha256": "84e9ad48be18f9e0e4ec65f5306d8e3c941c196f066f360769b7d9abf964ad43"
       },
       "dependencies": [
         "snappy",
@@ -4867,7 +5086,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4876,7 +5096,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.7.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.7.tar.gz",
+        "sha256": "68ba054b5d52fffc1a8e7778a4fd2c32cadf1d43777195caa2b1307f3dafc776"
       },
       "dependencies": [
         "snappy",
@@ -4895,35 +5116,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.6.2",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.6.2.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4932,7 +5126,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.6.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.6.1.tar.gz",
+        "sha256": "1f523f0c97f9ef56bf0c9b24bf0832681756db7ff7bd65ed34448599735ccf35"
       },
       "dependencies": [
         "snappy",
@@ -4951,35 +5146,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.5.1",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.5.1.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -4988,7 +5156,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.5.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.5.tar.gz",
+        "sha256": "c099f09f3db3633b3897b8d33c0f7a9ce7ccc954c74e109a584d652b95d9f529"
       },
       "dependencies": [
         "snappy",
@@ -5007,7 +5176,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5016,7 +5186,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.4.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.4.tar.gz",
+        "sha256": "e0c6afce4cd4d0a065780a94c0b39a633647e4aee625d5cbbb3f2341c51373ef"
       },
       "dependencies": [
         "snappy",
@@ -5035,7 +5206,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5044,7 +5216,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.3.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.3.tar.gz",
+        "sha256": "9b68eab18e5e8f947a8546217f889173ef9fb62fec6d0e260b3ea00c78781e6e"
       },
       "dependencies": [
         "snappy",
@@ -5063,7 +5236,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5072,7 +5246,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.2.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.2.tar.gz",
+        "sha256": "0a36721ee8b2cb1a80ecd5c4a8d716fed7079e7536226e6a3c71bf4758a3eedf"
       },
       "dependencies": [
         "snappy",
@@ -5091,7 +5266,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     },
@@ -5100,7 +5276,8 @@
       "description": "Persistent key-value store",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.1.tar.gz"
+        "url": "https://github.com/facebook/rocksdb/archive/v3.1.tar.gz",
+        "sha256": "fc50f9afcb945e76dcc32883e910801a8e57fef5eb69f915a373ba46746318eb"
       },
       "dependencies": [
         "snappy",
@@ -5119,63 +5296,8 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DWITH_TESTS=OFF",
         "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "3.0.fb",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v3.0.fb.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "2.8.fb",
-      "description": "Persistent key-value store",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/facebook/rocksdb/archive/v2.8.fb.tar.gz"
-      },
-      "dependencies": [
-        "snappy",
-        "zlib",
-        "lz4",
-        "zstd",
-        "bzip2"
-      ],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DWITH_TESTS=OFF",
-        "-DWITH_TOOLS=OFF",
-        "-DWITH_GFLAGS=OFF"
+        "-DWITH_GFLAGS=OFF",
+        "-DPORTABLE=1"
       ],
       "env": {}
     }

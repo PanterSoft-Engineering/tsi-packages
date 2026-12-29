@@ -12,7 +12,8 @@
     "expat",
     "zlib",
     "pcre2",
-    "utf8proc"
+    "utf8proc",
+    "sqlite"
   ],
   "build_dependencies": [
     "cmake",

@@ -19,9 +19,10 @@
     "--without-docs",
     "--without-libcurl",
     "--without-liblz4",
-    "--without-libuuid",
+    "--without-uuid",
     "--without-libsystemd",
-    "--without-libmicrohttpd"
+    "--without-libmicrohttpd",
+    "--without-nss"
   ],
   "env": {}
 }

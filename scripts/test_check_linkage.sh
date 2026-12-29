@@ -58,6 +58,23 @@ else
   fi
 fi
 
+# An absolute path to a library that is gone, and an @rpath nothing satisfies: coreutils' expr needed a removed
+# libgmp and the checker said all was well.
+if [ "$EXT" = dylib ]; then
+  G="$TMP/gone"; GB="$G/install/app-1.0/bin"; GL="$G/install/dep-1.0/lib"
+  mkdir -p "$GB" "$GL"
+  echo 'int dep(void); int main(void){return dep()-1;}' > "$TMP/main.c"
+  cc -dynamiclib -install_name "$GL/libdep.$EXT" -o "$GL/libdep.$EXT" "$TMP/dep.c"
+  cc -o "$GB/abs" "$TMP/main.c" -L"$GL" -ldep
+  cc -dynamiclib -install_name "@rpath/libdep2.$EXT" -o "$GL/libdep2.$EXT" "$TMP/dep.c"
+  cc -o "$GB/rp" "$TMP/main.c" -L"$GL" -ldep2 -Wl,-rpath,@loader_path/../../dep-1.0/lib
+  bash "$CHECKER" "$G" >"$TMP/out3" 2>&1 || { echo "FAIL: rejected programs that load"; cat "$TMP/out3"; exit 1; }
+  rm "${GL:?}"/*
+  if bash "$CHECKER" "$G" >"$TMP/out3" 2>&1; then echo "FAIL: passed programs whose library is gone"; exit 1; fi
+  grep -q 'bin/abs' "$TMP/out3" && grep -q 'bin/rp' "$TMP/out3" \
+    || { echo "FAIL: did not name both programs"; cat "$TMP/out3"; exit 1; }
+fi
+
 # A file with a relative install_name that nothing depends on is not a failure
 # (coreutils ships libstdbuf.so that way).
 if [ "$EXT" = dylib ]; then

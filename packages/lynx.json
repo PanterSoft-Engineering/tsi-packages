@@ -20,7 +20,10 @@
     "--with-ssl=$TSI_INSTALL_DIR",
     "--with-screen=ncursesw",
     "--with-zlib",
-    "--disable-nls"
+    "--disable-nls",
+    "--disable-idna",
+    "--without-brotli",
+    "--without-bzlib"
   ],
   "env": {}
 }

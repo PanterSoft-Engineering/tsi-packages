@@ -23,7 +23,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.9/onig-6.9.9.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.9/onig-6.9.9.tar.gz",
+        "sha256": "60162bd3b9fc6f4886d4c7a07925ffd374167732f55dce8c491bfd9cd818a6cf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -39,7 +40,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.8/onig-6.9.8.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.8/onig-6.9.8.tar.gz",
+        "sha256": "28cd62c1464623c7910565fb1ccaaa0104b2fe8b12bcd646e81f73b47535213e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -55,7 +57,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.7.1/onig-6.9.7.1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.7.1/onig-6.9.7.1.tar.gz",
+        "sha256": "6444204b9c34e6eb6c0b23021ce89a0370dad2b2f5c00cd44c342753e0b204d9"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -71,7 +74,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.7/onig-6.9.7.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.7/onig-6.9.7.tar.gz",
+        "sha256": "34274cd4d11b26413f99c212cf88d8782c4f699c8aba0a4a4772cc9b28043c7b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -87,7 +91,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.7_rc1/onig-6.9.7_rc1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.7_rc1/onig-6.9.7-rc1.tar.gz",
+        "sha256": "34274cd4d11b26413f99c212cf88d8782c4f699c8aba0a4a4772cc9b28043c7b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -103,7 +108,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6/onig-6.9.6.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6/onig-6.9.6.tar.gz",
+        "sha256": "bd0faeb887f748193282848d01ec2dad8943b5dfcb8dc03ed52dcc963549e819"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -119,7 +125,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6_rc4/onig-6.9.6_rc4.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6_rc4/onig-6.9.6-rc4.tar.gz",
+        "sha256": "42cbd5ac3eab72a0cc9ee1d8ad43c67ed29f5e2eb6abfa8511135b59c0623551"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -135,7 +142,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6_rc3/onig-6.9.6_rc3.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6_rc3/onig-6.9.6-rc3.tar.gz",
+        "sha256": "7764c11141c84f1a8fd6a20d1b292b06e830a97363bffd56eb675a4434413235"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -151,7 +159,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6_rc2/onig-6.9.6_rc2.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6_rc2/onig-6.9.6-rc2.tar.gz",
+        "sha256": "06229f2a8483617ccbb1dbaae65282d51397a9259a8acfb7f7b839dc09a38c7c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -167,23 +176,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6_rc1/onig-6.9.6_rc1.tar.gz"
-      },
-      "dependencies": [],
-      "build_dependencies": [
-        "make",
-        "coreutils"
-      ],
-      "build_system": "autotools",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "6.9.5_rev1",
-      "description": "Regular expressions library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rev1/onig-6.9.5_rev1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.6_rc1/onig-6.9.6-rc1.tar.gz",
+        "sha256": "ab103d46b0d8458dced1aac921fb5d6886241a07298933d258345ba90c7f1b2d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -199,7 +193,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5/onig-6.9.5.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5/onig-6.9.5.tar.gz",
+        "sha256": "2f25cc3165e6da4b12dcabdb6b77c48f436d835e127ec2e3cad7abae9ea8e9a6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -215,7 +210,25 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rc2/onig-6.9.5_rc2.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rc2/onig-6.9.5-rc2.tar.gz",
+        "sha256": "2f25cc3165e6da4b12dcabdb6b77c48f436d835e127ec2e3cad7abae9ea8e9a6"
+      },
+      "dependencies": [],
+      "build_dependencies": [
+        "make",
+        "coreutils"
+      ],
+      "build_system": "autotools",
+      "configure_args": [],
+      "env": {}
+    },
+    {
+      "version": "6.9.5_rev1",
+      "description": "Regular expressions library",
+      "source": {
+        "type": "tarball",
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rev1/onig-6.9.5_rev1.tar.gz",
+        "sha256": "d33c849d1672af227944878cefe0a8fcf26fc62bedba32aa517f2f63c314a99e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -231,7 +244,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rc1/onig-6.9.5_rc1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.5_rc1/onig-6.9.5-rc1.tar.gz",
+        "sha256": "f5c5cc0afa264351be25cf731627d9457711089472d4014093c0fca7fcb79a5b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -247,7 +261,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.4/onig-6.9.4.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.4/onig-6.9.4.tar.gz",
+        "sha256": "4669d22ff7e0992a7e93e116161cac9c0949cd8960d1c562982026726f0e6d53"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -263,7 +278,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.4_rc3/onig-6.9.4_rc3.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.4_rc3/onig-6.9.4-rc3.tar.gz",
+        "sha256": "4b99eeba31768829b1002efbc034cad22a3723b890d24965f2fcb44c37cfd6b8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -279,7 +295,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.4_rc2/onig-6.9.4_rc2.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.4_rc2/onig-6.9.4-rc2.tar.gz",
+        "sha256": "849d17d2b39d42311a509f3cada24dea975387f4f4aa51d63bc657f2f09732c0"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -295,7 +312,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.4_rc1/onig-6.9.4_rc1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.4_rc1/onig-6.9.4-rc1.tar.gz",
+        "sha256": "a2000ffba476841b683871bb0847260b3692fe232d8a203038c6a5cc01e17cd5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -311,7 +329,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.3/onig-6.9.3.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.3/onig-6.9.3.tar.gz",
+        "sha256": "ab5992a76b7ab2185b55f3aacc1b0df81132c947b3d594f82eb0b41cf219725f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -327,7 +346,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.2/onig-6.9.2.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.2/onig-6.9.2.tar.gz",
+        "sha256": "db7addb196ecb34e9f38d8f9c97b29a3e962c0e17ea9636127b3e3c42f24976a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -343,7 +363,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.2_rc3/onig-6.9.2_rc3.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.2_rc3/onig-6.9.2-rc3.tar.gz",
+        "sha256": "db7addb196ecb34e9f38d8f9c97b29a3e962c0e17ea9636127b3e3c42f24976a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -359,7 +380,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.2_rc2/onig-6.9.2_rc2.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.2_rc2/onig-6.9.2-rc2.tar.gz",
+        "sha256": "ff074c7cfb3ef488a99873aae9bf9492af1f48ce0b3100ad5719efccfb75e44f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -375,7 +397,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.2_rc1/onig-6.9.2_rc1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.2_rc1/onig-6.9.2-rc1.tar.gz",
+        "sha256": "d0290e9a8ed23935ecb81408b04889d5671e5c5fbf4f0e67863659b217c6862c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -391,7 +414,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.1/onig-6.9.1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.1/onig-6.9.1.tar.gz",
+        "sha256": "c7c3feb7be45a5cc9f2dec239b4a317a422e6ffea299cf91ffab1b926633ea12"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -407,7 +431,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.0/onig-6.9.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.0/onig-6.9.0.tar.gz",
+        "sha256": "91bfb25e050ce3c301483204dd3f0d03a7c05472e20d48fe227a383d4534e7c9"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -423,7 +448,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.8.2/onig-6.8.2.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.8.2/onig-6.8.2.tar.gz",
+        "sha256": "adeada5f6b54c2a6f58ff021831a01b18a62b55ea9935e972e36ebb19e7c4903"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -439,7 +465,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.8.1/onig-6.8.1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.8.1/onig-6.8.1.tar.gz",
+        "sha256": "ddc8f551feecc0172aacf2f188d096134b8c8a21ede88a312f3a81871b7d7445"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -455,7 +482,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.8.0/onig-6.8.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.8.0/onig-6.8.0.tar.gz",
+        "sha256": "c9cd7b50f96460a8f5823f5916f57038c24cfb0d8e3bb86b8bb8b990daa4755c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -471,7 +499,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.7.1/onig-6.7.1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.7.1/onig-6.7.1.tar.gz",
+        "sha256": "81ffafde8f34e6e692c57ec654bf9716ae9b35828ffcb787399259fc0d5564b4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -487,7 +516,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.7.0/onig-6.7.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.7.0/onig-6.7.0.tar.gz",
+        "sha256": "32d73c37d3c350b16287d86288f4bc98b95467fc37091cbcade60d83b01da073"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -503,7 +533,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.6.1/onig-6.6.1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.6.1/onig-6.6.1.tar.gz",
+        "sha256": "8f9731f9e48666236a1678e2b4ead69be682eefba3983a714b6b57cf5ee14372"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -519,7 +550,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.6.0/onig-6.6.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.6.0/onig-6.6.0.tar.gz",
+        "sha256": "a2da05e61f2872f3af3c384e40618510a478c813c3a9eeff9c33c41e3909169d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -535,7 +567,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.5.0/onig-6.5.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.5.0/onig-6.5.0.tar.gz",
+        "sha256": "fc78898665dea1e2fbeda0609074ff76f5ef2001907f6184468c752eb52a3ed4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -551,7 +584,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.4.0/onig-6.4.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.4.0/onig-6.4.0.tar.gz",
+        "sha256": "cf43ddc5167aea260c4297c76b0dd5e1e6d67aa39319db667347d4d0706ff695"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -567,7 +601,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.3.0/onig-6.3.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.3.0/onig-6.3.0.tar.gz",
+        "sha256": "1fee95d51aa359e9a9498617358236a3c92d8213c8b3f4400a0873cf7c99e731"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -583,7 +618,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.2.0/onig-6.2.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.2.0/onig-6.2.0.tar.gz",
+        "sha256": "6561637f340c6cae468aa4df45c7a4d8525fad65495b0dcef72d749aa8733a4b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -599,7 +635,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.1.3/onig-6.1.3.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.1.3/onig-6.1.3.tar.gz",
+        "sha256": "480c850cd7c7f2fcaad0942b4a488e2af01fbb8e65375d34908f558b432725cf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -615,7 +652,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.1.2/onig-6.1.2.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.1.2/onig-6.1.2.tar.gz",
+        "sha256": "3dcd221c2c89d7c4a44921cc49ee9f4f4948b1e63cd29426b7b412e3f6dfa85c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -631,7 +669,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.1.1/onig-6.1.1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.1.1/onig-6.1.1.tar.gz",
+        "sha256": "b9cf2eefef5105820c97f94a2ccd12ed8aa274a576ccdaaed3c632a2aa0d0f04"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -647,7 +686,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.1.0/onig-6.1.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.1.0/onig-6.1.0.tar.gz",
+        "sha256": "cf465feb7aff17e784a0d848bdad68846d4bffbb131e8f87976dcb16bd232144"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -663,7 +703,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v6.0.0/onig-6.0.0.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v6.0.0/onig-6.0.0.tar.gz",
+        "sha256": "0cd75738a938faff4a48c403fb171e128eb9bbd396621237716dbe98c3ecd1af"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -679,7 +720,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v5.9.6_p1/onig-5.9.6_p1.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v5.9.6_p1/onig-5.9.6_p1.tar.gz",
+        "sha256": "ac34ae0624296b59ff9ad9a2e93f2b1cdd775ca87057a42d27e551b7a76ff7b4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -695,7 +737,8 @@
       "description": "Regular expressions library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/kkos/oniguruma/releases/download/v5.9.6/onig-5.9.6.tar.gz"
+        "url": "https://github.com/kkos/oniguruma/releases/download/v5.9.6/onig-5.9.6.tar.gz",
+        "sha256": "d5642010336a6f68b7f2e34b1f1cb14be333e4d95c2ac02b38c162caf44e47a7"
       },
       "dependencies": [],
       "build_dependencies": [

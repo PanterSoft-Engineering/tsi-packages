@@ -13,7 +13,8 @@
         "zlib",
         "openssl",
         "curl",
-        "pcre2"
+        "pcre2",
+        "expat"
       ],
       "build_dependencies": [
         "pkg-config",
@@ -26,7 +27,8 @@
         "--with-curl",
         "--with-libpcre",
         "--without-tcltk",
-        "--with-zlib"
+        "--with-zlib",
+        "--with-expat"
       ],
       "env": {
         "NO_GETTEXT": "YesPlease"
@@ -47,7 +49,8 @@
         "zlib",
         "openssl",
         "curl",
-        "pcre2"
+        "pcre2",
+        "expat"
       ],
       "build_dependencies": [
         "pkg-config",
@@ -60,7 +63,8 @@
         "--with-curl",
         "--with-libpcre",
         "--without-tcltk",
-        "--with-zlib"
+        "--with-zlib",
+        "--with-expat"
       ],
       "env": {
         "NO_GETTEXT": "YesPlease"
@@ -78,7 +82,8 @@
         "zlib",
         "openssl",
         "curl",
-        "pcre2"
+        "pcre2",
+        "expat"
       ],
       "build_dependencies": [
         "pkg-config",
@@ -91,7 +96,8 @@
         "--with-curl",
         "--with-libpcre",
         "--without-tcltk",
-        "--with-zlib"
+        "--with-zlib",
+        "--with-expat"
       ],
       "env": {
         "NO_GETTEXT": "YesPlease"
@@ -109,7 +115,8 @@
         "zlib",
         "openssl",
         "curl",
-        "pcre2"
+        "pcre2",
+        "expat"
       ],
       "build_dependencies": [
         "pkg-config",
@@ -122,7 +129,8 @@
         "--with-curl",
         "--with-libpcre",
         "--without-tcltk",
-        "--with-zlib"
+        "--with-zlib",
+        "--with-expat"
       ],
       "env": {
         "NO_GETTEXT": "YesPlease"
@@ -140,7 +148,8 @@
         "zlib",
         "openssl",
         "curl",
-        "pcre2"
+        "pcre2",
+        "expat"
       ],
       "build_dependencies": [
         "pkg-config",
@@ -153,7 +162,8 @@
         "--with-curl",
         "--with-libpcre",
         "--without-tcltk",
-        "--with-zlib"
+        "--with-zlib",
+        "--with-expat"
       ],
       "env": {
         "NO_GETTEXT": "YesPlease"

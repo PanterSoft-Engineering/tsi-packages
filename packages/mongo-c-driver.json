@@ -17,7 +17,8 @@
       "build_dependencies": [
         "cmake",
         "make",
-        "coreutils"
+        "coreutils",
+        "pkg-config"
       ],
       "build_system": "cmake",
       "cmake_args": [
@@ -49,7 +50,8 @@
       "build_dependencies": [
         "cmake",
         "make",
-        "coreutils"
+        "coreutils",
+        "pkg-config"
       ],
       "build_system": "cmake",
       "cmake_args": [
@@ -81,7 +83,8 @@
       "build_dependencies": [
         "cmake",
         "make",
-        "coreutils"
+        "coreutils",
+        "pkg-config"
       ],
       "build_system": "cmake",
       "cmake_args": [
@@ -113,7 +116,8 @@
       "build_dependencies": [
         "cmake",
         "make",
-        "coreutils"
+        "coreutils",
+        "pkg-config"
       ],
       "build_system": "cmake",
       "cmake_args": [

@@ -12,7 +12,8 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils"
+        "coreutils",
+        "pkg-config"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -31,7 +32,8 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils"
+        "coreutils",
+        "pkg-config"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -50,7 +52,8 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils"
+        "coreutils",
+        "pkg-config"
       ],
       "build_system": "autotools",
       "configure_args": [

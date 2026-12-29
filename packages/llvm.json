@@ -29,7 +29,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.7/llvm-project-21.1.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.7/llvm-project-21.1.7.src.tar.xz",
+        "sha256": "e5b65fd79c95c343bb584127114cb2d252306c1ada1e057899b6aacdd445899e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -51,7 +52,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.6/llvm-project-21.1.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.6/llvm-project-21.1.6.src.tar.xz",
+        "sha256": "ae67086eb04bed7ca11ab880349b5f1ab6f50e1b88cda376eaf8a845b935762b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -73,7 +75,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.5/llvm-project-21.1.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.5/llvm-project-21.1.5.src.tar.xz",
+        "sha256": "1794be4bf974e99a3fe1da4b2b9b1456c02ae9479c942f365441d8d207bd650c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -95,7 +98,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.4/llvm-project-21.1.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.4/llvm-project-21.1.4.src.tar.xz",
+        "sha256": "a01ad7e5167780c945871d75c0413081d12067607a6de5cf71dc3e8d1a82112c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -117,7 +121,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.3/llvm-project-21.1.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.3/llvm-project-21.1.3.src.tar.xz",
+        "sha256": "9c9db50d8046f668156d83f6b594631b4ca79a0d96e4f19bed9dc019b022e58f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -139,7 +144,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.2/llvm-project-21.1.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.2/llvm-project-21.1.2.src.tar.xz",
+        "sha256": "1a417d1c8faf8d93e73fec1cbb76d393ed3218974c2283c7bac9672d3d47c54b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -161,7 +167,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.1/llvm-project-21.1.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.1/llvm-project-21.1.1.src.tar.xz",
+        "sha256": "8863980e14484a72a9b7d2c80500e1749054d74f08f8c5102fd540a3c5ac9f8a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -183,7 +190,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.0/llvm-project-21.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.0/llvm-project-21.1.0.src.tar.xz",
+        "sha256": "1672e3efb4c2affd62dbbe12ea898b28a451416c7d95c1bd0190c26cbe878825"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -205,7 +213,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.8/llvm-project-20.1.8.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.8/llvm-project-20.1.8.src.tar.xz",
+        "sha256": "6898f963c8e938981e6c4a302e83ec5beb4630147c7311183cf61069af16333d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -227,7 +236,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.7/llvm-project-20.1.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.7/llvm-project-20.1.7.src.tar.xz",
+        "sha256": "cd8fd55d97ad3e360b1d5aaf98388d1f70dfffb7df36beee478be3b839ff9008"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -249,7 +259,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.6/llvm-project-20.1.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.6/llvm-project-20.1.6.src.tar.xz",
+        "sha256": "5c70549d524284c184fe9fbff862c3d2d7a61b787570611b5a30e5cc345f145e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -271,7 +282,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.5/llvm-project-20.1.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.5/llvm-project-20.1.5.src.tar.xz",
+        "sha256": "a069565cd1c6aee48ee0f36de300635b5781f355d7b3c96a28062d50d575fa3e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -293,7 +305,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.4/llvm-project-20.1.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.4/llvm-project-20.1.4.src.tar.xz",
+        "sha256": "a95365b02536ed4aef29b325c205dd89c268cba41503ab2fc05f81418613ab63"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -315,7 +328,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.3/llvm-project-20.1.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.3/llvm-project-20.1.3.src.tar.xz",
+        "sha256": "b6183c41281ee3f23da7fda790c6d4f5877aed103d1e759763b1008bdd0e2c50"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -337,7 +351,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.2/llvm-project-20.1.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.2/llvm-project-20.1.2.src.tar.xz",
+        "sha256": "f0a4a240aabc9b056142d14d5478bb6d962aeac549cbd75b809f5499240a8b38"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -359,7 +374,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.1/llvm-project-20.1.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.1/llvm-project-20.1.1.src.tar.xz",
+        "sha256": "4d5ebbd40ce1e984a650818a4bb5ae86fc70644dec2e6d54e78b4176db3332e0"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -381,7 +397,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.0/llvm-project-20.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.0/llvm-project-20.1.0.src.tar.xz",
+        "sha256": "4579051e3c255fb4bb795d54324f5a7f3ef79bd9181e44293d7ee9a7f62aad9a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -403,7 +420,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.7/llvm-project-19.1.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.7/llvm-project-19.1.7.src.tar.xz",
+        "sha256": "82401fea7b79d0078043f7598b835284d6650a75b93e64b6f761ea7b63097501"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -425,7 +443,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.6/llvm-project-19.1.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.6/llvm-project-19.1.6.src.tar.xz",
+        "sha256": "e3f79317adaa9196d2cfffe1c869d7c100b7540832bc44fe0d3f44a12861fa34"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -447,7 +466,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.5/llvm-project-19.1.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.5/llvm-project-19.1.5.src.tar.xz",
+        "sha256": "bd8445f554aae33d50d3212a15e993a667c0ad1b694ac1977f3463db3338e542"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -469,7 +489,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.4/llvm-project-19.1.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.4/llvm-project-19.1.4.src.tar.xz",
+        "sha256": "3aa2d2d2c7553164ad5c6f3b932b31816e422635e18620c9349a7da95b98d811"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -491,7 +512,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.3/llvm-project-19.1.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.3/llvm-project-19.1.3.src.tar.xz",
+        "sha256": "324d483ff0b714c8ce7819a1b679dd9e4706cf91c6caf7336dc4ac0c1d3bf636"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -513,7 +535,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.2/llvm-project-19.1.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.2/llvm-project-19.1.2.src.tar.xz",
+        "sha256": "3666f01fc52d8a0b0da83e107d74f208f001717824be0b80007f529453aa1e19"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -535,7 +558,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.1/llvm-project-19.1.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.1/llvm-project-19.1.1.src.tar.xz",
+        "sha256": "d40e933e2a208ee142898f85d886423a217e991abbcd42dd8211f507c93e1266"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -557,7 +581,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.0/llvm-project-19.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.0/llvm-project-19.1.0.src.tar.xz",
+        "sha256": "5042522b49945bc560ff9206f25fb87980a9b89b914193ca00d961511ff0673c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -579,7 +604,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.8/llvm-project-18.1.8.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.8/llvm-project-18.1.8.src.tar.xz",
+        "sha256": "0b58557a6d32ceee97c8d533a59b9212d87e0fc4d2833924eb6c611247db2f2a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -601,7 +627,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.7/llvm-project-18.1.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.7/llvm-project-18.1.7.src.tar.xz",
+        "sha256": "74446ab6943f686391954cbda0d77ae92e8a60c432eff437b8666e121d748ec4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -623,7 +650,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.6/llvm-project-18.1.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.6/llvm-project-18.1.6.src.tar.xz",
+        "sha256": "bd4b4cb6374bcd5fc5a3ba60cb80425d29da34f316b8821abc12c0db225cf6b4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -645,7 +673,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.5/llvm-project-18.1.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.5/llvm-project-18.1.5.src.tar.xz",
+        "sha256": "3591a52761a7d390ede51af01ea73abfecc4b1d16445f9d019b67a57edd7de56"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -667,7 +696,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.4/llvm-project-18.1.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.4/llvm-project-18.1.4.src.tar.xz",
+        "sha256": "2c01b2fbb06819a12a92056a7fd4edcdc385837942b5e5260b9c2c0baff5116b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -689,7 +719,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.3/llvm-project-18.1.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.3/llvm-project-18.1.3.src.tar.xz",
+        "sha256": "2929f62d69dec0379e529eb632c40e15191e36f3bd58c2cb2df0413a0dc48651"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -711,7 +742,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.2/llvm-project-18.1.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.2/llvm-project-18.1.2.src.tar.xz",
+        "sha256": "51073febd91d1f2c3b411d022695744bda322647e76e0b4eb1918229210c48d5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -733,7 +765,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.1/llvm-project-18.1.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.1/llvm-project-18.1.1.src.tar.xz",
+        "sha256": "8f34c6206be84b186b4b31f47e1b52758fa38348565953fad453d177ef34c0ad"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -755,7 +788,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.0/llvm-project-18.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.0/llvm-project-18.1.0.src.tar.xz",
+        "sha256": "758a048046ac5024f86c868bb17c631500eed8f8d2677ae6a72ab7ad01602277"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -777,7 +811,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.6/llvm-project-17.0.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.6/llvm-project-17.0.6.src.tar.xz",
+        "sha256": "58a8818c60e6627064f312dbf46c02d9949956558340938b71cf731ad8bc0813"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -799,7 +834,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.5/llvm-project-17.0.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.5/llvm-project-17.0.5.src.tar.xz",
+        "sha256": "95d7eff82945cf05c16a1851d7b391fc2da726b87c1138125e3b6e4d300ab834"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -821,7 +857,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.4/llvm-project-17.0.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.4/llvm-project-17.0.4.src.tar.xz",
+        "sha256": "a225eb96f52e7d8c6c275b351fcc66d7a21d925eecff53730900404f244ff16a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -843,7 +880,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.3/llvm-project-17.0.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.3/llvm-project-17.0.3.src.tar.xz",
+        "sha256": "be5a1e44d64f306bb44fce7d36e3b3993694e8e6122b2348608906283c176db8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -865,7 +903,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.2/llvm-project-17.0.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.2/llvm-project-17.0.2.src.tar.xz",
+        "sha256": "351562b14d42fcefcbf00cc1f327680a1062bbbf67a1e1ca6acb64c473b06394"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -887,7 +926,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.1/llvm-project-17.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.1/llvm-project-17.0.1.src.tar.xz",
+        "sha256": "b0e42aafc01ece2ca2b42e3526f54bebc4b1f1dc8de6e34f46a0446a13e882b9"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -909,7 +949,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.6/llvm-project-16.0.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.6/llvm-project-16.0.6.src.tar.xz",
+        "sha256": "ce5e71081d17ce9e86d7cbcfa28c4b04b9300f8fb7e78422b1feb6bc52c3028e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -931,7 +972,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.5/llvm-project-16.0.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.5/llvm-project-16.0.5.src.tar.xz",
+        "sha256": "37f540124b9cfd4680666e649f557077f9937c9178489cea285a672e714b2863"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -953,7 +995,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.4/llvm-project-16.0.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.4/llvm-project-16.0.4.src.tar.xz",
+        "sha256": "cf3c2a1152ed7a99866bd7f12c24528ada6d9f6336afb7a08416938762004c9f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -975,7 +1018,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.3/llvm-project-16.0.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.3/llvm-project-16.0.3.src.tar.xz",
+        "sha256": "3b12e35332e10cf650578ae18247b91b04926d5427e1a6ae9a51d170a47cfbb2"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -997,7 +1041,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.2/llvm-project-16.0.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.2/llvm-project-16.0.2.src.tar.xz",
+        "sha256": "6d8acae041ccd34abe144cda6eaa76210e1491f286574815b7261b3f2e58734c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1019,7 +1064,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.1/llvm-project-16.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.1/llvm-project-16.0.1.src.tar.xz",
+        "sha256": "ab7e3b95adb88fd5b669ca8c1d3c1e8d2a601c4478290d3ae31d8d70e96f2064"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1041,7 +1087,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.0/llvm-project-16.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.0/llvm-project-16.0.0.src.tar.xz",
+        "sha256": "9a56d906a2c81f16f06efc493a646d497c53c2f4f28f0cb1f3c8da7f74350254"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1063,7 +1110,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.7/llvm-project-15.0.7.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.7/llvm-project-15.0.7.src.tar.xz",
+        "sha256": "8b5fcb24b4128cf04df1b0b9410ce8b1a729cb3c544e6da885d234280dedeac6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1085,7 +1133,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.6/llvm-project-15.0.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.6/llvm-project-15.0.6.src.tar.xz",
+        "sha256": "9d53ad04dc60cb7b30e810faf64c5ab8157dadef46c8766f67f286238256ff92"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1107,7 +1156,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.5/llvm-project-15.0.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.5/llvm-project-15.0.5.src.tar.xz",
+        "sha256": "9c4278a6b8884eb7f4ae7dfe3c8e5445019824885e47cfdf1392563c47316fd6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1129,7 +1179,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.4/llvm-project-15.0.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.4/llvm-project-15.0.4.src.tar.xz",
+        "sha256": "a3112dca9bdea4095361829910b74fb6b9da8ae6e3500db67c43c540ad6072da"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1151,7 +1202,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.3/llvm-project-15.0.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.3/llvm-project-15.0.3.src.tar.xz",
+        "sha256": "dd07bdab557866344d85ae21bbeca5259d37b4b0e2ebf6e0481f42d1ba0fee88"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1173,7 +1225,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.2/llvm-project-15.0.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.2/llvm-project-15.0.2.src.tar.xz",
+        "sha256": "7877cd67714728556a79e5ec0cc72d66b6926448cf73b12b2cb901b268f7a872"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1195,7 +1248,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.1/llvm-project-15.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.1/llvm-project-15.0.1.src.tar.xz",
+        "sha256": "f25ce2d4243bebf527284eb7be7f6f56ef454fca8b3de9523f7eb4efb8d26218"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1217,7 +1271,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.0/llvm-project-15.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-15.0.0/llvm-project-15.0.0.src.tar.xz",
+        "sha256": "caaf8100365b6ebafc39fea803e902ca3ff38b4d5327b9927097808d32964db7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1239,7 +1294,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.6/llvm-project-14.0.6.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.6/llvm-project-14.0.6.src.tar.xz",
+        "sha256": "8b3cfd7bc695bd6cea0f37f53f0981f34f87496e79e2529874fd03a2f9dd3a8a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1261,7 +1317,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.5/llvm-project-14.0.5.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.5/llvm-project-14.0.5.src.tar.xz",
+        "sha256": "c9d27903ba3883c476a83cd515e36e1e07b0585db55692835de11385d9e3c8fa"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1283,7 +1340,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.4/llvm-project-14.0.4.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.4/llvm-project-14.0.4.src.tar.xz",
+        "sha256": "f40c77ceff02ae3873d273a51b0f93cd8e6409576f771d860d75835335522052"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1305,7 +1363,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.3/llvm-project-14.0.3.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.3/llvm-project-14.0.3.src.tar.xz",
+        "sha256": "44d3e7a784d5cf805e72853bb03f218bd1058d448c03ca883dabbebc99204e0c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1327,7 +1386,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.2/llvm-project-14.0.2.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.2/llvm-project-14.0.2.src.tar.xz",
+        "sha256": "dd559ea1b02cb241def100e05b1e406521da50af87aca0f2ae309abd916177d5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1349,7 +1409,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.1/llvm-project-14.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.1/llvm-project-14.0.1.src.tar.xz",
+        "sha256": "1a3c2e57916c5a70153aaf0a0e6f1230d6368b9e0f4d04dcb9e039a31b1cd4e6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1371,7 +1432,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.0/llvm-project-14.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-14.0.0/llvm-project-14.0.0.src.tar.xz",
+        "sha256": "35ce9edbc8f774fe07c8f4acdf89ec8ac695c8016c165dd86b8d10e7cba07e23"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1393,7 +1455,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.1/llvm-project-13.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.1/llvm-project-13.0.1.src.tar.xz",
+        "sha256": "326335a830f2e32d06d0a36393b5455d17dc73e0bd1211065227ee014f92cbf8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1415,7 +1478,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/llvm-project-13.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-13.0.0/llvm-project-13.0.0.src.tar.xz",
+        "sha256": "6075ad30f1ac0e15f07c1bf062c1e1268c241d674f11bd32cdf0e040c71f2bf3"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1437,7 +1501,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.1/llvm-project-12.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.1/llvm-project-12.0.1.src.tar.xz",
+        "sha256": "129cb25cd13677aad951ce5c2deb0fe4afc1e9d98950f53b51bdcfb5a73afa0e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1459,7 +1524,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.0/llvm-project-12.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-12.0.0/llvm-project-12.0.0.src.tar.xz",
+        "sha256": "9ed1688943a4402d7c904cc4515798cdb20080066efa010fe7e1f2551b423628"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1481,7 +1547,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.1.0/llvm-project-11.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.1.0/llvm-project-11.1.0.src.tar.xz",
+        "sha256": "74d2529159fd118c3eac6f90107b5611bccc6f647fdea104024183e8d5e25831"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1503,7 +1570,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.1/llvm-project-11.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.1/llvm-project-11.0.1.src.tar.xz",
+        "sha256": "af95d00f833dd67114b21c3cfe72dff2e1cdab627651f977b087a837136d653b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1525,7 +1593,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.0/llvm-11.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-11.0.0/llvm-11.0.0.src.tar.xz",
+        "sha256": "913f68c898dfb4a03b397c5e11c6a2f39d0f22ed7665c9cefa87a34423a72469"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1546,7 +1615,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.1/llvm-10.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.1/llvm-10.0.1.src.tar.xz",
+        "sha256": "c5d8e30b57cbded7128d78e5e8dad811bff97a8d471896812f57fa99ee82cdf3"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1567,7 +1637,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.0/llvm-10.0.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.0/llvm-10.0.0.src.tar.xz",
+        "sha256": "df83a44b3a9a71029049ec101fb0077ecbbdf5fe41e395215025779099a98fdf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1588,7 +1659,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-9.0.1/llvm-9.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-9.0.1/llvm-9.0.1.src.tar.xz",
+        "sha256": "00a1ee1f389f81e9979f3a640a01c431b3021de0d42278f6508391a2f0b81c9a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1609,7 +1681,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-8.0.1/llvm-8.0.1.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-8.0.1/llvm-8.0.1.src.tar.xz",
+        "sha256": "44787a6d02f7140f145e2250d56c9f849334e11f9ae379827510ed72f12b75e7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1630,7 +1703,8 @@
       "description": "LLVM compiler infrastructure",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-7.1.0/llvm-7.1.0.src.tar.xz"
+        "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-7.1.0/llvm-7.1.0.src.tar.xz",
+        "sha256": "1bcc9b285074ded87b88faaedddb88e6b5d6c331dfcfb57d7f3393dd622b3764"
       },
       "dependencies": [],
       "build_dependencies": [

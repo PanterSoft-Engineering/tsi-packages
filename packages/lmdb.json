@@ -84,7 +84,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.28.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.28.tar.gz",
+        "sha256": "47457d3d3ae2c489b52078a07e9f55ec6e094b48c2204029c7754e2972fe1882"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -100,7 +101,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.27.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.27.tar.gz",
+        "sha256": "114a87aa1f03ead60c7b50beaadde689fe50c646012974d0a17f32763b88a11c"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -116,7 +118,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.26.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.26.tar.gz",
+        "sha256": "dffdbbc314242a039cfc04f5a058ad741a070e9131cf2cb73caf2c9eafbd1654"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -132,7 +135,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.25.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.25.tar.gz",
+        "sha256": "5320a24f27e40cd4a00a2e5eaf37d80186835bd4d63a9adefcf90987dfa71ee4"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -148,7 +152,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.24.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.24.tar.gz",
+        "sha256": "44602436c52c29d4f301f55f6fd8115f945469b868348e3cddaf91ab2473ea26"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -164,7 +169,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.23.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.23.tar.gz",
+        "sha256": "abf42e91f046787ed642d9eb21812a5c473f3ba5854124484d16eadbe0aa9c81"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -180,7 +186,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.22.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.22.tar.gz",
+        "sha256": "f3927859882eb608868c8c31586bb7eb84562a40a6bf5cc3e13b6b564641ea28"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -196,7 +203,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.21.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.21.tar.gz",
+        "sha256": "1187b635a4cc415bb6972bba346121f81edd996e99b8f0816151d4090f90b559"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -212,7 +220,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.19.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.19.tar.gz",
+        "sha256": "108532fb94c6f227558d45be3f3347b52539f0f58290a7bb31ec06c462d05326"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -228,7 +237,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.18.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.18.tar.gz",
+        "sha256": "dd35b471d6eea84f48f2feece13d121abf59ef255308b8624a36223ffbdf9989"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -244,7 +254,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.17.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.17.tar.gz",
+        "sha256": "80a08218e40f76a0485ec18c42de6f1e020b1ed0268f7cb34c69746e8d98c72c"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -260,7 +271,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.16.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.16.tar.gz",
+        "sha256": "49d7b40949f2ced9bc8b23ea6a89e75471a1c9126537a8b268c318a00b84322b"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -276,7 +288,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.15.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.15.tar.gz",
+        "sha256": "a72b13db91e7c445e47194178915556b4ebcd6f9f64d48f60b1f830b0cfbd75a"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -292,7 +305,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.14.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.14.tar.gz",
+        "sha256": "6447d7677a991e922e3e811141869421a2b67952586aa68a26e018ea8ee3989c"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -308,7 +322,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.13.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.13.tar.gz",
+        "sha256": "554289f5d7f5c958e0f3ec46211cd21d3fd2f31188a7dd8408e600387be4c400"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -324,7 +339,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.12.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.12.tar.gz",
+        "sha256": "d7467a3efe0fc12968401d8627635da3f838b572f58e7fea7bacd195f66a6856"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -340,7 +356,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.11.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.11.tar.gz",
+        "sha256": "3fc4b174a87b7a256dc95243574a7756e292127d4ccddfede9db0570c0441387"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -356,7 +373,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.10.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.10.tar.gz",
+        "sha256": "1db5ce8969581bd1d1b42668738d60f04a835bf8e3cbd89c4fce135e03bc4ed7"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -372,7 +390,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.9.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.9.tar.gz",
+        "sha256": "fd1ead44082e0829caa6aa69c2c8290dbbb887ec718e444c53e4847d310678d1"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -388,7 +407,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.8.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.8.tar.gz",
+        "sha256": "e05ec201086eb930d753a6931e94c275e0b123b25aca1678e68d068602050798"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -404,7 +424,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.7.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.7.tar.gz",
+        "sha256": "23d3754a11d5087e0e8933c7a1e15a22bbfe8633f16b269499d4726260d3e6dd"
       },
       "dependencies": [],
       "build_dependencies": [],
@@ -420,7 +441,8 @@
       "description": "Lightning Memory-Mapped Database",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.6.tar.gz"
+        "url": "https://github.com/LMDB/lmdb/archive/LMDB_0.9.6.tar.gz",
+        "sha256": "1daca7a6a2ccdf318de71c72f91f8dd17b451775a8b38c4c2bc6153f3afcb591"
       },
       "dependencies": [],
       "build_dependencies": [],

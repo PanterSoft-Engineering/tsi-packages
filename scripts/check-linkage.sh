@@ -78,9 +78,11 @@ check_linux() {
 }
 
 check_macos() {
-  local f="$1" out dep base
+  local f="$1" out dep base dir rpaths r found
   out="$(otool -L "$f" 2>/dev/null)" || return 0
   base="$(basename "$f")"
+  dir="$(dirname "$f")"
+  rpaths=
   # Line 1 is the file being inspected. For a dylib, line 2 is its *own*
   # install_name (LC_ID_DYLIB), not a dependency -- coreutils ships
   # libstdbuf.so with a relative id, which nothing links against and which is
@@ -90,10 +92,27 @@ check_macos() {
     [ -n "$dep" ] || continue
     [ "$(basename "$dep")" = "$base" ] && continue
     case "$dep" in
-      /*|@*) continue ;;                       # absolute, or @rpath/@loader_path
+      /usr/lib/*|/System/*) continue ;;        # in the dyld cache, not on disk
+      /*) [ -e "$dep" ] || report "$f" "needs $dep, which does not exist" ;;
+      @loader_path/*|@executable_path/*)
+        # What @executable_path means for a library depends on the program loading it.
+        case "$dep:$f" in @executable_path/*:*/bin/*|@loader_path/*) ;; *) continue ;; esac
+        [ -e "$dir/${dep#*/}" ] || report "$f" "needs $dep, which does not exist" ;;
+      @rpath/*)
+        # A library or plugin may count on the rpath of the program loading it.
+        case "$f" in */bin/*) ;; *) continue ;; esac
+        [ -n "$rpaths" ] || rpaths="$(otool -l "$f" | awk '/cmd LC_RPATH/ {r=1} r && $1 == "path" {sub(/^ *path /, ""); sub(/ \(offset.*/, ""); print; r=0}')"
+        found=
+        while IFS= read -r r; do
+          r="${r/#@loader_path/$dir}"; r="${r/#@executable_path/$dir}"
+          [ -n "$r" ] && [ -e "$r/${dep#@rpath/}" ] && found=1
+          case "$r" in /usr/lib*|/System/*) found=1 ;; esac
+        done <<< "$rpaths"
+        [ -n "$found" ] || report "$f" "needs $dep, which none of its rpaths has" ;;
+      @*) continue ;;
       *) report "$f" "depends on \"$dep\", which is not an absolute path and will not load" ;;
     esac
-  done < <(echo "$out" | awk 'NR>1 {print $1}')
+  done < <(echo "$out" | awk 'NR>1 && !/, weak\)/ {print $1}')
 }
 
 case "$(uname -s)" in

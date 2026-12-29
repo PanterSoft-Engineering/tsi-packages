@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/diffutils/diffutils-3.10.tar.xz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/diffutils/diffutils-3.10.tar.xz",
+      "https://ftpmirror.gnu.org/gnu/diffutils/diffutils-3.10.tar.xz"
+    ],
     "sha256": "90e5e93cc724e4ebe12ede80df1634063c7a855692685919bfe60b556c9bd09e"
   },
   "dependencies": [],
@@ -12,6 +16,8 @@
     "coreutils"
   ],
   "build_system": "autotools",
-  "configure_args": [],
+  "configure_args": [
+    "--disable-nls"
+  ],
   "env": {}
 }

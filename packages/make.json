@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/make/make-4.4.1.tar.gz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/make/make-4.4.1.tar.gz",
+      "https://ftpmirror.gnu.org/gnu/make/make-4.4.1.tar.gz"
+    ],
     "sha256": "dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3"
   },
   "dependencies": [],
@@ -12,7 +16,9 @@
     "coreutils"
   ],
   "build_system": "autotools",
-  "configure_args": [],
+  "configure_args": [
+    "--disable-nls"
+  ],
   "env": {
     "ac_cv_path_LS": "/bin/ls",
     "gl_cv_func_lstat_dereferences_slashed_symlink": "yes"

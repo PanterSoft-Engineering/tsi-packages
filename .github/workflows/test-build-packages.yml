@@ -6,6 +6,7 @@ name: Test Build Packages
 
 on:
   push:
+    branches: [ main ]
     paths:
       - 'packages/**/*.json'
       - 'scripts/**'
@@ -34,6 +35,11 @@ on:
 
 permissions:
   contents: read
+
+# A new push to a pull request replaces the run of the previous one.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 
 jobs:
   changed:
@@ -92,7 +98,7 @@ jobs:
           echo "count=$(echo "$TO_BUILD" | wc -w | tr -d ' ')" >> "$GITHUB_OUTPUT"
 
   build:
-    name: Build (${{ matrix.platform }})
+    name: Build (${{ matrix.platform }}${{ matrix.part && format(', part {0}', matrix.part) }})
     needs: changed
     if: needs.changed.outputs.count != '0'
     # Legs with an image run in that container on the self-hosted Linux runner
@@ -124,8 +130,13 @@ jobs:
             platform: Linux-x86_64-ubuntu-24.04
           - runner: macos-15
             platform: macOS-aarch64
+          # Two halves: about 130 packages did not fit into the time limit.
           - runner: macos-15-intel
             platform: macOS-x86_64
+            part: 1
+          - runner: macos-15-intel
+            platform: macOS-x86_64
+            part: 2
     steps:
       - uses: actions/checkout@v5.0.1
 
@@ -164,7 +175,12 @@ jobs:
         env:
           TSI_PREFIX: ${{ github.workspace }}/.tsi-install
           PKGS: ${{ needs.changed.outputs.packages }}
+          PART: ${{ matrix.part }}
         run: |
+          # Part 1 takes every odd package, part 2 every even one.
+          if [ -n "$PART" ]; then
+            PKGS=$(echo "$PKGS" | tr ' ' '\n' | awk -v p="$PART" 'NR % 2 == p % 2' | xargs)
+          fi
           tsi update --local "$PWD/packages" --prefix "$TSI_PREFIX"
           EXISTING=""
           for pkg in $PKGS; do
@@ -186,4 +202,7 @@ jobs:
       - name: Installed binaries can actually load
         env:
           TSI_PREFIX: ${{ github.workspace }}/.tsi-install
-        run: bash scripts/check-linkage.sh "$TSI_PREFIX" ${{ needs.changed.outputs.packages }}
+        run: |
+          # With a single changed package, part 2 has nothing to build.
+          [ -d "$TSI_PREFIX/install" ] || { echo "Nothing was built."; exit 0; }
+          bash scripts/check-linkage.sh "$TSI_PREFIX" ${{ needs.changed.outputs.packages }}

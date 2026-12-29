@@ -14,6 +14,8 @@ download without building anything.
 
 Only the newest version of each package is processed by default; --all-versions
 walks every entry, which for a package with 100+ versions means 100+ downloads.
+--shard 2/6 takes every sixth package, starting with the second, so that several
+machines can share that work.
 
 This pins the artifact; it does not establish provenance. A checksum recorded
 here says "every later download must be byte-identical to the one taken when
@@ -119,11 +121,21 @@ def fetch_digest(url):
     raise Unreachable(f"{last} (after {ATTEMPTS} attempts)")
 
 
+def shard(text):
+    """'2/6' -> (2, 6)"""
+    index, _, count = text.partition("/")
+    if not (index.isdigit() and count.isdigit() and 1 <= int(index) <= int(count)):
+        raise argparse.ArgumentTypeError(f"{text!r} is not like 2/6")
+    return int(index), int(count)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("packages", nargs="*", help="package names (default: --all)")
     ap.add_argument("--all", action="store_true", help="process every package")
     ap.add_argument("--all-versions", action="store_true", help="not just the newest version")
+    ap.add_argument("--shard", type=shard, default=(1, 1), metavar="I/N",
+                    help="process only the I-th of N equal parts of the packages")
     ap.add_argument(
         "--check",
         action="store_true",
@@ -140,6 +152,8 @@ def main():
         files = [packages_dir / f"{n}.json" for n in args.packages]
     else:
         ap.error("name packages, or pass --all")
+    index, count = args.shard
+    files = files[index - 1::count]
 
     failed = False
     unreachable = 0

@@ -25,7 +25,11 @@
         "--enable-http",
         "--enable-https",
         "--enable-ftp",
-        "--enable-file"
+        "--enable-file",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -53,7 +57,11 @@
         "--enable-http",
         "--enable-https",
         "--enable-ftp",
-        "--enable-file"
+        "--enable-file",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -81,7 +89,11 @@
         "--enable-http",
         "--enable-https",
         "--enable-ftp",
-        "--enable-file"
+        "--enable-file",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -109,7 +121,11 @@
         "--enable-http",
         "--enable-https",
         "--enable-ftp",
-        "--enable-file"
+        "--enable-file",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -118,7 +134,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.16.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.16.0.tar.gz",
+        "sha256": "a21e20476e39eca5a4fc5cfb00acf84bbc1f5d8443ec3853ad14c26b3c85b970"
       },
       "dependencies": [
         "openssl",
@@ -136,7 +153,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -145,7 +166,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.15.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.15.0.tar.gz",
+        "sha256": "d85cfc79dc505ff800cb1d321a320183035011fa08cb301356425d86be8fc53c"
       },
       "dependencies": [
         "openssl",
@@ -163,7 +185,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -172,7 +198,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.14.1.tar.gz"
+        "url": "https://curl.se/download/curl-8.14.1.tar.gz",
+        "sha256": "6766ada7101d292b42b8b15681120acd68effa4a9660935853cf6d61f0d984d4"
       },
       "dependencies": [
         "openssl",
@@ -190,7 +217,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -199,7 +230,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.14.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.14.0.tar.gz",
+        "sha256": "5eba3ec2d898919a4b34cc89ace0068d9d09420b8643f265aebac59f8d126203"
       },
       "dependencies": [
         "openssl",
@@ -217,7 +249,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -226,7 +262,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.13.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.13.0.tar.gz",
+        "sha256": "c261a4db579b289a7501565497658bbd52d3138fdbaccf1490fa918129ab45bc"
       },
       "dependencies": [
         "openssl",
@@ -244,7 +281,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -253,7 +294,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.12.1.tar.gz"
+        "url": "https://curl.se/download/curl-8.12.1.tar.gz",
+        "sha256": "7b40ea64947e0b440716a4d7f0b7aa56230a5341c8377d7b609649d4aea8dbcf"
       },
       "dependencies": [
         "openssl",
@@ -271,7 +313,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -280,7 +326,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.12.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.12.0.tar.gz",
+        "sha256": "b72ec874e403c90462dc3019c5b24cc3cdd895247402bf23893b3b59419353bc"
       },
       "dependencies": [
         "openssl",
@@ -298,7 +345,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -307,7 +358,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.11.1.tar.gz"
+        "url": "https://curl.se/download/curl-8.11.1.tar.gz",
+        "sha256": "a889ac9dbba3644271bd9d1302b5c22a088893719b72be3487bc3d401e5c4e80"
       },
       "dependencies": [
         "openssl",
@@ -325,7 +377,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -334,7 +390,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.11.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.11.0.tar.gz",
+        "sha256": "264537d90e58d2b09dddc50944baf3c38e7089151c8986715e2aaeaaf2b8118f"
       },
       "dependencies": [
         "openssl",
@@ -352,7 +409,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -361,7 +422,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.10.1.tar.gz"
+        "url": "https://curl.se/download/curl-8.10.1.tar.gz",
+        "sha256": "d15ebab765d793e2e96db090f0e172d127859d78ca6f6391d7eafecfd894bbc0"
       },
       "dependencies": [
         "openssl",
@@ -379,7 +441,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -388,7 +454,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.10.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.10.0.tar.gz",
+        "sha256": "58c9dcf73493ae9d181fd334b3b3987ff73124621565187ade237bff1064a716"
       },
       "dependencies": [
         "openssl",
@@ -406,7 +473,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -434,7 +505,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -443,7 +518,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.9.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.9.0.tar.gz",
+        "sha256": "14d931fa98a329310dca7b190d047c3d4987674b1f466481f5490e4e12067ba4"
       },
       "dependencies": [
         "openssl",
@@ -461,7 +537,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -470,7 +550,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.8.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.8.0.tar.gz",
+        "sha256": "77c0e1cd35ab5b45b659645a93b46d660224d0024f1185e8a95cdb27ae3d787d"
       },
       "dependencies": [
         "openssl",
@@ -488,7 +569,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -497,7 +582,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.7.1.tar.gz"
+        "url": "https://curl.se/download/curl-8.7.1.tar.gz",
+        "sha256": "f91249c87f68ea00cf27c44fdfa5a78423e41e71b7d408e5901a9896d905c495"
       },
       "dependencies": [
         "openssl",
@@ -515,7 +601,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -524,7 +614,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.7.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.7.0.tar.gz",
+        "sha256": "523dfdde71bf5b1bd5d39b189e4eeb6d7c560000776fe900630c856dc1954259"
       },
       "dependencies": [
         "openssl",
@@ -542,7 +633,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -551,7 +646,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.6.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.6.0.tar.gz",
+        "sha256": "9c6db808160015f30f3c656c0dec125feb9dc00753596bf858a272b5dd8dc398"
       },
       "dependencies": [
         "openssl",
@@ -569,7 +665,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -578,7 +678,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.5.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.5.0.tar.gz",
+        "sha256": "05fc17ff25b793a437a0906e0484b82172a9f4de02be5ed447e0cab8c3475add"
       },
       "dependencies": [
         "openssl",
@@ -596,7 +697,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -605,7 +710,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.4.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.4.0.tar.gz",
+        "sha256": "816e41809c043ff285e8c0f06a75a1fa250211bbfb2dc0a037eeef39f1a9e427"
       },
       "dependencies": [
         "openssl",
@@ -623,7 +729,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -632,7 +742,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.3.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.3.0.tar.gz",
+        "sha256": "d3a19aeea301085a56c32bc0f7d924a818a7893af253e41505d1e26d7db8e95a"
       },
       "dependencies": [
         "openssl",
@@ -650,7 +761,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -659,7 +774,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.2.1.tar.gz"
+        "url": "https://curl.se/download/curl-8.2.1.tar.gz",
+        "sha256": "f98bdb06c0f52bdd19e63c4a77b5eb19b243bcbbd0f5b002b9f3cba7295a3a42"
       },
       "dependencies": [
         "openssl",
@@ -677,7 +793,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -686,7 +806,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.2.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.2.0.tar.gz",
+        "sha256": "c67849462d171a3fee08b605cdd837d18ee22ecc3ee2c6a0393c9cec5d1a137e"
       },
       "dependencies": [
         "openssl",
@@ -704,7 +825,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -713,7 +838,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.1.2.tar.gz"
+        "url": "https://curl.se/download/curl-8.1.2.tar.gz",
+        "sha256": "2e5a9b8fcdc095bdd2f079561f369de71c5eb3b80f00a702fbe9a8b8d9897891"
       },
       "dependencies": [
         "openssl",
@@ -731,7 +857,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -740,7 +870,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.1.1.tar.gz"
+        "url": "https://curl.se/download/curl-8.1.1.tar.gz",
+        "sha256": "44915e6708551bff2b4fd1615d593bc843b00ba013012634c04208702e354ab2"
       },
       "dependencies": [
         "openssl",
@@ -758,7 +889,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -767,7 +902,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.1.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.1.0.tar.gz",
+        "sha256": "15c00ae8d1b535ac7a7629224d36e564ce9c296698b9297bf854dd38abf226aa"
       },
       "dependencies": [
         "openssl",
@@ -785,7 +921,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -794,7 +934,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.0.1.tar.gz"
+        "url": "https://curl.se/download/curl-8.0.1.tar.gz",
+        "sha256": "5fd29000a4089934f121eff456101f0a5d09e2a3e89da1d714adf06c4be887cb"
       },
       "dependencies": [
         "openssl",
@@ -812,7 +953,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -821,7 +966,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-8.0.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.0.0.tar.gz",
+        "sha256": "8d437cd8cd70609c70eea0b1cbeb8755145140d1ffe175108e3cebe8619501a6"
       },
       "dependencies": [
         "openssl",
@@ -839,7 +985,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -848,7 +998,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.88.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.88.1.tar.gz",
+        "sha256": "cdb38b72e36bc5d33d5b8810f8018ece1baa29a8f215b4495e495ded82bbf3c7"
       },
       "dependencies": [
         "openssl",
@@ -866,7 +1017,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -875,7 +1030,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.88.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.88.0.tar.gz",
+        "sha256": "dfb8582a05a893e305783047d791ffef5e167d295cf8d12b9eb9cfa0991ca5a9"
       },
       "dependencies": [
         "openssl",
@@ -893,7 +1049,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -902,7 +1062,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.87.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.87.0.tar.gz",
+        "sha256": "8a063d664d1c23d35526b87a2bf15514962ffdd8ef7fd40519191b3c23e39548"
       },
       "dependencies": [
         "openssl",
@@ -920,7 +1081,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -929,7 +1094,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.86.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.86.0.tar.gz",
+        "sha256": "3dfdd39ba95e18847965cd3051ea6d22586609d9011d91df7bc5521288987a82"
       },
       "dependencies": [
         "openssl",
@@ -947,7 +1113,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -956,7 +1126,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.85.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.85.0.tar.gz",
+        "sha256": "78a06f918bd5fde3c4573ef4f9806f56372b32ec1829c9ec474799eeee641c27"
       },
       "dependencies": [
         "openssl",
@@ -974,7 +1145,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -983,7 +1158,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.84.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.84.0.tar.gz",
+        "sha256": "3c6893d38d054d4e378267166858698899e9d87258e8ff1419d020c395384535"
       },
       "dependencies": [
         "openssl",
@@ -1001,7 +1177,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1010,7 +1190,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.83.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.83.1.tar.gz",
+        "sha256": "93fb2cd4b880656b4e8589c912a9fd092750166d555166370247f09d18f5d0c0"
       },
       "dependencies": [
         "openssl",
@@ -1028,7 +1209,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1037,7 +1222,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.83.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.83.0.tar.gz",
+        "sha256": "c0e64302a33d2fb79e0fc4e674260a22941e92ee2f11b894bf94d32b8f5531af"
       },
       "dependencies": [
         "openssl",
@@ -1055,7 +1241,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1064,7 +1254,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.82.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.82.0.tar.gz",
+        "sha256": "910cc5fe279dc36e2cca534172c94364cf3fcf7d6494ba56e6c61a390881ddce"
       },
       "dependencies": [
         "openssl",
@@ -1082,7 +1273,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1091,7 +1286,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.81.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.81.0.tar.gz",
+        "sha256": "ac8e1087711084548d788ef18b9b732c8de887457b81f616fc681d1044b32f98"
       },
       "dependencies": [
         "openssl",
@@ -1109,7 +1305,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1118,7 +1318,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.80.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.80.0.tar.gz",
+        "sha256": "dab997c9b08cb4a636a03f2f7f985eaba33279c1c52692430018fae4a4878dc7"
       },
       "dependencies": [
         "openssl",
@@ -1136,7 +1337,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1145,7 +1350,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.79.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.79.1.tar.gz",
+        "sha256": "370b11201349816287fb0ccc995e420277fbfcaf76206e309b3f60f0eda090c2"
       },
       "dependencies": [
         "openssl",
@@ -1163,7 +1369,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1172,7 +1382,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.79.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.79.0.tar.gz",
+        "sha256": "aff0c7c4a526d7ecc429d2f96263a85fa73e709877054d593d8af3d136858074"
       },
       "dependencies": [
         "openssl",
@@ -1190,7 +1401,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1199,7 +1414,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.78.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.78.0.tar.gz",
+        "sha256": "ed936c0b02c06d42cf84b39dd12bb14b62d77c7c4e875ade022280df5dcc81d7"
       },
       "dependencies": [
         "openssl",
@@ -1217,7 +1433,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1226,7 +1446,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.77.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.77.0.tar.gz",
+        "sha256": "b0a3428acb60fa59044c4d0baae4e4fc09ae9af1d8a3aa84b2e3fbcd99841f77"
       },
       "dependencies": [
         "openssl",
@@ -1244,7 +1465,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1253,7 +1478,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.76.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.76.1.tar.gz",
+        "sha256": "5f85c4d891ccb14d6c3c701da3010c91c6570c3419391d485d95235253d837d7"
       },
       "dependencies": [
         "openssl",
@@ -1271,7 +1497,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1280,7 +1510,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.76.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.76.0.tar.gz",
+        "sha256": "3b4378156ba09e224008e81dcce854b7ce4d182b1f9cfb97fe5ed9e9c18c6bd3"
       },
       "dependencies": [
         "openssl",
@@ -1298,7 +1529,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1307,7 +1542,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.75.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.75.0.tar.gz",
+        "sha256": "4d51346fe621624c3e4b9f86a8fd6f122a143820e17889f59c18f245d2d8e7a6"
       },
       "dependencies": [
         "openssl",
@@ -1325,7 +1561,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1334,7 +1574,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.74.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.74.0.tar.gz",
+        "sha256": "e56b3921eeb7a2951959c02db0912b5fcd5fdba5aca071da819e1accf338bbd7"
       },
       "dependencies": [
         "openssl",
@@ -1352,7 +1593,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1361,7 +1606,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.73.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.73.0.tar.gz",
+        "sha256": "ba98332752257b47b9dea6d8c0ad25ec1745c20424f1dd3ff2c99ab59e97cf91"
       },
       "dependencies": [
         "openssl",
@@ -1379,7 +1625,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1388,7 +1638,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.72.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.72.0.tar.gz",
+        "sha256": "d4d5899a3868fbb6ae1856c3e55a32ce35913de3956d1973caccd37bd0174fa2"
       },
       "dependencies": [
         "openssl",
@@ -1406,7 +1657,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1415,7 +1670,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.71.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.71.1.tar.gz",
+        "sha256": "59ef1f73070de67b87032c72ee6037cedae71dcb1d7ef2d7f59487704aec069d"
       },
       "dependencies": [
         "openssl",
@@ -1433,7 +1689,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1442,7 +1702,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.71.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.71.0.tar.gz",
+        "sha256": "62b2b1acee40c4de5a4913e27a4b4194813cf2b7815b73febec7ae53054646ca"
       },
       "dependencies": [
         "openssl",
@@ -1460,7 +1721,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1469,7 +1734,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.70.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.70.0.tar.gz",
+        "sha256": "ca2feeb8ef13368ce5d5e5849a5fd5e2dd4755fecf7d8f0cc94000a4206fb8e7"
       },
       "dependencies": [
         "openssl",
@@ -1487,7 +1753,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1496,7 +1766,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.69.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.69.1.tar.gz",
+        "sha256": "01ae0c123dee45b01bbaef94c0bc00ed2aec89cb2ee0fd598e0d302a6b5e0a98"
       },
       "dependencies": [
         "openssl",
@@ -1514,7 +1785,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1523,7 +1798,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.69.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.69.0.tar.gz",
+        "sha256": "cbd638a9a4219459977da2bc7a0130ba9dfc7dc2ea3703554b47bb885ab48d83"
       },
       "dependencies": [
         "openssl",
@@ -1541,7 +1817,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1550,7 +1830,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.68.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.68.0.tar.gz",
+        "sha256": "1dd7604e418b0b9a9077f62f763f6684c1b092a7bc17e3f354b8ad5c964d7358"
       },
       "dependencies": [
         "openssl",
@@ -1568,7 +1849,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1577,7 +1862,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.67.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.67.0.tar.gz",
+        "sha256": "52af3361cf806330b88b4fe6f483b6844209d47ae196ac46da4de59bb361ab02"
       },
       "dependencies": [
         "openssl",
@@ -1595,7 +1881,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1604,7 +1894,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.66.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.66.0.tar.gz",
+        "sha256": "d0393da38ac74ffac67313072d7fe75b1fa1010eb5987f63f349b024a36b7ffb"
       },
       "dependencies": [
         "openssl",
@@ -1622,7 +1913,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1631,7 +1926,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.65.3.tar.gz"
+        "url": "https://curl.se/download/curl-7.65.3.tar.gz",
+        "sha256": "4376ac72b95572fb6c4fbffefb97c7ea0dd083e1974c0e44cd7e49396f454839"
       },
       "dependencies": [
         "openssl",
@@ -1649,7 +1945,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1658,7 +1958,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.65.2.tar.gz"
+        "url": "https://curl.se/download/curl-7.65.2.tar.gz",
+        "sha256": "202d6060f76003912c6d73c6649c7240eb20f81fa76c65bb60ed2ce67052204c"
       },
       "dependencies": [
         "openssl",
@@ -1676,7 +1977,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1685,7 +1990,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.65.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.65.1.tar.gz",
+        "sha256": "821aeb78421375f70e55381c9ad2474bf279fc454b791b7e95fc83562951c690"
       },
       "dependencies": [
         "openssl",
@@ -1703,7 +2009,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1712,7 +2022,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.65.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.65.0.tar.gz",
+        "sha256": "2a65f4f858a1fa949c79f926ddc2204c2be353ccbad014e95cd322d4a87d82ad"
       },
       "dependencies": [
         "openssl",
@@ -1730,7 +2041,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1739,7 +2054,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.64.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.64.1.tar.gz",
+        "sha256": "432d3f466644b9416bc5b649d344116a753aeaa520c8beaf024a90cba9d3d35d"
       },
       "dependencies": [
         "openssl",
@@ -1757,7 +2073,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1766,7 +2086,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.64.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.64.0.tar.gz",
+        "sha256": "cb90d2eb74d4e358c1ed1489f8e3af96b50ea4374ad71f143fa4595e998d81b5"
       },
       "dependencies": [
         "openssl",
@@ -1784,7 +2105,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1793,7 +2118,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.63.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.63.0.tar.gz",
+        "sha256": "d483b89062832e211c887d7cf1b65c902d591b48c11fe7d174af781681580b41"
       },
       "dependencies": [
         "openssl",
@@ -1811,7 +2137,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1820,7 +2150,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.62.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.62.0.tar.gz",
+        "sha256": "55ccd5b5209f8cc53d4250e2a9fd87e6f67dd323ae8bd7d06b072cfcbb7836cb"
       },
       "dependencies": [
         "openssl",
@@ -1838,7 +2169,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1847,7 +2182,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.61.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.61.1.tar.gz",
+        "sha256": "eaa812e9a871ea10dbe8e1d3f8f12a64a8e3e62aeab18cb23742e2f1727458ae"
       },
       "dependencies": [
         "openssl",
@@ -1865,7 +2201,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1874,7 +2214,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.61.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.61.0.tar.gz",
+        "sha256": "64141f0db4945268a21b490d58806b97c615d3d0c75bf8c335bbe0efd13b45b5"
       },
       "dependencies": [
         "openssl",
@@ -1892,7 +2233,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1901,7 +2246,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.60.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.60.0.tar.gz",
+        "sha256": "e9c37986337743f37fd14fe8737f246e97aec94b39d1b71e8a5973f72a9fc4f5"
       },
       "dependencies": [
         "openssl",
@@ -1919,7 +2265,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1928,7 +2278,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.59.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.59.0.tar.gz",
+        "sha256": "099d9c32dc7b8958ca592597c9fabccdf4c08cfb7c114ff1afbbc4c6f13c9e9e"
       },
       "dependencies": [
         "openssl",
@@ -1946,7 +2297,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1955,7 +2310,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.58.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.58.0.tar.gz",
+        "sha256": "cc245bf9a1a42a45df491501d97d5593392a03f7b4f07b952793518d97666115"
       },
       "dependencies": [
         "openssl",
@@ -1973,7 +2329,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -1982,7 +2342,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.57.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.57.0.tar.gz",
+        "sha256": "7ce35f207562674e71dbada6891b37e3f043c1e7a82915cb9c2a17ad3a9d659b"
       },
       "dependencies": [
         "openssl",
@@ -2000,7 +2361,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2009,7 +2374,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.56.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.56.1.tar.gz",
+        "sha256": "961a25531d72a843dfcce87b290e7a882f2d376f3b88de11df009710019c5b16"
       },
       "dependencies": [
         "openssl",
@@ -2027,7 +2393,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2036,7 +2406,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.56.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.56.0.tar.gz",
+        "sha256": "f1bc17a7e5662dbd8d4029750a6dbdb72a55cf95826a270ab388b05075526104"
       },
       "dependencies": [
         "openssl",
@@ -2054,7 +2425,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2063,7 +2438,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.55.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.55.1.tar.gz",
+        "sha256": "09576ea5e66672648d83dce3af16d0cb294d4cba2b5d166ade39655c495f4a20"
       },
       "dependencies": [
         "openssl",
@@ -2081,7 +2457,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2090,7 +2470,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.55.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.55.0.tar.gz",
+        "sha256": "dae1b1be34f5983e8d46917f2bdbb2335aecd0e57f777f4c32213da6a8050a80"
       },
       "dependencies": [
         "openssl",
@@ -2108,7 +2489,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2117,7 +2502,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.54.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.54.1.tar.gz",
+        "sha256": "cd404b808b253512dafec4fed0fb2cc98370d818a7991826c3021984fc27f9d0"
       },
       "dependencies": [
         "openssl",
@@ -2135,7 +2521,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2144,7 +2534,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.54.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.54.0.tar.gz",
+        "sha256": "a84b635941c74e26cce69dd817489bec687eb1f230e7d1897fc5b5f108b59adf"
       },
       "dependencies": [
         "openssl",
@@ -2162,7 +2553,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2171,7 +2566,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.53.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.53.1.tar.gz",
+        "sha256": "64f9b7ec82372edb8eaeded0a9cfa62334d8f98abc65487da01188259392911d"
       },
       "dependencies": [
         "openssl",
@@ -2189,7 +2585,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2198,7 +2598,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.53.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.53.0.tar.gz",
+        "sha256": "f25e0f9a8d8229cc9003df8ea07dbf4233fa7de08cb525c4e35415192eab4046"
       },
       "dependencies": [
         "openssl",
@@ -2216,7 +2617,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2225,7 +2630,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.52.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.52.1.tar.gz",
+        "sha256": "a8984e8b20880b621f61a62d95ff3c0763a3152093a9f9ce4287cfd614add6ae"
       },
       "dependencies": [
         "openssl",
@@ -2243,7 +2649,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2252,7 +2662,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.52.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.52.0.tar.gz",
+        "sha256": "7ee327ca55e95ea16b27929449ba290c3881cbb24901c57dd571849741c8f2d0"
       },
       "dependencies": [
         "openssl",
@@ -2270,7 +2681,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2279,7 +2694,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.51.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.51.0.tar.gz",
+        "sha256": "65b5216a6fbfa72f547eb7706ca5902d7400db9868269017a8888aa91d87977c"
       },
       "dependencies": [
         "openssl",
@@ -2297,7 +2713,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2306,7 +2726,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.50.3.tar.gz"
+        "url": "https://curl.se/download/curl-7.50.3.tar.gz",
+        "sha256": "3991c2234986178af3b3f693e5afa35d49da2ab4ba61292e3817222446dca7e1"
       },
       "dependencies": [
         "openssl",
@@ -2324,7 +2745,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2333,7 +2758,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.50.2.tar.gz"
+        "url": "https://curl.se/download/curl-7.50.2.tar.gz",
+        "sha256": "0202d9ccdde9dbdcac55ddb1c79d961cc0f27546a178cf2ba8ce5ea92b159cdc"
       },
       "dependencies": [
         "openssl",
@@ -2351,7 +2777,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2360,7 +2790,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.50.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.50.1.tar.gz",
+        "sha256": "3e392cf600822b817be82d9080b377fcbab70538d5a8bf525a1cd66e157b99ea"
       },
       "dependencies": [
         "openssl",
@@ -2378,7 +2809,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2387,7 +2822,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.50.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.50.0.tar.gz",
+        "sha256": "56fd3fc5f9d4dbbe097351ecf2fb9a4e4f25ef20ccdbb8640557cf364e9c6c4c"
       },
       "dependencies": [
         "openssl",
@@ -2405,7 +2841,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2414,7 +2854,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.49.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.49.1.tar.gz",
+        "sha256": "ff3e80c1ca6a068428726cd7dd19037a47cc538ce58ef61c59587191039b2ca6"
       },
       "dependencies": [
         "openssl",
@@ -2432,7 +2873,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2441,7 +2886,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.49.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.49.0.tar.gz",
+        "sha256": "54b86804a4e4a703e58d069349e18a1314e50fce1f643e84b88a815f017189eb"
       },
       "dependencies": [
         "openssl",
@@ -2459,7 +2905,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2468,7 +2918,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.48.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.48.0.tar.gz",
+        "sha256": "d248f3f9288ae20b8a7e462cb1909a6e67ad5c585040bca64fa2a71d993f3b1b"
       },
       "dependencies": [
         "openssl",
@@ -2486,7 +2937,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2495,7 +2950,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.47.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.47.1.tar.gz",
+        "sha256": "4e9d85028e754048887505a73638bf9b254c39582a191f43c95fe7de8e4d8005"
       },
       "dependencies": [
         "openssl",
@@ -2513,7 +2969,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2522,7 +2982,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.47.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.47.0.tar.gz",
+        "sha256": "df01bd42af361978d9de7de8529718bcafe01897a544a7650139a1954c55bdfe"
       },
       "dependencies": [
         "openssl",
@@ -2540,7 +3001,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2549,7 +3014,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.46.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.46.0.tar.gz",
+        "sha256": "df9e7d4883abdd2703ee758fe0e3ae74cec759b26ec2b70e5d1c40239eea06ec"
       },
       "dependencies": [
         "openssl",
@@ -2567,7 +3033,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2576,7 +3046,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.45.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.45.0.tar.gz",
+        "sha256": "02c78c8060d587422e2826f622c729189b56084bba365140f13af3d402b6cb6b"
       },
       "dependencies": [
         "openssl",
@@ -2594,7 +3065,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2603,7 +3078,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.44.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.44.0.tar.gz",
+        "sha256": "d01212ee29110799db969be31eeab902f50eca00d52fb8fb44630d08964762be"
       },
       "dependencies": [
         "openssl",
@@ -2621,7 +3097,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2630,7 +3110,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.43.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.43.0.tar.gz",
+        "sha256": "1a084da1edbfc3bd632861358b26af45ba91aaadfb15d6482de55748b8dfc693"
       },
       "dependencies": [
         "openssl",
@@ -2648,7 +3129,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2657,7 +3142,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.42.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.42.1.tar.gz",
+        "sha256": "4fc504f4fac56d091162707941d06c72a4222fc6fa48ca8193e44ee74baf079c"
       },
       "dependencies": [
         "openssl",
@@ -2675,7 +3161,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2684,7 +3174,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.42.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.42.0.tar.gz",
+        "sha256": "088f6a63289dbdcf23d692fdfaaf6262c19e373beb5237b9b9e7bcf9815a8f49"
       },
       "dependencies": [
         "openssl",
@@ -2702,7 +3193,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2711,7 +3206,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.41.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.41.0.tar.gz",
+        "sha256": "58c9f7cb1be9c26e6a2fd9326c14e054780dc4bb74b590a1d47fb3788a31535d"
       },
       "dependencies": [
         "openssl",
@@ -2729,7 +3225,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2738,7 +3238,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.40.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.40.0.tar.gz",
+        "sha256": "c2e0705a13e53f8f924d1eaeb2ab94f59a9e162007c489b9ab0c96238bddf84b"
       },
       "dependencies": [
         "openssl",
@@ -2756,7 +3257,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2765,7 +3270,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.39.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.39.0.tar.gz",
+        "sha256": "a3a7c2b9e7416c728469eb4cb5b61e9161335df4278329e1d9cc3c194e25d795"
       },
       "dependencies": [
         "openssl",
@@ -2783,7 +3289,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2792,7 +3302,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.38.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.38.0.tar.gz",
+        "sha256": "5661028aa6532882fa228cd23c99ddbb8b87643dbb1a7ea55c068d34a943dff1"
       },
       "dependencies": [
         "openssl",
@@ -2810,7 +3321,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2819,7 +3334,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.37.1.tar.gz"
+        "url": "https://curl.se/download/curl-7.37.1.tar.gz",
+        "sha256": "a32492a38c10a097344892f5fd2041e54698cb909696852311b1161e4aa979f3"
       },
       "dependencies": [
         "openssl",
@@ -2837,7 +3353,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2846,7 +3366,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.37.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.37.0.tar.gz",
+        "sha256": "1afd3249f0b7b342d20e1ccacbbc123187946232436ecb2b3f7c67b05372d8ec"
       },
       "dependencies": [
         "openssl",
@@ -2864,7 +3385,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2873,7 +3398,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.36.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.36.0.tar.gz",
+        "sha256": "33015795d5650a2bfdd9a4a28ce4317cef944722a5cfca0d1563db8479840e90"
       },
       "dependencies": [
         "openssl",
@@ -2891,7 +3417,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2900,7 +3430,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.35.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.35.0.tar.gz",
+        "sha256": "917d118fc5d61e9dd1538d6519bd93bbebf2e866882419781c2e0fdb2bc42121"
       },
       "dependencies": [
         "openssl",
@@ -2918,7 +3449,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2927,7 +3462,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.34.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.34.0.tar.gz",
+        "sha256": "0705271de8411a85460706e177cd0f1064ec07c0b9e140a66a916fb644696d6a"
       },
       "dependencies": [
         "openssl",
@@ -2945,7 +3481,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2954,7 +3494,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.33.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.33.0.tar.gz",
+        "sha256": "7450a9c72bd27dd89dc6996aeadaf354fa49bc3c05998d8507e4ab29d4a95172"
       },
       "dependencies": [
         "openssl",
@@ -2972,7 +3513,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -2981,7 +3526,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.32.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.32.0.tar.gz",
+        "sha256": "c979fe2200fdef4219c75087b08b34aa580606a3bf7fc512b2e6b1f79e6a4e7c"
       },
       "dependencies": [
         "openssl",
@@ -2999,7 +3545,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3008,7 +3558,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.31.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.31.0.tar.gz",
+        "sha256": "2c3a65eecca799f57f57163d40644ba642426230274a2dc51d0a6d049a63616a"
       },
       "dependencies": [
         "openssl",
@@ -3026,7 +3577,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3035,7 +3590,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.30.0.tar.gz"
+        "url": "https://curl.se/download/curl-7.30.0.tar.gz",
+        "sha256": "361669c3c4b9baa5343e7e83bce695e60683d0b97b402e664bbaed42c15e95a8"
       },
       "dependencies": [
         "openssl",
@@ -3053,7 +3609,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3062,7 +3622,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.29.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.29.0.tar.gz",
+        "sha256": "67dc5b952ac489191b62dbe95b18d336b821649f61404a280186c72e8cd0b9d6"
       },
       "dependencies": [
         "openssl",
@@ -3080,7 +3641,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3089,7 +3654,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.28.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.28.0.tar.gz",
+        "sha256": "ececf0355d352925cb41936be6b50b68d8af1fbd737e267c8fe9e929c5539ff4"
       },
       "dependencies": [
         "openssl",
@@ -3107,7 +3673,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3116,7 +3686,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.27.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.27.0.tar.gz",
+        "sha256": "8cbad34e58608f0e959fe16c7c987e57f5f3dec2c92d1cebb0678f9d668a6867"
       },
       "dependencies": [
         "openssl",
@@ -3134,7 +3705,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3143,7 +3718,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.26.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.26.0.tar.gz",
+        "sha256": "79ccce9edb8aee17d20ad4d75e1f83a789f8c2e71e68f468e1bf8abf8933193f"
       },
       "dependencies": [
         "openssl",
@@ -3161,7 +3737,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3170,7 +3750,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.25.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.25.0.tar.gz",
+        "sha256": "622d571aac4f0176890bd79cc62dbd217e3e3a8997de6ded229024fe39ce635f"
       },
       "dependencies": [
         "openssl",
@@ -3188,7 +3769,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3197,7 +3782,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.24.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.24.0.tar.gz",
+        "sha256": "936ab92cc972408180776676c4cfa0caa66962839b1c9c203e119f91f37e7801"
       },
       "dependencies": [
         "openssl",
@@ -3215,7 +3801,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3224,7 +3814,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.23.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.23.0.tar.gz",
+        "sha256": "a5c385eb427932a0e7930a3deeb14616e75963388e66077a920f386bb6230c82"
       },
       "dependencies": [
         "openssl",
@@ -3242,7 +3833,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3251,7 +3846,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.22.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.22.0.tar.gz",
+        "sha256": "8fa54fdb229b5a014f454e67502fcca2516121f4d078e0be19103998a736279c"
       },
       "dependencies": [
         "openssl",
@@ -3269,7 +3865,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3278,7 +3878,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.21.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.21.0.tar.gz",
+        "sha256": "b3e2047c6f70eb321557af980a9554f0a98fb122d9636f1c98833262eed8de1d"
       },
       "dependencies": [
         "openssl",
@@ -3296,7 +3897,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3305,7 +3910,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.20.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.20.0.tar.gz",
+        "sha256": "e12d06b551c5c9d3420b0eda20eb2861a6daab032c4d6d8fab07b56f34c8a848"
       },
       "dependencies": [
         "openssl",
@@ -3323,7 +3929,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3332,7 +3942,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.7.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.7.tar.gz",
+        "sha256": "98d247406d2b5ef7621d7a5475dfcf48836b2b454e22c954cfbb379e6dbb44c7"
       },
       "dependencies": [
         "openssl",
@@ -3350,7 +3961,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3359,7 +3974,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.6.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.6.tar.gz",
+        "sha256": "211b8bf0b633906ab46aade69ac16242f8db2026e5cb802732f77d9fa2d36e87"
       },
       "dependencies": [
         "openssl",
@@ -3377,7 +3993,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3386,7 +4006,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.5.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.5.tar.gz",
+        "sha256": "2187129edf5149598fdf8f3c4d9d73cafecc136376abd2c82860cb97c4753011"
       },
       "dependencies": [
         "openssl",
@@ -3404,7 +4025,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3413,7 +4038,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.4.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.4.tar.gz",
+        "sha256": "cb98f35bb0b7ce6e059b7b63d4f1b786244cf65fcd99c27b0472cab3d34443c5"
       },
       "dependencies": [
         "openssl",
@@ -3431,7 +4057,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3440,7 +4070,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.3.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.3.tar.gz",
+        "sha256": "8bd0cb5971bfed1f5f4a51dce9e109acb568acdda5bd9f82ddc11f0c3848652b"
       },
       "dependencies": [
         "openssl",
@@ -3458,7 +4089,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3467,7 +4102,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.2.tar.gz",
+        "sha256": "fdce0837b49648f955967bf8f7a8946a8693f7e40421af9f96b3da3eeb5466ba"
       },
       "dependencies": [
         "openssl",
@@ -3485,7 +4121,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3494,7 +4134,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.1.tar.gz",
+        "sha256": "b1ee2afe8ee4f8a3e6ad04af86fca561f016c5c6c197d457069bf97ae7f81f7b"
       },
       "dependencies": [
         "openssl",
@@ -3512,7 +4153,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3521,7 +4166,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.19.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.19.0.tar.gz",
+        "sha256": "035a7aec9ee77c1b205ed53cefc3704f04097a22002e5283d509b3fdaa2213d1"
       },
       "dependencies": [
         "openssl",
@@ -3539,7 +4185,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3548,7 +4198,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.18.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.18.2.tar.gz",
+        "sha256": "55a711ad1d703f8b9c3ca80e5b859b5222f64566f9a3b82ac6773055ef8cee71"
       },
       "dependencies": [
         "openssl",
@@ -3566,7 +4217,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3575,7 +4230,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.18.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.18.1.tar.gz",
+        "sha256": "b575f4bc74e70f1e8a3c367456b1259205868613d292158d1310cf3f780aa590"
       },
       "dependencies": [
         "openssl",
@@ -3593,7 +4249,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3602,7 +4262,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.18.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.18.0.tar.gz",
+        "sha256": "0026f6c054c3c7f31f7fcc468070002c6f6db88a0c7f6059c905d57c637956f3"
       },
       "dependencies": [
         "openssl",
@@ -3620,7 +4281,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3629,7 +4294,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.17.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.17.1.tar.gz",
+        "sha256": "0f415a326b631cd92b75a2017ac6f661ed41a64efd718007262307b8f07f69a1"
       },
       "dependencies": [
         "openssl",
@@ -3647,7 +4313,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3656,7 +4326,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.17.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.17.0.tar.gz",
+        "sha256": "edb34cdbb801df8c88647ce55d51d4552ba7d497b4ea0175d7d0a79d823e1ea8"
       },
       "dependencies": [
         "openssl",
@@ -3674,7 +4345,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3683,7 +4358,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.4.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.4.tar.gz",
+        "sha256": "3c2f78e5f29deca74e821a4f7ce92903c7e299f996657593a683604c58d63d7a"
       },
       "dependencies": [
         "openssl",
@@ -3701,7 +4377,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3710,7 +4390,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.3.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.3.tar.gz",
+        "sha256": "bce416211091518dc9c8bf4844a815ffcf6345b47b45a6dfbc1c48e872a1e3d2"
       },
       "dependencies": [
         "openssl",
@@ -3728,7 +4409,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3737,7 +4422,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.2.tar.gz",
+        "sha256": "c3cd8511d163e9d53b734cc19e56c2e949b039223649b77aa12336bcb360f1ec"
       },
       "dependencies": [
         "openssl",
@@ -3755,7 +4441,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3764,7 +4454,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.1.tar.gz",
+        "sha256": "602962fbf7bc8438c36cadd6a10f7dc0febf75f8e41ef4dca39c038da93bc8dd"
       },
       "dependencies": [
         "openssl",
@@ -3782,7 +4473,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3791,7 +4486,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.16.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.16.0.tar.gz",
+        "sha256": "c0304b3b4e19467e1313b0c0c92838998604ecc40d5e9c2dbaeb76c2eadfeb51"
       },
       "dependencies": [
         "openssl",
@@ -3809,7 +4505,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3818,7 +4518,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.15.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.15.0.tar.gz",
+        "sha256": "e3c32d2985f851b2e52718275f3716850e01f296a4d64d004a14ec6caa7c2b18"
       },
       "dependencies": [
         "openssl",
@@ -3836,7 +4537,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3845,7 +4550,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.14.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.14.0.tar.gz",
+        "sha256": "2911e209ea5963281b723d8b4569fd56579092eada7103db5123e72c32f45950"
       },
       "dependencies": [
         "openssl",
@@ -3863,7 +4569,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3872,7 +4582,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.13.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.13.0.tar.gz",
+        "sha256": "6c44ab17fbb48435f3a8b58ac349687f7784cdd954aff4affa56b7144b4dd121"
       },
       "dependencies": [
         "openssl",
@@ -3890,7 +4601,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3899,7 +4614,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.12.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.12.0.tar.gz",
+        "sha256": "43dcb0419453e48d6b4f3883e80a55de5da5811c0a519133f10bcc59d9412e07"
       },
       "dependencies": [
         "openssl",
@@ -3917,7 +4633,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3926,7 +4646,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.11.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.11.2.tar.gz",
+        "sha256": "9484f2f7c2cad30b83d422205cea209fd7bdec789ad685bd38f49ec007f78509"
       },
       "dependencies": [
         "openssl",
@@ -3944,7 +4665,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3953,7 +4678,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.11.0.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.11.0.tar.gz",
+        "sha256": "5884130871dc0fa76a47b21bdc150c788f2e4e6864e8f36aec6b01c3879534ef"
       },
       "dependencies": [
         "openssl",
@@ -3971,7 +4697,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -3980,7 +4710,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.10.8.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.10.8.tar.gz",
+        "sha256": "db20dd8197ef332153d708920ff8f16e825ed081391100274d39a3a555e2c47f"
       },
       "dependencies": [
         "openssl",
@@ -3998,7 +4729,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4007,7 +4742,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.10.4.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.10.4.tar.gz",
+        "sha256": "a1d8b199cc53d5fff7861d91c9ddee6bc6aa5a6414e24b8788a065488f342490"
       },
       "dependencies": [
         "openssl",
@@ -4025,7 +4761,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4034,7 +4774,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.10.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.10.1.tar.gz",
+        "sha256": "059f3d03dd41d914fac7ff0f09acde9e50450cec7190f254fff0d991cbd10cef"
       },
       "dependencies": [
         "openssl",
@@ -4052,7 +4793,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4061,7 +4806,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.9.8.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.9.8.tar.gz",
+        "sha256": "3e55a10a4834dde12fe4f7326a5e6cfddf756eaadcc5791cc6954c5afff2ab4c"
       },
       "dependencies": [
         "openssl",
@@ -4079,7 +4825,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4088,7 +4838,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.8.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.8.1.tar.gz",
+        "sha256": "c32d7d8a05aa6593aa1e329f0a58a7aedb8c0211a0dd2533c8e3afa820cb3746"
       },
       "dependencies": [
         "openssl",
@@ -4106,7 +4857,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4115,7 +4870,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.7.3.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.7.3.tar.gz",
+        "sha256": "3c3728995df3bec43fd4b7b6c4bb34d6d5a24dfe1414aaa33da5997aa2644b8b"
       },
       "dependencies": [
         "openssl",
@@ -4133,7 +4889,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4142,7 +4902,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.7.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.7.2.tar.gz",
+        "sha256": "46299456c3eca85a07947361f9d5c610d07cf9395973e6e70f484386524b70fe"
       },
       "dependencies": [
         "openssl",
@@ -4160,7 +4921,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4169,7 +4934,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.7.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.7.1.tar.gz",
+        "sha256": "4449af477bcc7231a8564453fb0662cd4756d96304db86d0d3bee95a31a4c3d7"
       },
       "dependencies": [
         "openssl",
@@ -4187,7 +4953,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4196,7 +4966,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.6.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.6.1.tar.gz",
+        "sha256": "683ed58c12d64e5a7daf426f9c96fabdcc29a5b70765537954221de6086078ff"
       },
       "dependencies": [
         "openssl",
@@ -4214,7 +4985,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4223,7 +4998,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.5.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.5.2.tar.gz",
+        "sha256": "57fe040ea3c78f2b0b1aa2a20739eb83f5f23881a792f82e6f494470680f79b6"
       },
       "dependencies": [
         "openssl",
@@ -4241,7 +5017,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4250,7 +5030,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.5.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.5.1.tar.gz",
+        "sha256": "9127af9906929022e0e59c81b42c335c46c431d7f8aa7bae86266879e6f8c3af"
       },
       "dependencies": [
         "openssl",
@@ -4268,7 +5049,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4277,7 +5062,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.4.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.4.2.tar.gz",
+        "sha256": "d719993438bf39ba6e91832f2ccbdfb903dda1fa5a860c0ad5e79f70676b37db"
       },
       "dependencies": [
         "openssl",
@@ -4295,7 +5081,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4304,7 +5094,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.4.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.4.1.tar.gz",
+        "sha256": "39d4d34554a1a8327bf782c6272e5ece868b9755e1f33076576deaf8dccb7762"
       },
       "dependencies": [
         "openssl",
@@ -4322,7 +5113,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4331,7 +5126,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.2.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.2.1.tar.gz",
+        "sha256": "7bef2ba40fdf899474b29f8a8f9ff6bc61266f16d72bcea367447da357e286c9"
       },
       "dependencies": [
         "openssl",
@@ -4349,7 +5145,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4358,7 +5158,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-7.1.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-7.1.1.tar.gz",
+        "sha256": "239d1472d6cb49851a25f109f9e24cb6858e4673c157b85bdf0117df7053f0b7"
       },
       "dependencies": [
         "openssl",
@@ -4376,7 +5177,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4385,7 +5190,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-6.5.2.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-6.5.2.tar.gz",
+        "sha256": "d3d02b10b4140d164cd57d1a61618c61a416ef4e78c5a3b6fb9ec4a8b6de985a"
       },
       "dependencies": [
         "openssl",
@@ -4403,7 +5209,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     },
@@ -4412,7 +5222,8 @@
       "description": "Command line tool and library for transferring data with URLs",
       "source": {
         "type": "tarball",
-        "url": "https://curl.se/download/curl-6.3.1.tar.gz"
+        "url": "https://curl.se/download/archeology/curl-6.3.1.tar.gz",
+        "sha256": "ee936fc56d0f0074abcbcaa15665873da530eb73790527e380b84bde97d4f6e8"
       },
       "dependencies": [
         "openssl",
@@ -4430,7 +5241,11 @@
         "--enable-https",
         "--enable-ftp",
         "--enable-file",
-        "--without-libpsl"
+        "--without-libpsl",
+        "--without-brotli",
+        "--without-zstd",
+        "--without-nghttp2",
+        "--without-libidn2"
       ],
       "env": {}
     }

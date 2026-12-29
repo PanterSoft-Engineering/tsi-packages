@@ -11,7 +11,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -20,7 +22,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -34,7 +47,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -43,7 +58,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -57,7 +83,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -66,7 +94,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -80,7 +119,9 @@
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -89,7 +130,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -98,11 +150,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.20.1/libheif-1.20.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.20.1/libheif-1.20.1.tar.gz",
+        "sha256": "55cc76b77c533151fc78ba58ef5ad18562e84da403ed749c3ae017abaf1e2090"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -111,7 +166,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -120,11 +186,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.20.0/libheif-1.20.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.20.0/libheif-1.20.0.tar.gz",
+        "sha256": "b2e08489b0c4a9d7ec44e546ee1e0c1ed9f5de066414d88d868987641eeee564"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -133,7 +202,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -142,11 +222,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.8/libheif-1.19.8.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.8/libheif-1.19.8.tar.gz",
+        "sha256": "6c4a5b08e6eae66d199977468859dea3b5e059081db8928f7c7c16e53836c906"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -155,7 +238,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -164,11 +258,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.7/libheif-1.19.7.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.7/libheif-1.19.7.tar.gz",
+        "sha256": "161c042d2102665fcee3ded851c78a0eb5f2d4bfe39fba48ba6e588fd6e964f3"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -177,7 +274,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -186,11 +294,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.6/libheif-1.19.6.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.6/libheif-1.19.6.tar.gz",
+        "sha256": "d59b66d8c5a1adeb4d32438f3d0d787b91540ef90ce36f1d1619f99fddeda95b"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -199,7 +310,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -208,11 +330,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.5/libheif-1.19.5.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.5/libheif-1.19.5.tar.gz",
+        "sha256": "d3cf0a76076115a070f9bc87cf5259b333a1f05806500045338798486d0afbaf"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -221,7 +346,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -230,11 +366,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.4/libheif-1.19.4.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.4/libheif-1.19.4.tar.gz",
+        "sha256": "44c35b80596561ab531556175309f5f0ab3fcf7a7517dd933940574063f2af85"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -243,7 +382,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -252,11 +402,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.3/libheif-1.19.3.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.3/libheif-1.19.3.tar.gz",
+        "sha256": "1e6d3bb5216888a78fbbf5fd958cd3cf3b941aceb002d2a8d635f85cc59a8599"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -265,7 +418,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -274,11 +438,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.2/libheif-1.19.2.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.2/libheif-1.19.2.tar.gz",
+        "sha256": "f73eb786e75ef1f815ed3d37aca9eadd41dc1d26dfde11f8a4f92f911622d19e"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -287,7 +454,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -296,11 +474,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.1/libheif-1.19.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.1/libheif-1.19.1.tar.gz",
+        "sha256": "994913eb2a29c00c146d6f3d61e07d9ff0d8e9eccb0624d87e4be8b108c74e4b"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -309,7 +490,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -318,11 +510,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.0/libheif-1.19.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.19.0/libheif-1.19.0.tar.gz",
+        "sha256": "c0323638557994791c7bf939ee9752e8a0f3f5ce4f07328daefa0159e3530eb4"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -331,7 +526,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -340,11 +546,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.18.2/libheif-1.18.2.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.18.2/libheif-1.18.2.tar.gz",
+        "sha256": "c4002a622bec9f519f29d84bfdc6024e33fd67953a5fb4dc2c2f11f67d5e45bf"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -353,7 +562,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -362,11 +582,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.18.1/libheif-1.18.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.18.1/libheif-1.18.1.tar.gz",
+        "sha256": "8702564b0f288707ea72b260b3bf4ba9bf7abfa7dac01353def3a86acd6bbb76"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -375,7 +598,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -384,11 +618,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.18.0/libheif-1.18.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.18.0/libheif-1.18.0.tar.gz",
+        "sha256": "3f25f516d84401d7c22a24ef313ae478781b95f235c250b06152701c401055c3"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -397,7 +634,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -406,11 +654,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.6/libheif-1.17.6.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.6/libheif-1.17.6.tar.gz",
+        "sha256": "8390baf4913eda0a183e132cec62b875fb2ef507ced5ddddc98dfd2f17780aee"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -419,7 +670,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -428,11 +690,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.5/libheif-1.17.5.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.5/libheif-1.17.5.tar.gz",
+        "sha256": "38ab01938ef419dbebb98346dc0b1c8bb503a0449ea61a0e409a988786c2af5b"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -441,7 +706,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -450,11 +726,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.4/libheif-1.17.4.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.4/libheif-1.17.4.tar.gz",
+        "sha256": "3619c092992eb5ccaf7795cbdc8ac70f96ab0f20fc5681fcef6ff5fec027a838"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -463,7 +742,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -472,11 +762,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.3/libheif-1.17.3.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.3/libheif-1.17.3.tar.gz",
+        "sha256": "8d5b6292e7931324f81f871f250ecbb9f874aa3c66b4f6f35ceb0bf3163b53ea"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -485,7 +778,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -494,11 +798,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.2/libheif-1.17.2.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.2/libheif-1.17.2.tar.gz",
+        "sha256": "bfb831c00f4d04fd90d219ee799ed452f8956aff414919e084db28bc30946dee"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -507,7 +814,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -516,11 +834,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.1/libheif-1.17.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.1/libheif-1.17.1.tar.gz",
+        "sha256": "97d74c58a346887c1bbf98dcf0322c13b728286153d0f1be2b350f7107e49dba"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -529,7 +850,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -538,11 +870,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.0/libheif-1.17.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.17.0/libheif-1.17.0.tar.gz",
+        "sha256": "c86661e9ef9c43ad8de9d2b38b7b508df5322580b24d22fc25a977e7fdb26f3c"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -551,7 +886,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -560,11 +906,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.16.2/libheif-1.16.2.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.16.2/libheif-1.16.2.tar.gz",
+        "sha256": "7f97e4205c0bd9f9b8560536c8bd2e841d1c9a6d610401eb3eb87ed9cdfe78ea"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -573,7 +922,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -582,11 +942,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.16.1/libheif-1.16.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.16.1/libheif-1.16.1.tar.gz",
+        "sha256": "ac15b54b6d7c315710e156d119b8a1bfc89f29621e99222b2750b1f31c9c3558"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -595,7 +958,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -604,11 +978,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.16.0/libheif-1.16.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/archive/refs/tags/v1.16.0.tar.gz",
+        "sha256": "b3de23246936e656debf2f5fccf0810fedaf634c4ffe152782e92ec34c430c64"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -617,7 +994,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -626,11 +1014,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.15.2/libheif-1.15.2.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.15.2/libheif-1.15.2.tar.gz",
+        "sha256": "7a4c6077f45180926583e2087571371bdd9cb21b6e6fada85a6fbd544f26a0e2"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -639,7 +1030,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -648,11 +1050,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.15.1/libheif-1.15.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.15.1/libheif-1.15.1.tar.gz",
+        "sha256": "28d5a376fe7954d2d03453f983aaa0b7486f475c27c7806bda31df9102325556"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -661,7 +1066,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -670,11 +1086,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.15.0/libheif-1.15.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.15.0/libheif-1.15.0.tar.gz",
+        "sha256": "434d5672ff1576b033bf313ce8505c7d2561f9e66afc4434c5bf380273546351"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -683,7 +1102,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -692,11 +1122,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.14.2/libheif-1.14.2.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.14.2/libheif-1.14.2.tar.gz",
+        "sha256": "d016905e247d6952cd7ee4f9b90957350b6a6caa466bc76fdfe6eb302b6d088c"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -705,7 +1138,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -714,11 +1158,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.14.1/libheif-1.14.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.14.1/libheif-1.14.1.tar.gz",
+        "sha256": "0634646587454f95e9638ca472a37321aa519fca2ec7405d0e02a74d7ee581db"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -727,7 +1174,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -736,11 +1194,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.14.0/libheif-1.14.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.14.0/libheif-1.14.0.tar.gz",
+        "sha256": "9a2b969d827e162fa9eba582ebd0c9f6891f16e426ef608d089b1f24962295b5"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -749,7 +1210,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -758,11 +1230,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.13.0/libheif-1.13.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.13.0/libheif-1.13.0.tar.gz",
+        "sha256": "c20ae01bace39e89298f6352f1ff4a54b415b33b9743902da798e8a1e51d7ca1"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -771,7 +1246,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -780,11 +1266,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.12.0/libheif-1.12.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.12.0/libheif-1.12.0.tar.gz",
+        "sha256": "e1ac2abb354fdc8ccdca71363ebad7503ad731c84022cf460837f0839e171718"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -793,7 +1282,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -802,11 +1302,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.11.0/libheif-1.11.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.11.0/libheif-1.11.0.tar.gz",
+        "sha256": "c550938f56ff6dac83702251a143f87cb3a6c71a50d8723955290832d9960913"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -815,7 +1318,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -824,11 +1338,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.10.0/libheif-1.10.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.10.0/libheif-1.10.0.tar.gz",
+        "sha256": "ad5af1276f341277dc537b0d19a4193e0833c247b2aacb936e0c5494141533ae"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -837,7 +1354,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -846,11 +1374,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.9.1/libheif-1.9.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.9.1/libheif-1.9.1.tar.gz",
+        "sha256": "5f65ca2bd2510eed4e13bdca123131c64067e9dd809213d7aef4dc5e37948bca"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -859,7 +1390,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -868,11 +1410,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.9.0/libheif-1.9.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.9.0/libheif-1.9.0.tar.gz",
+        "sha256": "b4acdbf3279115e4a681195c138c8b9f1bad1861b8dd5ae6033fd832b706c0ab"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -881,7 +1426,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -890,11 +1446,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.8.0/libheif-1.8.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.8.0/libheif-1.8.0.tar.gz",
+        "sha256": "e43ef91a5ad41de4471a2fd484279d0793b419009a7d102965739da8f7b75d96"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -903,7 +1462,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -912,11 +1482,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.7.0/libheif-1.7.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.7.0/libheif-1.7.0.tar.gz",
+        "sha256": "842a9ab4b8d6f0faf5a6dc5e8507321199ec44c0b1d8eb199f2de9b49e2db092"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -925,7 +1498,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -934,11 +1518,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.6.2/libheif-1.6.2.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.6.2/libheif-1.6.2.tar.gz",
+        "sha256": "bb229e855621deb374f61bee95c4642f60c2a2496bded35df3d3c42cc6d8eefc"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -947,7 +1534,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -956,11 +1554,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.6.1/libheif-1.6.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.6.1/libheif-1.6.1.tar.gz",
+        "sha256": "a22611289464da08fa7e580c95ea5e1b1b522b96ee6807de9b3b4605efb621d1"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -969,7 +1570,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -978,11 +1590,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.6.0/libheif-1.6.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.6.0/libheif-1.6.0.tar.gz",
+        "sha256": "f00ad182cb21aa57218cb7ba222163376e74e3b7de1723fd789508a296c9e868"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -991,7 +1606,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1000,11 +1626,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.5.1/libheif-1.5.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.5.1/libheif-1.5.1.tar.gz",
+        "sha256": "b134d0219dd2639cc13b8a8bcb8f264834593dd0417da1973fbe96e810918a8b"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1013,7 +1642,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1022,11 +1662,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.5.0/libheif-1.5.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.5.0/libheif-1.5.0.tar.gz",
+        "sha256": "0d03f59cb5a71fbe08f4ac72d2dc4d7888b91fa4ef8e1c80189df3ca08facdb9"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1035,7 +1678,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1044,11 +1698,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.4.0/libheif-1.4.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.4.0/libheif-1.4.0.tar.gz",
+        "sha256": "977a9831f1d61b5005566945c7e16e31de35a57a8dd6eb715ae0f40a3595cb60"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1057,7 +1714,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1066,11 +1734,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.3.2/libheif-1.3.2.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.3.2/libheif-1.3.2.tar.gz",
+        "sha256": "a9e12a693fc172baa16669f427063edd7bf07964a1cb623ee57cd056c06ee3fc"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1079,7 +1750,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1088,11 +1770,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.3.1/libheif-1.3.1.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.3.1/libheif-1.3.1.tar.gz",
+        "sha256": "b0350dc9d4a6046afea84c645fbde803ab04d467ad4b2f644068b99c9290ea80"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1101,7 +1786,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1110,11 +1806,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.3.0/libheif-1.3.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.3.0/libheif-1.3.0.tar.gz",
+        "sha256": "f37a1c3ac505fefabcc1a0f639823c91359e1418f1c8861db630692f1d381526"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1123,7 +1822,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1132,11 +1842,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.2.0/libheif-1.2.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.2.0/libheif-1.2.0.tar.gz",
+        "sha256": "2e7d40f81d1bbe6089b1e0f27800b97cf6a195e093ef86199edfb6e59e2fa8fa"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1145,7 +1858,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1154,11 +1878,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.1.0/libheif-1.1.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.1.0/libheif-1.1.0.tar.gz",
+        "sha256": "3f8e62e5481b38965b05d44cddc522b15c4820ee635205f826a6b15c0d4040cb"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1167,7 +1894,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     },
@@ -1176,11 +1914,14 @@
       "description": "HEIF image format library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/strukturag/libheif/releases/download/v1.0.0/libheif-1.0.0.tar.gz"
+        "url": "https://github.com/strukturag/libheif/releases/download/v1.0.0/libheif-1.0.0.tar.gz",
+        "sha256": "48e904c3513d9801b17e524a5feee3b44c2ece5511c869d6cda98761d5a47b08"
       },
       "dependencies": [
         "libpng",
-        "libjpeg-turbo"
+        "libjpeg-turbo",
+        "libde265",
+        "libaom"
       ],
       "build_dependencies": [
         "cmake",
@@ -1189,7 +1930,18 @@
       ],
       "build_system": "cmake",
       "cmake_args": [
-        "-DCMAKE_BUILD_TYPE=Release"
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DWITH_LIBDE265=ON",
+        "-DWITH_AOM_DECODER=ON",
+        "-DWITH_AOM_ENCODER=ON",
+        "-DWITH_X265=OFF",
+        "-DWITH_X264=OFF",
+        "-DWITH_OpenH264_DECODER=OFF",
+        "-DWITH_LIBSHARPYUV=OFF",
+        "-DWITH_GDK_PIXBUF=OFF",
+        "-DWITH_EXAMPLE_HEIF_VIEW=OFF",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_TIFF=ON",
+        "-DCMAKE_DISABLE_FIND_PACKAGE_WEBP=ON"
       ],
       "env": {}
     }

@@ -19,7 +19,7 @@
   "build_system": "custom",
   "build_commands": [
     "./configure --prefix=$TSI_INSTALL_DIR --openssl-use-def-ca-store",
-    "make",
+    "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
     "make install"
   ],
   "env": {},

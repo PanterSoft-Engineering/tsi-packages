@@ -29,7 +29,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.18.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.18.tar.gz",
+        "sha256": "3aa806844a03442c00769b83e99970be70fbef03735ff898f4811dd03b9f5ee5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -50,7 +51,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.17.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.17.tar.gz",
+        "sha256": "c91d1eeb7175c50d49f6ba2a25e69b46bd05cffb798382c19bfb202e467ec51c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -72,7 +74,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.16.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.16.tar.gz",
+        "sha256": "451131a92c55efc5457276807fc0c4c2c2707c9ee96ef90c47d68852d5384c6c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -94,7 +97,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.15.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.15.tar.gz",
+        "sha256": "5308fd4bd90cef7aa060558514de6a1a4a0819974a26e6ed13973c5f624c24b2"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -116,7 +120,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.14.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.14.tar.gz",
+        "sha256": "fb50a663eefdc76bafa80c82bc045af13b1363e8f45cec8b442007aef6a41343"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -137,7 +142,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.13.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.13.tar.gz",
+        "sha256": "d4e77a38f540f2c37f55758f2666655314f1f51c716fea5f279659940efdcf04"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -158,7 +164,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.12.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.12.tar.gz",
+        "sha256": "760687665ab41a5cff9c40b1053c19572bcdaadef1194e5cba1b5e6f824686e7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -179,7 +186,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.11.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.11.tar.gz",
+        "sha256": "17ace0e31ebd639906983b05fe1d51576b948ca5411c2162f55dd34c122162ca"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -200,7 +208,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.10.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.10.tar.gz",
+        "sha256": "cc544fdd065f3dd19113f1d5ba5f61d696e0f810f291f4b585d1dec361b0188e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -221,7 +230,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.9.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.9.tar.gz",
+        "sha256": "7a5c8595ea6cd1f3c8c9b8fc549bc93acccf91c57d0ee4a4c9b56fe8dbd6153d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -242,7 +252,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.8.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.8.tar.gz",
+        "sha256": "e2544bd48d98005b1d0f7dc8a02e1559f9d303b9d8120f130362a40b548bcfcd"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -263,7 +274,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.7.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.7.tar.gz",
+        "sha256": "6eb9d852a97ffbe149e747f54d63e39a674fa248bb24902a14c079803067949a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -284,7 +296,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.6.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.6.tar.gz",
+        "sha256": "d1ca2665b34fea164a877637b4ad1624aa23390fe75de91b88e18c5d6ec91978"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -305,7 +318,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.5.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.5.tar.gz",
+        "sha256": "a8252abef9c4e0e672fe247cb46318f00a0aa975e455c8d943ae91492249dc3a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -326,7 +340,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.4.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.4.tar.gz",
+        "sha256": "c3fc800cf9106db4ef5a5ef1fba7d144b21d73b68ad78234e182ebab12079277"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -347,7 +362,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.3.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.3.tar.gz",
+        "sha256": "726a60137ab1aa6784dc575bf7d4c92f5367e937739c8bffcddce79071cf5f50"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -368,7 +384,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.2.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.2.tar.gz",
+        "sha256": "e5101b6c0416d26b8ce2dd3fcdd779eacd93d765a1872789ba099a5f31a338e7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -389,7 +406,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.1.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.1.tar.gz",
+        "sha256": "28ef8c069db19010b9af247b86b05f0f879ac914a4620997c3e5181465170b40"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -410,7 +428,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.7.0.tar.gz",
+        "sha256": "6429f928c32c7f24714f85550b7fdff6fb424b60bc05fafa7bd8137af5182b55"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -431,7 +450,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.6.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.6.0.tar.gz",
+        "sha256": "3d6277179282b00af232d9f97c9e0049ff212636d2a84791b03439c81d1f7b1e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -452,7 +472,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.9.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.9.tar.gz",
+        "sha256": "4432665118e051d412c9185d9de0242ffafe472f7eb9ff82dc59d2d0b3cb6701"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -473,7 +494,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.8.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.8.tar.gz",
+        "sha256": "96551871b722287e1c27e3cbfcba69db06dfe5a03c1b1afdae1e898a3755880d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -494,7 +516,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.7.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.7.tar.gz",
+        "sha256": "27ebca00cd57fda0d9cdf13d9d756e295981c0315d85b14f7435b3b4ff501ad1"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -515,7 +538,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.6.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.6.tar.gz",
+        "sha256": "0ab704247ddb85b65f860923db78013c1376b632785cc3cde77aacddbeac7778"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -536,7 +560,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.5.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.5.tar.gz",
+        "sha256": "f131a3067c78603683f84759de31320444f58d859a77afa77fca858d92ceba60"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -557,7 +582,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.4.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.4.tar.gz",
+        "sha256": "e2854749e326d5fce0d246d9514c259bcdfd210b24e94e21fa20885797aee8d8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -578,7 +604,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.3.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.3.tar.gz",
+        "sha256": "0fcf35ce2f28d8696f9cd92a0845d6210d981e2be4c6c6d55692fe3714e5b79b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -599,7 +626,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.2.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.2.tar.gz",
+        "sha256": "6d1482c1b492893b25ab7e77ee6098fe3ef10585df660e5ffe67e632a8c5b9e4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -620,7 +648,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.1.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.1.tar.gz",
+        "sha256": "81e6574f0b1c0d7cd34fa5e0f3fd34b162fc1c568fc1473880999c2030bfb6f0"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -641,7 +670,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.5.0.tar.gz",
+        "sha256": "27a0031be64c9755bceacad3351d74147af02f23531e9c42f411a0873b743b8d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -662,7 +692,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.7.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.7.tar.gz",
+        "sha256": "d320a180be80726d13b399b17dcaf226484dc362a8d7a1c6a9a9e3bd8eb184fd"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -683,7 +714,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.6.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.6.tar.gz",
+        "sha256": "7db3981015a4168a186c2f554842bd7abb8d1c969f081e8d4208e36fb260059a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -704,7 +736,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.5.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.5.tar.gz",
+        "sha256": "3d0a61f2023749a6b813cadc713234a2ea393cf5482d910cf91584f13a82af13"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -725,7 +758,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.4.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.4.tar.gz",
+        "sha256": "59d77f80fc5bc401263ced056fa6da118bf12e2f9f1f35cc7bcaf749ac1f2bd8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -746,7 +780,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.3.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.3.tar.gz",
+        "sha256": "3b362a6af73e10b0361119bc9fa9569578f9daa486cb487cad79322a34cd6965"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -767,7 +802,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.2.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.2.tar.gz",
+        "sha256": "6bb0cec66f877f694ffd0e6026b33da1df28a204a9d3a65fbe5055d038a3e8bf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -788,7 +824,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.1.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.1.tar.gz",
+        "sha256": "99729d617b0a0cf5bc65ba7d244085bdf3a47eef000bb902efbdc54543a8330b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -809,7 +846,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.4.0.tar.gz",
+        "sha256": "8e1c389627c6275344000e063f2f3d8cb0c1354ca75cf95855e286f173d3bfb5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -830,7 +868,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.3.2.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.3.2.tar.gz",
+        "sha256": "b2f6ba7c6e7145409d698674a4fc883aa16b8b6a2265eacbb80720fe0a0b2603"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -851,7 +890,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.3.1.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.3.1.tar.gz",
+        "sha256": "0da37bbec56054d21108534f55a24a308f72e4dde567593aca101e5f55806c52"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -872,7 +912,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.3.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.3.0.tar.gz",
+        "sha256": "f1c528103844ffb992e17625ac8a3e8ee742021b1c2478e53cee4b085c0f413d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -893,7 +934,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.2.1.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.2.1.tar.gz",
+        "sha256": "1d976ca423d714b7e836cfbc1980b56f49962d0dfe654edb3c2ffa5c713af242"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -914,7 +956,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.2.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.2.0.tar.gz",
+        "sha256": "df549298ea6515058648eaacc62bcc4f82fa34f8b93af7753e30eb35c3841c7d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -935,7 +978,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.1.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.1.0.tar.gz",
+        "sha256": "3487795d54440bdbd41b4b8e7688889526f2f9a652639f6036b9965016c800e7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -956,7 +1000,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.0.2.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.0.2.tar.gz",
+        "sha256": "5c3a4a77796b230efbd74369b0974d14ac0408f2677bd116d4a4b5894b9be372"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -977,7 +1022,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.0.1.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.0.1.tar.gz",
+        "sha256": "3686b4edcd8ec944e7f9cd9b2bb1a2acf265edc8ebbde94f50c8e5dc802fa157"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -998,7 +1044,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v1.0.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v1.0.0.tar.gz",
+        "sha256": "e49954e3b50f2257ab0c890b6151e794790ef7cce881426cb0e0e80037beabb4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1019,7 +1066,8 @@
       "description": "Ultralightweight JSON parser in ANSI C",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/DaveGamble/cJSON/archive/v0.0.0.tar.gz"
+        "url": "https://github.com/DaveGamble/cJSON/archive/v0.0.0.tar.gz",
+        "sha256": "c680fd38dcfd3881278cdd6cf594700157b822901d37a3800da9dbe09cdf7e1e"
       },
       "dependencies": [],
       "build_dependencies": [

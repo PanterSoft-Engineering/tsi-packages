@@ -15,7 +15,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -32,7 +34,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -49,7 +53,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -57,7 +63,8 @@
       "description": "Fast Lexical Analyzer - lexical analyzer generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/westes/flex/releases/download/v2.6.2/flex-2.6.2.tar.gz"
+        "url": "https://github.com/westes/flex/releases/download/v2.6.2/flex-2.6.2.tar.gz",
+        "sha256": "9a01437a1155c799b7dc2508620564ef806ba66250c36bf5f9034b1c207cb2c9"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -65,7 +72,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -73,7 +82,8 @@
       "description": "Fast Lexical Analyzer - lexical analyzer generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/westes/flex/releases/download/v2.6.1/flex-2.6.1.tar.gz"
+        "url": "https://github.com/westes/flex/releases/download/v2.6.1/flex-2.6.1.tar.gz",
+        "sha256": "3c43f9e658e45e8aae3cf69fa11803d60550865f023852830d557c5f0623c13b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -81,7 +91,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -89,7 +101,8 @@
       "description": "Fast Lexical Analyzer - lexical analyzer generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/westes/flex/releases/download/v2.6.0/flex-2.6.0.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/flex/flex-2.6.0.tar.gz",
+        "sha256": "fc367e9deb570ee7fc7893ce5066c2dbdedf3cf27e93f2f39d1318703b028f0c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -97,7 +110,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     },
     {
@@ -105,7 +120,8 @@
       "description": "Fast Lexical Analyzer - lexical analyzer generator",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/westes/flex/releases/download/v2.5.39/flex-2.5.39.tar.gz"
+        "url": "https://github.com/westes/flex/releases/download/flex-2.5.39/flex-2.5.39.tar.gz",
+        "sha256": "71dd1b58158c935027104c830c019e48c73250708af5def45ea256c789318948"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -113,7 +129,9 @@
         "coreutils"
       ],
       "build_system": "autotools",
-      "configure_args": [],
+      "configure_args": [
+        "--disable-nls"
+      ],
       "env": {}
     }
   ]

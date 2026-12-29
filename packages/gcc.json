@@ -1,11 +1,15 @@
 {
   "name": "gcc",
-  "version": "14.3.0",
+  "version": "14.4.0",
   "description": "GNU Compiler Collection - C and C++ compiler",
   "source": {
     "type": "tarball",
-    "url": "https://mirrors.kernel.org/gnu/gcc/gcc-14.3.0/gcc-14.3.0.tar.xz",
-    "sha256": "e0dc77297625631ac8e50fa92fffefe899a4eb702592da5c32ef04e2293aca3a"
+    "url": "https://mirrors.kernel.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
+      "https://ftpmirror.gnu.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz"
+    ],
+    "sha256": "752b6f567beac83159c77a7680b1316bdd784738bff9a9d070112c09da90f6d9"
   },
   "dependencies": [
     "gmp",
@@ -28,9 +32,13 @@
   ],
   "build_system": "custom",
   "build_commands": [
-    "./configure --prefix=$TSI_INSTALL_DIR --enable-languages=c,c++ --disable-multilib --disable-bootstrap --with-system-zlib $(if [ \"$(uname)\" = Darwin ]; then echo --with-sysroot=\"$(xcrun --show-sdk-path)\"; fi)",
-    "make -j$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 2)",
+    "./configure --prefix=$TSI_INSTALL_DIR --enable-languages=c,c++ --disable-multilib --disable-bootstrap --with-system-zlib --without-zstd --with-gmp=\"$CMAKE_PREFIX_PATH\" --with-mpfr=\"$CMAKE_PREFIX_PATH\" --with-mpc=\"$CMAKE_PREFIX_PATH\" $(if [ \"$(uname)\" = Darwin ]; then echo --with-sysroot=\"$(xcrun --show-sdk-path)\"; fi)",
+    "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
     "make install"
   ],
-  "env": {}
+  "env": {},
+  "platforms": [
+    "linux",
+    "darwin-x86_64"
+  ]
 }

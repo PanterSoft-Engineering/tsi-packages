@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/indent/indent-2.2.13.tar.gz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/indent/indent-2.2.13.tar.gz",
+      "https://ftpmirror.gnu.org/gnu/indent/indent-2.2.13.tar.gz"
+    ],
     "sha256": "9e64634fc4ce6797b204bcb8897ce14fdd0ab48ca57696f78767c59cae578095"
   },
   "dependencies": [

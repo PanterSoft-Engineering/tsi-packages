@@ -87,7 +87,9 @@ def get_latest_version_def(pkg: dict) -> Optional[dict]:
 
 def normalize_version_tag(tag: str) -> Optional[str]:
     """Normalize a tag (e.g. v1.2.3 or pkg-1.2.3) to a version string, or None if not version-like."""
-    version = tag.lstrip("v") if tag.startswith("v") else tag
+    # wolfssl tags v5.9.4-stable: a word for "released", not part of the version. The URL already has it.
+    version = re.sub(r"(?i)(?<=\d)[-_.](stable|release|final)$", "", tag)
+    version = version.lstrip("v")
     if "-" in version or "_" in version:
         parts = version.replace("_", "-").split("-")
         if parts and re.match(r"^\d+\.\d+", parts[-1]):
@@ -119,6 +121,20 @@ def fetch_url(url: str, headers: Optional[Dict] = None, token: Optional[str] = N
     except Exception as e:
         print(f"Warning: Failed to fetch {url}: {e}", file=sys.stderr)
         return None
+
+
+def is_missing(url: str) -> bool:
+    """True when the server says there is no such file. Any other trouble is not proof of that."""
+    if not url.startswith(('http://', 'https://')):
+        return False
+    try:
+        req = urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'curl/8'})
+        with urllib.request.urlopen(req, timeout=30):
+            return False
+    except urllib.error.HTTPError as e:
+        return e.code in (404, 410)
+    except Exception:
+        return False
 
 
 def discover_github_versions(repo: str, max_versions: Optional[int] = None, token: Optional[str] = None) -> List[str]:
@@ -332,6 +348,21 @@ def generate_version_definition(base_version: Dict, new_version: str) -> Dict:
                         new_def['source']['url'] = re.sub(pattern, replacement, url)
                         break
 
+        # Mirrors hold the same file under the same version. One that does not
+        # spell the version cannot be rewritten and would serve the old archive.
+        mirrors = []
+        for mirror in new_def['source'].get('mirrors') or []:
+            updated = mirror
+            for old, new in spellings:
+                if old:
+                    updated = updated.replace(old, new)
+            if updated != mirror:
+                mirrors.append(updated)
+        if mirrors:
+            new_def['source']['mirrors'] = mirrors
+        else:
+            new_def['source'].pop('mirrors', None)
+
     # Update git tag if present
     if 'source' in new_def and new_def['source'].get('type') == 'git':
         if 'tag' in new_def['source']:
@@ -450,6 +481,12 @@ def add_versions_to_package(package_file: Path, new_versions: List[str], dry_run
 
         # Generate new version definition
         new_def = generate_version_definition(base_version, version)
+        # Projects rename their archives; the newest address does not fit every version.
+        source = new_def.get('source') or {}
+        if source.get('type') != 'git' and is_missing(source.get('url') or ''):
+            print(f"Skipped {version}: no file at {source['url']}")
+            skipped_count += 1
+            continue
         new_version_defs.append(new_def)
         added_count += 1
 

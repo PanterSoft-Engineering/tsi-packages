@@ -52,7 +52,8 @@
       "description": "Fast JSON parser/generator for C++",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Tencent/rapidjson/archive/v1.0.1.tar.gz"
+        "url": "https://github.com/Tencent/rapidjson/archive/v1.0.1.tar.gz",
+        "sha256": "a9003ad5c6384896ed4fd1f4a42af108e88e1b582261766df32d717ba744ee73"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -74,7 +75,8 @@
       "description": "Fast JSON parser/generator for C++",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Tencent/rapidjson/archive/v1.0.0.tar.gz"
+        "url": "https://github.com/Tencent/rapidjson/archive/v1.0.0.tar.gz",
+        "sha256": "4189b32b9c285f34b37ffe4c0fd5627c1e59c2444daacffe5a96fdfbf08d139b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -96,7 +98,8 @@
       "description": "Fast JSON parser/generator for C++",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/Tencent/rapidjson/archive/v1.0-beta.tar.gz"
+        "url": "https://github.com/Tencent/rapidjson/archive/v1.0-beta.tar.gz",
+        "sha256": "e25d24da71a6f10cf0bba724c756d49168e42dfc3fa795f7de0a13810a8563ee"
       },
       "dependencies": [],
       "build_dependencies": [

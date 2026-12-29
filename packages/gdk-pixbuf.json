@@ -10,7 +10,8 @@
   "dependencies": [
     "glib",
     "libpng",
-    "libjpeg-turbo"
+    "libjpeg-turbo",
+    "libtiff"
   ],
   "build_dependencies": [
     "pkg-config",

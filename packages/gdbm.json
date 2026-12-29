@@ -5,6 +5,10 @@
   "source": {
     "type": "tarball",
     "url": "https://mirrors.kernel.org/gnu/gdbm/gdbm-1.26.tar.gz",
+    "mirrors": [
+      "https://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz",
+      "https://ftpmirror.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz"
+    ],
     "sha256": "6a24504a14de4a744103dcb936be976df6fbe88ccff26065e54c1c47946f4a5e"
   },
   "dependencies": [],
@@ -15,7 +19,8 @@
   "build_system": "autotools",
   "configure_args": [
     "--without-readline",
-    "--disable-tools"
+    "--disable-tools",
+    "--disable-nls"
   ],
   "env": {}
 }

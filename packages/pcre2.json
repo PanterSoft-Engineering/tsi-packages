@@ -12,11 +12,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -38,11 +34,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -64,11 +56,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -90,11 +78,7 @@
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -110,16 +94,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.46/pcre2-10.46.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.46/pcre2-10.46.tar.gz",
+        "sha256": "8d28d7f2c3b970c3a4bf3776bcbb5adfc923183ce74bc8df1ebaad8c1985bd07"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -135,16 +116,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.45/pcre2-10.45.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.45/pcre2-10.45.tar.gz",
+        "sha256": "0e138387df7835d7403b8351e2226c1377da804e0737db0e071b48f07c9d12ee"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -160,16 +138,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.44/pcre2-10.44.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.44/pcre2-10.44.tar.gz",
+        "sha256": "86b9cb0aa3bcb7994faa88018292bc704cdbb708e785f7c74352ff6ea7d3175b"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -185,16 +160,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.43/pcre2-10.43.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.43/pcre2-10.43.tar.gz",
+        "sha256": "889d16be5abb8d05400b33c25e151638b8d4bac0e2d9c76e9d6923118ae8a34e"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -210,16 +182,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.42/pcre2-10.42.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.42/pcre2-10.42.tar.gz",
+        "sha256": "c33b418e3b936ee3153de2c61cc638e7e4fe3156022a5c77d0711bcbb9d64f1f"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -235,16 +204,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.41/pcre2-10.41.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.41/pcre2-10.41.tar.gz",
+        "sha256": "d188f77c239efb0ca192ba7bed109cd307fb205f4b2ad8343c4f69c9079e0371"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -260,16 +226,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.40/pcre2-10.40.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.40/pcre2-10.40.tar.gz",
+        "sha256": "ded42661cab30ada2e72ebff9e725e745b4b16ce831993635136f2ef86177724"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -285,16 +248,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.39/pcre2-10.39.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.39/pcre2-10.39.tar.gz",
+        "sha256": "0781bd2536ef5279b1943471fdcdbd9961a2845e1d2c9ad849b9bd98ba1a9bd4"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -310,16 +270,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.38/pcre2-10.38.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.38/pcre2-10.38.tar.gz",
+        "sha256": "f45762aedc88aa91ad7cbb4f339001836328b7413b024ef4652a68747e766c92"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -335,16 +292,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.37/pcre2-10.37.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.37/pcre2-10.37.tar.gz",
+        "sha256": "04e214c0c40a97b8a5c2b4ae88a3aa8a93e6f2e45c6b3534ddac351f26548577"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -360,16 +314,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.36/pcre2-10.36.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.36/pcre2-10.36.tar.gz",
+        "sha256": "b95ddb9414f91a967a887d69617059fb672b914f56fa3d613812c1ee8e8a1a37"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -385,16 +336,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.35/pcre2-10.35.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.35/pcre2-10.35.tar.gz",
+        "sha256": "8fdcef8c8f4cd735169dd0225fd010487970c1bcadd49e9b90e26c7250a33dc9"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -410,16 +358,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.34/pcre2-10.34.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.34/pcre2-10.34.tar.gz",
+        "sha256": "da6aba7ba2509e918e41f4f744a59fa41a2425c59a298a232e7fe85691e00379"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -435,16 +380,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.33/pcre2-10.33.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.33/pcre2-10.33.tar.gz",
+        "sha256": "e2e2899a97489fc6ad1b0cc3da7952c7cca991b4a0f7db6649b75d9721025d31"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -460,16 +402,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.32/pcre2-10.32.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.32/pcre2-10.32.tar.gz",
+        "sha256": "9ca9be72e1a04f22be308323caa8c06ebd0c51efe99ee11278186cafbc4fe3af"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -485,16 +424,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.31/pcre2-10.31.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.31/pcre2-10.31.tar.gz",
+        "sha256": "e11ebd99dd23a7bccc9127d95d9978101b5f3cf0a6e7d25a1b1ca165a97166c4"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -510,16 +446,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.30/pcre2-10.30.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.30/pcre2-10.30.tar.gz",
+        "sha256": "b549873a39f804480c2e6145a78adcba53e38162d90ef6ea92384f6ecf2fde76"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -535,16 +468,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.23/pcre2-10.23.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.23/pcre2-10.23.tar.gz",
+        "sha256": "bd62f955146a41815d6e2ce011bb75740825c32906b06e377f478599f54ee0dd"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -560,16 +490,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.22/pcre2-10.22.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.22/pcre2-10.22.tar.gz",
+        "sha256": "7627f93f2763ee6e11ac58558d8cfbf29e1070757b45571c0ba30ce9e096505c"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -585,16 +512,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.21/pcre2-10.21.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.21/pcre2-10.21.tar.gz",
+        "sha256": "1cfd43caffe07fe7f2cfafc74c8f0d87b38d80bbb63226a1193407476508e317"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -610,16 +534,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.20/pcre2-10.20.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.20/pcre2-10.20.tar.gz",
+        "sha256": "4af30b4a559d9facc4dbeafecde2b6f4414df64dcc588688f9bceea61669fca7"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -635,16 +556,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.10/pcre2-10.10.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.10/pcre2-10.10.tar.gz",
+        "sha256": "96fe905a682fd506e3f5499c1b9a651cb5170ca37c258f853d547b5fe6f7631d"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [
@@ -660,16 +578,13 @@
       "description": "Perl Compatible Regular Expressions library (version 2)",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.00/pcre2-10.00.tar.gz"
+        "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.00/pcre2-10.00.tar.gz",
+        "sha256": "47871adbd977035a5176f92469db52126218c7c16f2adc2d1be9e1d44284ddda"
       },
       "dependencies": [],
       "build_dependencies": [
         "make",
-        "coreutils",
-        "sed",
-        "grep",
-        "gawk",
-        "bash"
+        "coreutils"
       ],
       "build_system": "autotools",
       "configure_args": [

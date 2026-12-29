@@ -16,5 +16,10 @@
     "--with-libevent=$TSI_INSTALL_DIR",
     "--disable-docs"
   ],
-  "env": {}
+  "env": {},
+  "configure_args_darwin": [
+    "--with-libevent=$TSI_INSTALL_DIR",
+    "--disable-docs",
+    "ac_cv_func_sandbox_init=no"
+  ]
 }

@@ -15,7 +15,9 @@
   "configure_args": [
     "--with-ssl=$TSI_INSTALL_DIR",
     "--disable-systemd",
-    "--disable-libwrap"
+    "--disable-libwrap",
+    "ac_cv_header_mimalloc_h=no",
+    "ac_cv_search_mi_malloc=no"
   ],
   "env": {}
 }

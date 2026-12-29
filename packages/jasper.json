@@ -23,7 +23,8 @@
         "-DJAS_ENABLE_DOC=OFF",
         "-DJAS_ENABLE_OPENGL=OFF",
         "-DJAS_ENABLE_AUTOMATIC_DEPENDENCIES=OFF",
-        "-DALLOW_IN_SOURCE_BUILD=ON"
+        "-DALLOW_IN_SOURCE_BUILD=ON",
+        "-DJAS_ENABLE_LIBHEIF=OFF"
       ],
       "env": {}
     },
@@ -49,7 +50,8 @@
         "-DJAS_ENABLE_DOC=OFF",
         "-DJAS_ENABLE_OPENGL=OFF",
         "-DJAS_ENABLE_AUTOMATIC_DEPENDENCIES=OFF",
-        "-DALLOW_IN_SOURCE_BUILD=ON"
+        "-DALLOW_IN_SOURCE_BUILD=ON",
+        "-DJAS_ENABLE_LIBHEIF=OFF"
       ],
       "env": {}
     }

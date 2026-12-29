@@ -52,7 +52,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/2.0.3.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/2.0.3.tar.gz",
+        "sha256": "c8b34f1de05d40d7edc9da4f887759ede0e6d3806e218073b62b5a20c1cd8805"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -74,7 +75,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/2.0.2.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/2.0.2.tar.gz",
+        "sha256": "859c329279695cce79235fb556f6677343c15be841c4ba4da7368905abfa4740"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -96,7 +98,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/2.0.1.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/2.0.1.tar.gz",
+        "sha256": "096403d319920ec77adb50edc5380ad79a4325671fd307b90bdc4053d2359c6c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -118,7 +121,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/2.0.0.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/2.0.0.tar.gz",
+        "sha256": "9e9a4c7f3fca72e5294e9ea1fd8d29a3799e942a2b064a7f1b3900cebe9af951"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -140,7 +144,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.12.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.12.tar.gz",
+        "sha256": "5f0d297154da89f0131b71110c0e95af78b6127d6252930441fd20671bb28167"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -162,7 +167,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.11.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.11.tar.gz",
+        "sha256": "b83654cfbeea55b58f032f846ec99fbfe620a39e2d3d993e86ab225be8a304ae"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -184,7 +190,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.10.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.10.tar.gz",
+        "sha256": "1c83530422a8e34ace94b1d3911e46e478e69815294b0420ff8c6f2aeee2001b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -206,7 +213,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.9.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.9.tar.gz",
+        "sha256": "0b66a3839b553d3a4944e580fcf6ce8863ac9216534e33c2f967ffdf37e504ff"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -228,7 +236,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.8.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.8.tar.gz",
+        "sha256": "df727299e383edad6ede72a86203c40f573aab079921d71a225301cfe6db1668"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -250,7 +259,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.7.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.7.tar.gz",
+        "sha256": "065b57f44c10930b7f9eb43e1619f8d1bce4878ddefb9951c1ef9c51283bd600"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -272,7 +282,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.6.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.6.tar.gz",
+        "sha256": "4cf8fce46576caca572105be758d223ed025c3a5670c38b86aa21697494c9793"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -294,7 +305,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.5.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.5.tar.gz",
+        "sha256": "93f9f399cb58f54e98af62747f9281fdbda403548020f503428780580d420368"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -316,7 +328,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.4.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.4.tar.gz",
+        "sha256": "2fd9c32bc9fe7d124d0a524dcfce39bc543fba3ede2dc7dc61b0d3fbddbf72e1"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -338,7 +351,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.3.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.3.tar.gz",
+        "sha256": "f36cda703cd261e79b55826b10de65fed5b2e659d097c2d6335a36c9b504a1d5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -360,7 +374,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.2.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.2.tar.gz",
+        "sha256": "884d1c184b895ac357248b86cdc7727ad3dc447a1f2910338a5af81b04adc85f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -382,7 +397,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.1.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.1.tar.gz",
+        "sha256": "d70ce90b8c83b49205d8f5c1658f55e95b84f88dad33c1bef9e4e22caf63a606"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -404,7 +420,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/1.0.0.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/1.0.0.tar.gz",
+        "sha256": "a326f7cd9c9bca0311fdaffbc06060116ca51b9077ca512bd2692daadf15c018"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -426,7 +443,8 @@
       "description": "Yet Another JSON Library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/lloyd/yajl/archive/0.4.0.tar.gz"
+        "url": "https://github.com/lloyd/yajl/archive/0.4.0.tar.gz",
+        "sha256": "056f3d9225617fecb8cd8cc99b9b54f390c5171631720318ec275b99d454db48"
       },
       "dependencies": [],
       "build_dependencies": [

@@ -11,14 +11,17 @@
     "libidn2",
     "libunistring"
   ],
-  "build_dependencies": [],
+  "build_dependencies": [
+    "pkg-config"
+  ],
   "build_system": "autotools",
   "configure_args": [
     "--disable-static",
     "--enable-runtime=libidn2",
     "--enable-builtin",
     "--disable-gtk-doc",
-    "--disable-man"
+    "--disable-man",
+    "--disable-nls"
   ],
   "env": {},
   "env_darwin": {

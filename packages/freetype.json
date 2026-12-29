@@ -21,12 +21,16 @@
   "configure_args": [
     "--with-zlib",
     "--with-png",
-    "--with-bzip2"
+    "--with-bzip2",
+    "--with-brotli=no",
+    "--with-harfbuzz=no"
   ],
   "configure_args_darwin": [
     "--with-zlib",
     "--without-png",
-    "--with-bzip2"
+    "--with-bzip2",
+    "--with-brotli=no",
+    "--with-harfbuzz=no"
   ],
   "env": {}
 }

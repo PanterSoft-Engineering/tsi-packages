@@ -44,7 +44,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.3/zeromq-4.3.3.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.3/zeromq-4.3.3.tar.gz",
+        "sha256": "9d9285db37ae942ed0780c016da87060497877af45094ff9e1a1ca736e3875a2"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -61,7 +62,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.2/zeromq-4.3.2.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.2/zeromq-4.3.2.tar.gz",
+        "sha256": "ebd7b5c830d6428956b67a0454a7f8cbed1de74b3b01e5c33c5378e22740f763"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -78,7 +80,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.1/zeromq-4.3.1.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.1/zeromq-4.3.1.tar.gz",
+        "sha256": "bcbabe1e2c7d0eec4ed612e10b94b112dd5f06fcefa994a0c79a45d835cd21eb"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -95,7 +98,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.0/zeromq-4.3.0.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.3.0/zeromq-4.3.0.tar.gz",
+        "sha256": "8e9c3af6dc5a8540b356697081303be392ade3f014615028b3c896d0148397fd"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -112,7 +116,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.5/zeromq-4.2.5.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.5/zeromq-4.2.5.tar.gz",
+        "sha256": "cc9090ba35713d59bb2f7d7965f877036c49c5558ea0c290b0dcc6f2a17e489f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -129,7 +134,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.4/zeromq-4.2.4.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.4/zeromq-4.2.4.tar.gz",
+        "sha256": "1ad5c28d44e31f0f7cad09b95bafaca8cc5346ff24a63a5e7d01c954162ad536"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -146,7 +152,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.3/zeromq-4.2.3.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.3/zeromq-4.2.3.tar.gz",
+        "sha256": "8f1e2b2aade4dbfde98d82366d61baef2f62e812530160d2e6d0a5bb24e40bc0"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -163,7 +170,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.2/zeromq-4.2.2.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.2/zeromq-4.2.2.tar.gz",
+        "sha256": "5b23f4ca9ef545d5bd3af55d305765e3ee06b986263b31967435d285a3e6df6b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -180,7 +188,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.1/zeromq-4.2.1.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.1/zeromq-4.2.1.tar.gz",
+        "sha256": "27d1e82a099228ee85a7ddb2260f40830212402c605a4a10b5e5498a7e0e9d03"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -197,7 +206,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.0/zeromq-4.2.0.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.0/zeromq-4.2.0.tar.gz",
+        "sha256": "53b83bf0ee978931f76fa9cb46ad4affea65787264a5f3d140bc743412d0c117"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -214,7 +224,8 @@
       "description": "High-performance messaging library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.0-rc1/zeromq-4.2.0-rc1.tar.gz"
+        "url": "https://github.com/zeromq/libzmq/releases/download/v4.2.0-rc1/zeromq-4.2.0-rc1.tar.gz",
+        "sha256": "d4b4817c5f17a6375d3b83d8cf67d6870b4c9cd9abb13b859d0940335a1d2421"
       },
       "dependencies": [],
       "build_dependencies": [

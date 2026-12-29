@@ -50,7 +50,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-6.0.2/msgpack-6.0.2.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-6.0.2/msgpack-c-6.0.2.tar.gz",
+        "sha256": "5e90943f6f5b6ff6f4bda9146ada46e7e455af3a77568f6d503f35618c1b2a12"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -71,7 +72,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-6.0.1/msgpack-6.0.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-6.0.1/msgpack-c-6.0.1.tar.gz",
+        "sha256": "a349cd9af28add2334c7009e331335af4a5b97d8558b2e9804d05f3b33d97925"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -92,7 +94,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-6.0.0/msgpack-6.0.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-6.0.0/msgpack-c-6.0.0.tar.gz",
+        "sha256": "3654f5e2c652dc52e0a993e270bb57d5702b262703f03771c152bba51602aeba"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -113,7 +116,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-5.0.0/msgpack-5.0.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-5.0.0/msgpack-c-5.0.0.tar.gz",
+        "sha256": "eb6d77f32dbaaae9174d96cacfe02af30bf1ea329c45018074cd95ac6e6fa6e5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -134,7 +138,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.1.3/msgpack-4.1.3.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-4.1.3/msgpack-cxx-4.1.3.tar.gz",
+        "sha256": "2539075ea2f35c15cab5c50ecba00d76fc4cbdcd485840257f15ebb04e8e3e1a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -155,7 +160,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.1.2/msgpack-4.1.2.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-4.1.2/msgpack-cxx-4.1.2.tar.gz",
+        "sha256": "eeddd7faeacbc12e10052bd1e3ec78bd26c69bfbbea9f9264c7ffce9b1ede7b1"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -176,7 +182,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.1.1/msgpack-4.1.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-4.1.1/msgpack-cxx-4.1.1.tar.gz",
+        "sha256": "8115c5edcf20bc1408c798a6bdaec16c1e52b1c34859d4982a0fb03300438f0b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -197,7 +204,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.1.0/msgpack-4.1.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-4.1.0/msgpack-cxx-4.1.0.tar.gz",
+        "sha256": "11e042ffdafda6fc4ebdc5f4f63b352229b89796c2f8aa3e813116ec1dd8377d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -218,7 +226,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.0.3/msgpack-4.0.3.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-4.0.3/msgpack-cxx-4.0.3.tar.gz",
+        "sha256": "9b3c1803b9855b7b023d7f181f66ebb0d6941275ba41d692037e0aa27736443f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -239,7 +248,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.0.2/msgpack-4.0.2.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-4.0.2/msgpack-cxx-4.0.2.tar.gz",
+        "sha256": "e959c63ec5326017166c277c9a1a99317962048de5ffe44ba4cae9559c0229b1"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -260,7 +270,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.0.1/msgpack-4.0.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-4.0.1/msgpack-cxx-4.0.1.tar.gz",
+        "sha256": "acba76ebc3ff9af2fd2649f319b25cd2387c66f75ae74a7a652fe3386e45d498"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -281,7 +292,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.0.0/msgpack-4.0.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-4.0.0/msgpack-c-4.0.0.tar.gz",
+        "sha256": "420fe35e7572f2a168d17e660ef981a589c9cbe77faa25eb34a520e1fcc032c8"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -302,7 +314,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-3.3.0/msgpack-3.3.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-3.3.0/msgpack-3.3.0.tar.gz",
+        "sha256": "6e114d12a5ddb8cb11f669f83f32246e484a8addd0ce93f274996f1941c1f07b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -323,7 +336,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-3.2.1/msgpack-3.2.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-3.2.1/msgpack-3.2.1.tar.gz",
+        "sha256": "433cbcd741e1813db9ae4b2e192b83ac7b1d2dd7968a3e11470eacc6f4ab58d2"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -344,7 +358,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-3.2.0/msgpack-3.2.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-3.2.0/msgpack-3.2.0.tar.gz",
+        "sha256": "fbaa28c363a316fd7523f31d1745cf03eab0d1e1ea5a1c60aa0dffd4ce551afe"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -365,7 +380,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-3.1.1/msgpack-3.1.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-3.1.1/msgpack-3.1.1.tar.gz",
+        "sha256": "8592d12e19ac3796889b8358bc8f78df9272e6aa7a9ea1834bafd68e4073549a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -386,7 +402,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-3.1.0/msgpack-3.1.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-3.1.0/msgpack-3.1.0.tar.gz",
+        "sha256": "2ca2d36672927d7d353927c50be0a06434c0f0fcb9d96ffa0165d9ce40665a6a"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -407,7 +424,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-3.0.1/msgpack-3.0.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-3.0.1/msgpack-3.0.1.tar.gz",
+        "sha256": "9859d44d336f9b023a79a3026bb6a558b2ea346107ab4eadba58236048650690"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -428,7 +446,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-3.0.0/msgpack-3.0.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-3.0.0/msgpack-3.0.0.tar.gz",
+        "sha256": "bfbb71b7c02f806393bc3cbc491b40523b89e64f83860c58e3e54af47de176e4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -449,7 +468,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-2.1.5/msgpack-2.1.5.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-2.1.5/msgpack-2.1.5.tar.gz",
+        "sha256": "6126375af9b204611b9d9f154929f4f747e4599e6ae8443b337915dcf2899d2b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -470,7 +490,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-2.1.3/msgpack-2.1.3.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-2.1.3/msgpack-2.1.3.tar.gz",
+        "sha256": "beaac1209f33276b5a75e7a02f8689ed44b97209cef82ba0909e06f0c45f6cae"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -491,7 +512,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-2.1.2/msgpack-2.1.2.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-2.1.2/msgpack-2.1.2.tar.gz",
+        "sha256": "4f855ac251e927a478aa69e4d3087ec2d5eb62e034e3a7897c1d5d2df97b7863"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -512,7 +534,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-2.1.1/msgpack-2.1.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-2.1.1/msgpack-2.1.1.tar.gz",
+        "sha256": "fce702408f0d228a1b9dcab69590d6a94d3938f694b95c9e5e6249617e98d83f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -533,7 +556,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-2.1.0/msgpack-2.1.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-2.1.0/msgpack-2.1.0.tar.gz",
+        "sha256": "2a748905eabb1320842a405bbf755c3503c504eaa32cfa807d823ec0ab5c52ad"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -554,7 +578,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-2.0.0/msgpack-2.0.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-2.0.0/msgpack-2.0.0.tar.gz",
+        "sha256": "41de0989a3385061ab7307a1005655e780def6fc9c89af0ec942616aa787e136"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -575,7 +600,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-1.4.2/msgpack-1.4.2.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-1.4.2/msgpack-1.4.2.tar.gz",
+        "sha256": "c0f1da8462ea44b23f89573eff04a1f329bcff6fd80eb0d4b976d7f19caf1fa2"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -596,7 +622,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-1.4.1/msgpack-1.4.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-1.4.1/msgpack-1.4.1.tar.gz",
+        "sha256": "8ac512f52b30572f0244d6f521847ef3c54a59097dc05b479ac282bf1374f22e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -617,7 +644,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-1.4.0/msgpack-1.4.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-1.4.0/msgpack-1.4.0.tar.gz",
+        "sha256": "2136f71560dc634492095aca5fc6d0fec30ce981b34b9777e03a366fbe3f550b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -638,7 +666,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-1.3.0/msgpack-1.3.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-1.3.0/msgpack-1.3.0.tar.gz",
+        "sha256": "b539c9aa1bbe728b9c43bfae7120353461793fa007363aae8e4bb8297948b4b7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -659,7 +688,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-1.2.0/msgpack-1.2.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-1.2.0/msgpack-1.2.0.tar.gz",
+        "sha256": "a7963b22665cecd1f72d8404b70be95a9c376084e9790833a7942c6633b33ca0"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -680,7 +710,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-1.1.0/msgpack-1.1.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-1.1.0/msgpack-1.1.0.tar.gz",
+        "sha256": "a8d400e2f0cae811a150f564d95c7ad6f30a77ad4584303de06467234b73f345"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -701,7 +732,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-1.0.1/msgpack-1.0.1.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-1.0.1/msgpack-1.0.1.tar.gz",
+        "sha256": "a070d27d16133fe508fca72af434cd9e114709fffc1973de3dd3d3e6a987e250"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -722,7 +754,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-1.0.0/msgpack-1.0.0.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-1.0.0/msgpack-1.0.0.tar.gz",
+        "sha256": "494717d9837add0f686a77fc7ebffd7e39338cc7542cbb369aef4673eec1c3eb"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -743,28 +776,8 @@
       "description": "Efficient binary serialization format",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-0.5.9/msgpack-0.5.9.tar.gz"
-      },
-      "dependencies": [],
-      "build_dependencies": [
-        "cmake",
-        "make",
-        "coreutils"
-      ],
-      "build_system": "cmake",
-      "cmake_args": [
-        "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
-        "-DCMAKE_BUILD_TYPE=Release",
-        "-DMSGPACK_BUILD_TESTS=OFF"
-      ],
-      "env": {}
-    },
-    {
-      "version": "0.5.8",
-      "description": "Efficient binary serialization format",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/msgpack/msgpack-c/releases/download/c-0.5.8/msgpack-0.5.8.tar.gz"
+        "url": "https://github.com/msgpack/msgpack-c/releases/download/cpp-0.5.9/msgpack-0.5.9.tar.gz",
+        "sha256": "6139614b4142df3773d74e9d9a4dbb6dd0430103cfa7b083e723cde0ec1e7fdd"
       },
       "dependencies": [],
       "build_dependencies": [

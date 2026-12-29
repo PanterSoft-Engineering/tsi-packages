@@ -9,7 +9,9 @@
   },
   "dependencies": [
     "zlib",
-    "libjpeg-turbo"
+    "libjpeg-turbo",
+    "xz",
+    "zstd"
   ],
   "build_dependencies": [
     "pkg-config",
@@ -18,7 +20,11 @@
   ],
   "build_system": "autotools",
   "configure_args": [
-    "--with-jpeg"
+    "--with-jpeg",
+    "--disable-webp",
+    "--disable-lerc",
+    "--disable-jbig",
+    "--disable-libdeflate"
   ],
   "env": {}
 }

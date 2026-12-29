@@ -16,7 +16,9 @@
   "build_dependencies": [
     "cmake",
     "make",
-    "coreutils"
+    "coreutils",
+    "pkg-config",
+    "python"
   ],
   "build_system": "cmake",
   "cmake_args": [

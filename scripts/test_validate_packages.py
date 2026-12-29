@@ -28,7 +28,8 @@ def good(name, **over):
     data = {
         "name": name,
         "version": "1.0",
-        "source": {"type": "tarball", "url": f"https://example.com/{name}-1.0.tar.gz"},
+        "source": {"type": "tarball", "url": f"https://example.com/{name}-1.0.tar.gz",
+                   "sha256": "ab" * 32},
         "build_system": "make",
     }
     data.update(over)
@@ -138,6 +139,20 @@ def main():
         r = run(d)
         assert r.returncode == 1 and "must be an array" in r.stdout, r.stdout
         (d / "meta-ok.json").unlink()
+
+        # Mirrors: right version, and a checksum, so every host serves one file.
+        def mirrored(url, **extra):
+            return good("m", source={"type": "tarball", "url": "https://example.com/m-1.0.tar.gz",
+                                     "mirrors": [url], **extra})
+        write(d, "m", mirrored("https://b.example/m-1.0.tar.gz", sha256="ab" * 32))
+        r = run(d)
+        assert r.returncode == 0, r.stdout
+        write(d, "m", mirrored("https://b.example/m-0.9.tar.gz", sha256="ab" * 32))
+        r = run(d)
+        assert r.returncode == 1 and "nowhere in its mirror" in r.stdout, r.stdout
+        write(d, "m", mirrored("https://b.example/m-1.0.tar.gz"))
+        r = run(d)
+        assert r.returncode == 1 and "needs a sha256" in r.stdout, r.stdout
 
     print("validate-packages self-check passed")
 

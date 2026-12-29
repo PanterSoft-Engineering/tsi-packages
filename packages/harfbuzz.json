@@ -21,12 +21,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -49,12 +57,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -77,12 +93,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -105,12 +129,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -133,12 +165,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -161,12 +201,20 @@
       ],
       "build_system": "meson",
       "configure_args": [
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
       "env": {},
       "configure_args_darwin": [
         "-Dcoretext=enabled",
-        "-Dintrospection=disabled"
+        "-Dintrospection=disabled",
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ]
     },
     {
@@ -174,7 +222,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/12.1.0/harfbuzz-12.1.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/12.1.0/harfbuzz-12.1.0.tar.xz",
+        "sha256": "e5c81b7f6e0b102dfb000cfa424538b8e896ab78a2f4b8a5ec8cae62ab43369e"
       },
       "dependencies": [
         "freetype",
@@ -188,7 +237,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -196,7 +250,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/12.0.0/harfbuzz-12.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/12.0.0/harfbuzz-12.0.0.tar.xz",
+        "sha256": "9f63c4a0fcdcb90b5a2c54dd17ad23429dfb281de6c0986863b8a89a05e5bc27"
       },
       "dependencies": [
         "freetype",
@@ -210,7 +265,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -218,7 +278,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.5.1/harfbuzz-11.5.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.5.1/harfbuzz-11.5.1.tar.xz",
+        "sha256": "972a60a8d274d49e70361da6920c3a73dfb0fb4387f6c6811906a47ba634d8a1"
       },
       "dependencies": [
         "freetype",
@@ -232,7 +293,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -240,7 +306,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.5.0/harfbuzz-11.5.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.5.0/harfbuzz-11.5.0.tar.xz",
+        "sha256": "2d30ba45c4c8ec4de661a1002b4f88d0841ff1a3087f34629275f5436d722109"
       },
       "dependencies": [
         "freetype",
@@ -254,7 +321,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -262,7 +334,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.5/harfbuzz-11.4.5.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.5/harfbuzz-11.4.5.tar.xz",
+        "sha256": "0f052eb4ab01d8bae98ba971c954becb32be57d7250f18af343b1d27892e03fa"
       },
       "dependencies": [
         "freetype",
@@ -276,7 +349,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -284,7 +362,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.4/harfbuzz-11.4.4.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.4/harfbuzz-11.4.4.tar.xz",
+        "sha256": "1053f17146ea587fafa9f56c9e4e0f4b3fefae4ba2569155d8bc9a35208f58c5"
       },
       "dependencies": [
         "freetype",
@@ -298,7 +377,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -306,7 +390,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.3/harfbuzz-11.4.3.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.3/harfbuzz-11.4.3.tar.xz",
+        "sha256": "6660415ad48fa1a46e4fa75fcdb70ff819c452153f08677d34ffb29eda66415d"
       },
       "dependencies": [
         "freetype",
@@ -320,7 +405,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -328,7 +418,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.2/harfbuzz-11.4.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.2/harfbuzz-11.4.2.tar.xz",
+        "sha256": "49ff7bd4a506486057f2918ecc856a249e3972f27ea49e3d2aa0f2afb59a57dd"
       },
       "dependencies": [
         "freetype",
@@ -342,7 +433,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -350,7 +446,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.1/harfbuzz-11.4.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.1/harfbuzz-11.4.1.tar.xz",
+        "sha256": "7aafab93115eb56cdc9a931ab7d19ff60d7f2937b599d140f17236f374e32698"
       },
       "dependencies": [
         "freetype",
@@ -364,7 +461,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -372,7 +474,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.0/harfbuzz-11.4.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.4.0/harfbuzz-11.4.0.tar.xz",
+        "sha256": "9ec4ac90f708f27e25c596358bb1c00c56f2cf4c2584c19dc1f2e3192cc255a4"
       },
       "dependencies": [
         "freetype",
@@ -386,7 +489,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -394,7 +502,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.3.3/harfbuzz-11.3.3.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.3.3/harfbuzz-11.3.3.tar.xz",
+        "sha256": "e1fbca6b32a91ae91ecd9eb2ca8d47a5bfe2b1cb2e54855ab7a0b464919ef358"
       },
       "dependencies": [
         "freetype",
@@ -408,7 +517,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -416,7 +530,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.3.2/harfbuzz-11.3.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.3.2/harfbuzz-11.3.2.tar.xz",
+        "sha256": "d58ada9b2d28821245e8bdb8b94a4e2dad01a08c50d57feb027b32e84c9abfb1"
       },
       "dependencies": [
         "freetype",
@@ -430,7 +545,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -438,7 +558,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.3.1/harfbuzz-11.3.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.3.1/harfbuzz-11.3.1.tar.xz",
+        "sha256": "d554cca69023178664d36d843af9516e2e2c4c5dfcd117d773a3529f446efa7b"
       },
       "dependencies": [
         "freetype",
@@ -452,7 +573,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -460,7 +586,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.3.0/harfbuzz-11.3.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.3.0/harfbuzz-11.3.0.tar.xz",
+        "sha256": "ebf40a47704d529d27a5cdd5468c5172e1a20277a65f161a5af5157b241e1120"
       },
       "dependencies": [
         "freetype",
@@ -474,7 +601,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -482,7 +614,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.2.1/harfbuzz-11.2.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.2.1/harfbuzz-11.2.1.tar.xz",
+        "sha256": "093714c8548a285094685f0bdc999e202d666b59eeb3df2ff921ab68b8336a49"
       },
       "dependencies": [
         "freetype",
@@ -496,7 +629,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -504,7 +642,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.2.0/harfbuzz-11.2.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.2.0/harfbuzz-11.2.0.tar.xz",
+        "sha256": "50f7d0a208367e606dbf6eecc5cfbecc01a47be6ee837ae7aff2787e24b09b45"
       },
       "dependencies": [
         "freetype",
@@ -518,7 +657,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -526,7 +670,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.1.0/harfbuzz-11.1.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.1.0/harfbuzz-11.1.0.tar.xz",
+        "sha256": "477f0d48c34dc32093b45304178eb9733361ca1832b5159879c99e6d40227969"
       },
       "dependencies": [
         "freetype",
@@ -540,7 +685,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -548,7 +698,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.0.1/harfbuzz-11.0.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.0.1/harfbuzz-11.0.1.tar.xz",
+        "sha256": "4a7890090538136db64742073af4b4d776ab8b50e6855676a8165eb8b7f60b7a"
       },
       "dependencies": [
         "freetype",
@@ -562,7 +713,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -570,7 +726,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.0.0/harfbuzz-11.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/11.0.0/harfbuzz-11.0.0.tar.xz",
+        "sha256": "f16351bafe214725fe2c1d5b59f0d93e49905a4b247899fb90d70cff953a2b9b"
       },
       "dependencies": [
         "freetype",
@@ -584,7 +741,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -592,7 +754,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.4.0/harfbuzz-10.4.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.4.0/harfbuzz-10.4.0.tar.xz",
+        "sha256": "480b6d25014169300669aa1fc39fb356c142d5028324ea52b3a27648b9beaad8"
       },
       "dependencies": [
         "freetype",
@@ -606,7 +769,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -614,7 +782,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.3.0/harfbuzz-10.3.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.3.0/harfbuzz-10.3.0.tar.xz",
+        "sha256": "cd63fc3cbae32622588e46e0670fabf78ee6cff44a6348ca7f037dae9a32f9ea"
       },
       "dependencies": [
         "freetype",
@@ -628,7 +797,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -636,7 +810,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.2.0/harfbuzz-10.2.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.2.0/harfbuzz-10.2.0.tar.xz",
+        "sha256": "620e3468faec2ea8685d32c46a58469b850ef63040b3565cde05959825b48227"
       },
       "dependencies": [
         "freetype",
@@ -650,7 +825,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -658,7 +838,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.1.0/harfbuzz-10.1.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.1.0/harfbuzz-10.1.0.tar.xz",
+        "sha256": "6ce3520f2d089a33cef0fc48321334b8e0b72141f6a763719aaaecd2779ecb82"
       },
       "dependencies": [
         "freetype",
@@ -672,7 +853,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -680,7 +866,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.0.1/harfbuzz-10.0.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.0.1/harfbuzz-10.0.1.tar.xz",
+        "sha256": "b2cb13bd351904cb9038f907dc0dee0ae07127061242fe3556b2795c4e9748fc"
       },
       "dependencies": [
         "freetype",
@@ -694,7 +881,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -702,7 +894,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.0.0/harfbuzz-10.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/10.0.0/harfbuzz-10.0.0.tar.xz",
+        "sha256": "c2dfe016ad833a5043ecc6579043f04e8e6d50064e02ad449bb466e6431e3e04"
       },
       "dependencies": [
         "freetype",
@@ -716,7 +909,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -724,7 +922,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/9.0.0/harfbuzz-9.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/9.0.0/harfbuzz-9.0.0.tar.xz",
+        "sha256": "a41b272ceeb920c57263ec851604542d9ec85ee3030506d94662067c7b6ab89e"
       },
       "dependencies": [
         "freetype",
@@ -738,7 +937,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -746,7 +950,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.5.0/harfbuzz-8.5.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.5.0/harfbuzz-8.5.0.tar.xz",
+        "sha256": "77e4f7f98f3d86bf8788b53e6832fb96279956e1c3961988ea3d4b7ca41ddc27"
       },
       "dependencies": [
         "freetype",
@@ -760,7 +965,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -768,7 +978,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.4.0/harfbuzz-8.4.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.4.0/harfbuzz-8.4.0.tar.xz",
+        "sha256": "af4ea73e25ab748c8c063b78c2f88e48833db9b2ac369e29bd115702e789755e"
       },
       "dependencies": [
         "freetype",
@@ -782,7 +993,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -790,7 +1006,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.3.1/harfbuzz-8.3.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.3.1/harfbuzz-8.3.1.tar.xz",
+        "sha256": "f73e1eacd7e2ffae687bc3f056bb0c705b7a05aee86337686e09da8fc1c2030c"
       },
       "dependencies": [
         "freetype",
@@ -804,7 +1021,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -812,7 +1034,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.3.0/harfbuzz-8.3.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.3.0/harfbuzz-8.3.0.tar.xz",
+        "sha256": "109501eaeb8bde3eadb25fab4164e993fbace29c3d775bcaa1c1e58e2f15f847"
       },
       "dependencies": [
         "freetype",
@@ -826,7 +1049,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -834,7 +1062,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.2.2/harfbuzz-8.2.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.2.2/harfbuzz-8.2.2.tar.xz",
+        "sha256": "e433ad85fbdf57f680be29479b3f964577379aaf319f557eb76569f0ecbc90f3"
       },
       "dependencies": [
         "freetype",
@@ -848,7 +1077,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -856,7 +1090,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.2.1/harfbuzz-8.2.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.2.1/harfbuzz-8.2.1.tar.xz",
+        "sha256": "0fec78f98c9c8faf228957a201c8846f809452c20f8445eb092a1ba6f22dbea5"
       },
       "dependencies": [
         "freetype",
@@ -870,7 +1105,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -878,7 +1118,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.2.0/harfbuzz-8.2.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.2.0/harfbuzz-8.2.0.tar.xz",
+        "sha256": "8cb7117a62f42d5ad25d4a697e1bbfc65933b3eed2ee7f247203c79c9f1b514c"
       },
       "dependencies": [
         "freetype",
@@ -892,7 +1133,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -900,7 +1146,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.1.1/harfbuzz-8.1.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.1.1/harfbuzz-8.1.1.tar.xz",
+        "sha256": "0305ad702e11906a5fc0c1ba11c270b7f64a8f5390d676aacfd71db129d6565f"
       },
       "dependencies": [
         "freetype",
@@ -914,7 +1161,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -922,7 +1174,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.1.0/harfbuzz-8.1.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.1.0/harfbuzz-8.1.0.tar.xz",
+        "sha256": "639596da7c26cc503b16b3bf4dfdca77fe832d3c9e06004ef63a7ce53cafbac9"
       },
       "dependencies": [
         "freetype",
@@ -936,7 +1189,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -944,7 +1202,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.0.1/harfbuzz-8.0.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.0.1/harfbuzz-8.0.1.tar.xz",
+        "sha256": "c1ce780acd385569f25b9a29603d1d5bc71e6940e55bfdd4f7266fad50e42620"
       },
       "dependencies": [
         "freetype",
@@ -958,7 +1217,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -966,7 +1230,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.0.0/harfbuzz-8.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/8.0.0/harfbuzz-8.0.0.tar.xz",
+        "sha256": "1f98b5e3d06a344fe667d7e8210094ced458791499839bddde98c167ce6a7c79"
       },
       "dependencies": [
         "freetype",
@@ -980,7 +1245,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -988,7 +1258,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.3.0/harfbuzz-7.3.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.3.0/harfbuzz-7.3.0.tar.xz",
+        "sha256": "20770789749ac9ba846df33983dbda22db836c70d9f5d050cb9aa5347094a8fb"
       },
       "dependencies": [
         "freetype",
@@ -1002,7 +1273,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1010,7 +1286,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.2.0/harfbuzz-7.2.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.2.0/harfbuzz-7.2.0.tar.xz",
+        "sha256": "fc5560c807eae0efd5f95b5aa4c65800c7a8eed6642008a6b1e7e3ffff7873cc"
       },
       "dependencies": [
         "freetype",
@@ -1024,7 +1301,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1032,7 +1314,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.1.0/harfbuzz-7.1.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.1.0/harfbuzz-7.1.0.tar.xz",
+        "sha256": "f135a61cd464c9ed6bc9823764c188f276c3850a8dc904628de2a87966b7077b"
       },
       "dependencies": [
         "freetype",
@@ -1046,7 +1329,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1054,7 +1342,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.0.1/harfbuzz-7.0.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.0.1/harfbuzz-7.0.1.tar.xz",
+        "sha256": "2cf4d3d8f225007511990a36a34195f0d6562ca56df0a8b0885b382837948199"
       },
       "dependencies": [
         "freetype",
@@ -1068,7 +1357,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1076,7 +1370,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.0.0/harfbuzz-7.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/7.0.0/harfbuzz-7.0.0.tar.xz",
+        "sha256": "7b4685b7066c5c6b8dc6cd7b02f63c554fb8cc1c4ddcfc44bc284efa3c20cf28"
       },
       "dependencies": [
         "freetype",
@@ -1090,7 +1385,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1098,7 +1398,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/6.0.0/harfbuzz-6.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/6.0.0/harfbuzz-6.0.0.tar.xz",
+        "sha256": "1d1010a1751d076d5291e433c138502a794d679a7498d1268ee21e2d4a140eb4"
       },
       "dependencies": [
         "freetype",
@@ -1112,7 +1413,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1120,7 +1426,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.3.1/harfbuzz-5.3.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.3.1/harfbuzz-5.3.1.tar.xz",
+        "sha256": "4a6ce097b75a8121facc4ba83b5b083bfec657f45b003cd5a3424f2ae6b4434d"
       },
       "dependencies": [
         "freetype",
@@ -1134,7 +1441,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1142,7 +1454,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.3.0/harfbuzz-5.3.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.3.0/harfbuzz-5.3.0.tar.xz",
+        "sha256": "a05e19e3f52da24ed071522f0fddf872157d7d25e869cfd156cd6f1e81c42152"
       },
       "dependencies": [
         "freetype",
@@ -1156,7 +1469,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1164,7 +1482,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.2.0/harfbuzz-5.2.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.2.0/harfbuzz-5.2.0.tar.xz",
+        "sha256": "735a94917b47936575acb4d4fa7e7986522f8a89527e4635721474dee2bc942c"
       },
       "dependencies": [
         "freetype",
@@ -1178,7 +1497,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1186,7 +1510,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.1.0/harfbuzz-5.1.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.1.0/harfbuzz-5.1.0.tar.xz",
+        "sha256": "2edb95db668781aaa8d60959d21be2ff80085f31b12053cdd660d9a50ce84f05"
       },
       "dependencies": [
         "freetype",
@@ -1200,7 +1525,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1208,7 +1538,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.0.1/harfbuzz-5.0.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.0.1/harfbuzz-5.0.1.tar.xz",
+        "sha256": "d0094299a36346b9f5540aa159b358425c022b19fcdf72165eaf94046a179166"
       },
       "dependencies": [
         "freetype",
@@ -1222,7 +1553,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1230,7 +1566,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.0.0/harfbuzz-5.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/5.0.0/harfbuzz-5.0.0.tar.xz",
+        "sha256": "ed639e9c69b0ea049d5884b77459d16d822a79be97abaadf0dafcb2b482c9733"
       },
       "dependencies": [
         "freetype",
@@ -1244,7 +1581,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1252,7 +1594,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.4.1/harfbuzz-4.4.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.4.1/harfbuzz-4.4.1.tar.xz",
+        "sha256": "c5bc33ac099b2e52f01d27cde21cee4281b9d5bfec7684135e268512478bc9ee"
       },
       "dependencies": [
         "freetype",
@@ -1266,7 +1609,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1274,7 +1622,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.4.0/harfbuzz-4.4.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.4.0/harfbuzz-4.4.0.tar.xz",
+        "sha256": "02035eddb9d84112834abd1654ce0e177d14f41fd8ce0c29d5b4376888890790"
       },
       "dependencies": [
         "freetype",
@@ -1288,7 +1637,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1296,7 +1650,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.3.0/harfbuzz-4.3.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.3.0/harfbuzz-4.3.0.tar.xz",
+        "sha256": "a49628f4c4c8e6d8df95ef44935a93446cf2e46366915b0e3ca30df21fffb530"
       },
       "dependencies": [
         "freetype",
@@ -1310,7 +1665,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1318,7 +1678,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.2.1/harfbuzz-4.2.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.2.1/harfbuzz-4.2.1.tar.xz",
+        "sha256": "bd17916513829aeff961359a5ccebba6de2f4bf37a91faee3ac29c120e3d7ee1"
       },
       "dependencies": [
         "freetype",
@@ -1332,7 +1693,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1340,7 +1706,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.2.0/harfbuzz-4.2.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.2.0/harfbuzz-4.2.0.tar.xz",
+        "sha256": "f2200f177768bdc21445aa09703326f3bbe8114ac083d081fe1a79d305c7ae73"
       },
       "dependencies": [
         "freetype",
@@ -1354,7 +1721,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1362,7 +1734,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.1.0/harfbuzz-4.1.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.1.0/harfbuzz-4.1.0.tar.xz",
+        "sha256": "f7984ff4241d4d135f318a93aa902d910a170a8265b7eaf93b5d9a504eed40c8"
       },
       "dependencies": [
         "freetype",
@@ -1376,7 +1749,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1384,7 +1762,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.0.1/harfbuzz-4.0.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.0.1/harfbuzz-4.0.1.tar.xz",
+        "sha256": "98f68777272db6cd7a3d5152bac75083cd52a26176d87bc04c8b3929d33bce49"
       },
       "dependencies": [
         "freetype",
@@ -1398,7 +1777,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1406,7 +1790,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.0.0/harfbuzz-4.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/4.0.0/harfbuzz-4.0.0.tar.xz",
+        "sha256": "ab61d4e3fc0c30072e98b46aa7727fc3eed36a85d2b6b9274cec7eaadea97cb7"
       },
       "dependencies": [
         "freetype",
@@ -1420,7 +1805,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1428,7 +1818,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.4.0/harfbuzz-3.4.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.4.0/harfbuzz-3.4.0.tar.xz",
+        "sha256": "7158a87c4db82521fc506711f0c8864115f0292d95f7136c8812c11811cdf952"
       },
       "dependencies": [
         "freetype",
@@ -1442,7 +1833,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1450,7 +1846,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.3.2/harfbuzz-3.3.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.3.2/harfbuzz-3.3.2.tar.xz",
+        "sha256": "1c13bca136c4f66658059853e2c1253f34c88f4b5c5aba6050aba7b5e0ce2503"
       },
       "dependencies": [
         "freetype",
@@ -1464,7 +1861,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1472,7 +1874,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.3.1/harfbuzz-3.3.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.3.1/harfbuzz-3.3.1.tar.xz",
+        "sha256": "8c083384838f39f4a4856a6584def595b10cc071754a08d5e999293462b34296"
       },
       "dependencies": [
         "freetype",
@@ -1486,7 +1889,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1494,7 +1902,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.3.0/harfbuzz-3.3.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.3.0/harfbuzz-3.3.0.tar.xz",
+        "sha256": "f6fb9f28d3df7c027f38b283ec28944fb9900ab2898b149c75c91c34c9c186e6"
       },
       "dependencies": [
         "freetype",
@@ -1508,7 +1917,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1516,7 +1930,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.2.0/harfbuzz-3.2.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.2.0/harfbuzz-3.2.0.tar.xz",
+        "sha256": "0ada50a1c199bb6f70843ab893c55867743a443b84d087d54df08ad883ebc2cd"
       },
       "dependencies": [
         "freetype",
@@ -1530,7 +1945,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1538,7 +1958,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.1.2/harfbuzz-3.1.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.1.2/harfbuzz-3.1.2.tar.xz",
+        "sha256": "4056b1541dd8bbd8ec29207fe30e568805c0705515632d7fec53a94399bc7945"
       },
       "dependencies": [
         "freetype",
@@ -1552,7 +1973,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1560,7 +1986,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.1.1/harfbuzz-3.1.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.1.1/harfbuzz-3.1.1.tar.xz",
+        "sha256": "f3f3247bdeabf36765acc237a5f651e651e4e9706582b9cc2cf6c9b8102dfa93"
       },
       "dependencies": [
         "freetype",
@@ -1574,7 +2001,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1582,7 +2014,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.1.0/harfbuzz-3.1.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.1.0/harfbuzz-3.1.0.tar.xz",
+        "sha256": "2359390944a74a933d2b1bd214754a5b3f817916a09c6d4ca3d263473cf19b8e"
       },
       "dependencies": [
         "freetype",
@@ -1596,7 +2029,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1604,7 +2042,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.0.0/harfbuzz-3.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/3.0.0/harfbuzz-3.0.0.tar.xz",
+        "sha256": "036b0ee118451539783ec7864148bb4106be42a2eb964df4e83e6703ec46f3d9"
       },
       "dependencies": [
         "freetype",
@@ -1618,7 +2057,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1626,7 +2070,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.9.1/harfbuzz-2.9.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.9.1/harfbuzz-2.9.1.tar.xz",
+        "sha256": "0edcc980f526a338452180e701d6aba6323aef457b6686976a7d17ccbddc51cf"
       },
       "dependencies": [
         "freetype",
@@ -1640,7 +2085,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1648,7 +2098,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.9.0/harfbuzz-2.9.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.9.0/harfbuzz-2.9.0.tar.xz",
+        "sha256": "3e1c2e1d2c65d56364fd16d1c41a06b2a35795496f78dfff635c2b7414b54c5a"
       },
       "dependencies": [
         "freetype",
@@ -1662,7 +2113,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1670,7 +2126,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.8.2/harfbuzz-2.8.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.8.2/harfbuzz-2.8.2.tar.xz",
+        "sha256": "d58461395ce28b9dc03903254374dd70c38c8c28c5046db123c08f7ab9417be7"
       },
       "dependencies": [
         "freetype",
@@ -1684,7 +2141,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1692,7 +2154,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.8.1/harfbuzz-2.8.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.8.1/harfbuzz-2.8.1.tar.xz",
+        "sha256": "4124f663ec4bf4e294d9cf230668370b4249a48ff34deaf0f06e8fc82d891300"
       },
       "dependencies": [
         "freetype",
@@ -1706,7 +2169,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1714,7 +2182,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.8.0/harfbuzz-2.8.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.8.0/harfbuzz-2.8.0.tar.xz",
+        "sha256": "a1079fd021adaf5683351f34587a255975cc3bcadba31246ae40ebebb95ecd42"
       },
       "dependencies": [
         "freetype",
@@ -1728,7 +2197,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1736,7 +2210,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.4/harfbuzz-2.7.4.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.4/harfbuzz-2.7.4.tar.xz",
+        "sha256": "6ad11d653347bd25d8317589df4e431a2de372c0cf9be3543368e07ec23bb8e7"
       },
       "dependencies": [
         "freetype",
@@ -1750,7 +2225,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1758,7 +2238,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.3/harfbuzz-2.7.3.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.3/harfbuzz-2.7.3.tar.xz",
+        "sha256": "97bf10e7bc576a4e60a1cb45388669b778bb7787660d8666c4e554f021cdead9"
       },
       "dependencies": [
         "freetype",
@@ -1772,7 +2253,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1780,7 +2266,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.2/harfbuzz-2.7.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.2/harfbuzz-2.7.2.tar.xz",
+        "sha256": "b8c048d7c2964a12f2c80deb6634dfc836b603dd12bf0d0a3df1627698e220ce"
       },
       "dependencies": [
         "freetype",
@@ -1794,7 +2281,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1802,7 +2294,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.1/harfbuzz-2.7.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.1/harfbuzz-2.7.1.tar.xz",
+        "sha256": "e95ee43b6bd0d3d1307e2aacf0f9c0050e5baceb21988b367b833028114aa569"
       },
       "dependencies": [
         "freetype",
@@ -1816,7 +2309,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1824,7 +2322,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.7.0/harfbuzz-2.7.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/archive/refs/tags/2.7.0.tar.gz",
+        "sha256": "4dba05de1fd44705f54c40d801e0e3d4833555d004cb611cc18675173feae75b"
       },
       "dependencies": [
         "freetype",
@@ -1838,7 +2337,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1846,7 +2350,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.8/harfbuzz-2.6.8.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.8/harfbuzz-2.6.8.tar.xz",
+        "sha256": "6648a571a27f186e47094121f0095e1b809e918b3037c630c7f38ffad86e3035"
       },
       "dependencies": [
         "freetype",
@@ -1860,7 +2365,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1868,7 +2378,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.7/harfbuzz-2.6.7.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.7/harfbuzz-2.6.7.tar.xz",
+        "sha256": "49e481d06cdff97bf68d99fa26bdf785331f411614485d892ea4c78eb479b218"
       },
       "dependencies": [
         "freetype",
@@ -1882,7 +2393,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1890,7 +2406,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.6/harfbuzz-2.6.6.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.6/harfbuzz-2.6.6.tar.xz",
+        "sha256": "84d0f1fb4cf4b3ee398ac20eaa608ca9f7cd90d992a44540fdcb16469bb460e5"
       },
       "dependencies": [
         "freetype",
@@ -1904,7 +2421,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1912,7 +2434,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.5/harfbuzz-2.6.5.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.5/harfbuzz-2.6.5.tar.xz",
+        "sha256": "126ea030bcb66fca518d43162443d337e60933c3729c23f8a25da3a1c7371dfd"
       },
       "dependencies": [
         "freetype",
@@ -1926,7 +2449,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1934,7 +2462,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.4/harfbuzz-2.6.4.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.4/harfbuzz-2.6.4.tar.xz",
+        "sha256": "9413b8d96132d699687ef914ebb8c50440efc87b3f775d25856d7ec347c03c12"
       },
       "dependencies": [
         "freetype",
@@ -1948,7 +2477,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1956,7 +2490,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.3/harfbuzz-2.6.3.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.3/harfbuzz-2.6.3.tar.xz",
+        "sha256": "b0b3e68e5fcb332ac7c2f0ce3455b33ff244ed2c5271d31f2f7d4b0d8c34e958"
       },
       "dependencies": [
         "freetype",
@@ -1970,7 +2505,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -1978,7 +2518,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.2/harfbuzz-2.6.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.2/harfbuzz-2.6.2.tar.xz",
+        "sha256": "3b4c6a72f7f2b05d54f6c3112b3ebee5131c199fe4de4cf9bbbf71a56666f624"
       },
       "dependencies": [
         "freetype",
@@ -1992,7 +2533,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2000,7 +2546,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.1/harfbuzz-2.6.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.1/harfbuzz-2.6.1.tar.xz",
+        "sha256": "c651fb3faaa338aeb280726837c2384064cdc17ef40539228d88a1260960844f"
       },
       "dependencies": [
         "freetype",
@@ -2014,7 +2561,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2022,7 +2574,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.0/harfbuzz-2.6.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.6.0/harfbuzz-2.6.0.tar.xz",
+        "sha256": "9cf7d117548265f95ca884e2f4c9fafaf4e17d45a67b11107147b79eed76c966"
       },
       "dependencies": [
         "freetype",
@@ -2036,7 +2589,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2044,7 +2602,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.5.3/harfbuzz-2.5.3.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.5.3/harfbuzz-2.5.3.tar.xz",
+        "sha256": "fed00dc797b7ba3ca943225f0a854baaed4c1640fff8a31d455cd3b5caec855c"
       },
       "dependencies": [
         "freetype",
@@ -2058,7 +2617,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2066,7 +2630,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.5.2/harfbuzz-2.5.2.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.5.2/harfbuzz-2.5.2.tar.xz",
+        "sha256": "7c8fcf9a2bbe3df5ed9650060d89f9b7cfd40ec5729671447ace8b0505527e8b"
       },
       "dependencies": [
         "freetype",
@@ -2080,7 +2645,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2088,7 +2658,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.5.1/harfbuzz-2.5.1.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.5.1/harfbuzz-2.5.1.tar.xz",
+        "sha256": "6d4834579abd5f7ab3861c085b4c55129f78b27fe47961fd96769d3704f6719e"
       },
       "dependencies": [
         "freetype",
@@ -2102,7 +2673,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
+      ],
       "env": {}
     },
     {
@@ -2110,7 +2686,8 @@
       "description": "Text shaping library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.5.0/harfbuzz-2.5.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.5.0/harfbuzz-2.5.0.tar.xz",
+        "sha256": "959c73f98db4f84ad5221ea923146a71b5a48c946138d9ca4b42f3f3ffc416ef"
       },
       "dependencies": [
         "freetype",
@@ -2124,1107 +2701,12 @@
         "coreutils"
       ],
       "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.4.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.4.0/harfbuzz-2.4.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
+      "configure_args": [
+        "-Dauto_features=disabled",
+        "-Dglib=enabled",
+        "-Dgobject=enabled",
+        "-Dfreetype=enabled"
       ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.3.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.3.1/harfbuzz-2.3.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.3.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.3.0/harfbuzz-2.3.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.2.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.2.0/harfbuzz-2.2.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.1.3",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.1.3/harfbuzz-2.1.3.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.1.2",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.1.2/harfbuzz-2.1.2.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.1.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.1.1/harfbuzz-2.1.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.1.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.1.0/harfbuzz-2.1.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.0.2",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.0.2/harfbuzz-2.0.2.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.0.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.0.1/harfbuzz-2.0.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "2.0.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/2.0.0/harfbuzz-2.0.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.9.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.9.0/harfbuzz-1.9.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.8",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.8/harfbuzz-1.8.8.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.7",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.7/harfbuzz-1.8.7.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.6",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.6/harfbuzz-1.8.6.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.5",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.5/harfbuzz-1.8.5.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.4",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.4/harfbuzz-1.8.4.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.3",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.3/harfbuzz-1.8.3.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.2",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.2/harfbuzz-1.8.2.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.1/harfbuzz-1.8.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.8.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.8.0/harfbuzz-1.8.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.7.7",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.7.7/harfbuzz-1.7.7.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.7.6",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.7.6/harfbuzz-1.7.6.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.7.5",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.7.5/harfbuzz-1.7.5.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.7.4",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.7.4/harfbuzz-1.7.4.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.7.3",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.7.3/harfbuzz-1.7.3.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.7.2",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.7.2/harfbuzz-1.7.2.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.7.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.7.1/harfbuzz-1.7.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.7.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.7.0/harfbuzz-1.7.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.6.3",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.6.3/harfbuzz-1.6.3.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.6.2",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.6.2/harfbuzz-1.6.2.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.6.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.6.1/harfbuzz-1.6.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.6.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.6.0/harfbuzz-1.6.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.5.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.5.1/harfbuzz-1.5.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.5.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.5.0/harfbuzz-1.5.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.8",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.8/harfbuzz-1.4.8.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.7",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.7/harfbuzz-1.4.7.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.6",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.6/harfbuzz-1.4.6.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.5",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.5/harfbuzz-1.4.5.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.4",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.4/harfbuzz-1.4.4.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.3",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.3/harfbuzz-1.4.3.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.2",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.2/harfbuzz-1.4.2.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.1/harfbuzz-1.4.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.4.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.4.0/harfbuzz-1.4.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.3.4",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.3.4/harfbuzz-1.3.4.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.3.3",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.3.3/harfbuzz-1.3.3.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.3.2",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.3.2/harfbuzz-1.3.2.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.3.1",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.3.1/harfbuzz-1.3.1.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "1.3.0",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/1.3.0/harfbuzz-1.3.0.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
-      "env": {}
-    },
-    {
-      "version": "0.9.34",
-      "description": "Text shaping library",
-      "source": {
-        "type": "tarball",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/0.9.34/harfbuzz-0.9.34.tar.xz"
-      },
-      "dependencies": [
-        "freetype",
-        "glib"
-      ],
-      "build_dependencies": [
-        "pkg-config",
-        "meson",
-        "ninja",
-        "python",
-        "coreutils"
-      ],
-      "build_system": "meson",
-      "configure_args": [],
       "env": {}
     }
   ]

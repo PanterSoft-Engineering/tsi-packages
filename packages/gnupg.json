@@ -18,7 +18,9 @@
     "sqlite",
     "readline"
   ],
-  "build_dependencies": [],
+  "build_dependencies": [
+    "pkg-config"
+  ],
   "build_system": "autotools",
   "configure_args": [
     "--disable-doc",
@@ -32,7 +34,8 @@
     "--with-npth-prefix=$TSI_INSTALL_DIR",
     "--with-zlib=$TSI_INSTALL_DIR",
     "--with-bzip2=$TSI_INSTALL_DIR",
-    "--with-readline=$TSI_INSTALL_DIR"
+    "--with-readline=$TSI_INSTALL_DIR",
+    "--disable-nls"
   ],
   "env": {
     "CFLAGS": "-O2 -g -std=gnu17"

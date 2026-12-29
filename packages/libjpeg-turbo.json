@@ -94,7 +94,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.2/libjpeg-turbo-3.1.2.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.2/libjpeg-turbo-3.1.2.tar.gz",
+        "sha256": "8f0012234b464ce50890c490f18194f913a7b1f4e6a03d6644179fa0f867d0cf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -115,7 +116,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.1/libjpeg-turbo-3.1.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.1/libjpeg-turbo-3.1.1.tar.gz",
+        "sha256": "aadc97ea91f6ef078b0ae3a62bba69e008d9a7db19b34e4ac973b19b71b4217c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -136,7 +138,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.0/libjpeg-turbo-3.1.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.0/libjpeg-turbo-3.1.0.tar.gz",
+        "sha256": "9564c72b1dfd1d6fe6274c5f95a8d989b59854575d4bbee44ade7bc17aa9bc93"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -157,7 +160,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.90/libjpeg-turbo-3.0.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.90/libjpeg-turbo-3.0.90.tar.gz",
+        "sha256": "965342aa28b9b524c8aea9412eec7fa57bc8ada4c25d9cf84d45c498aca2e1bf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -178,7 +182,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.4/libjpeg-turbo-3.0.4.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.4/libjpeg-turbo-3.0.4.tar.gz",
+        "sha256": "99130559e7d62e8d695f2c0eaeef912c5828d5b84a0537dcb24c9678c9d5b76b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -199,7 +204,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.3/libjpeg-turbo-3.0.3.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.3/libjpeg-turbo-3.0.3.tar.gz",
+        "sha256": "343e789069fc7afbcdfe44dbba7dbbf45afa98a15150e079a38e60e44578865d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -220,7 +226,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.2/libjpeg-turbo-3.0.2.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.2/libjpeg-turbo-3.0.2.tar.gz",
+        "sha256": "c2ce515a78d91b09023773ef2770d6b0df77d674e144de80d63e0389b3a15ca6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -241,7 +248,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.1/libjpeg-turbo-3.0.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.1/libjpeg-turbo-3.0.1.tar.gz",
+        "sha256": "22429507714ae147b3acacd299e82099fce5d9f456882fc28e252e4579ba2a75"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -262,7 +270,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.0/libjpeg-turbo-3.0.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.0.0/libjpeg-turbo-3.0.0.tar.gz",
+        "sha256": "c77c65fcce3d33417b2e90432e7a0eb05f59a7fff884022a9d931775d583bfaa"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -283,7 +292,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.91/libjpeg-turbo-2.1.91.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.91/libjpeg-turbo-2.1.91.tar.gz",
+        "sha256": "28971baf7f8a2b7d425093e1cdf53a80ebc4d709374108d1797d292b93ed3ab4"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -304,7 +314,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.90/libjpeg-turbo-2.1.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.90/libjpeg-turbo-2.1.90.tar.gz",
+        "sha256": "01c09a2f66cf2eed59bad89bbc22177cbaff6179e27d97b68a71ad20a576961d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -325,7 +336,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.5.1/libjpeg-turbo-2.1.5.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.5.1/libjpeg-turbo-2.1.5.1.tar.gz",
+        "sha256": "2fdc3feb6e9deb17adec9bafa3321419aa19f8f4e5dea7bf8486844ca22207bf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -346,7 +358,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.5/libjpeg-turbo-2.1.5.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.5/libjpeg-turbo-2.1.5.tar.gz",
+        "sha256": "bc12bc9dce55300c6bf4342bc233bcc26bd38bf289eedf147360d731c668ddaf"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -367,7 +380,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.4/libjpeg-turbo-2.1.4.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.4/libjpeg-turbo-2.1.4.tar.gz",
+        "sha256": "d3ed26a1131a13686dfca4935e520eb7c90ae76fbc45d98bb50a8dc86230342b"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -388,7 +402,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.3/libjpeg-turbo-2.1.3.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.3/libjpeg-turbo-2.1.3.tar.gz",
+        "sha256": "467b310903832b033fe56cd37720d1b73a6a3bd0171dbf6ff0b620385f4f76d0"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -409,7 +424,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.2/libjpeg-turbo-2.1.2.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.2/libjpeg-turbo-2.1.2.tar.gz",
+        "sha256": "09b96cb8cbff9ea556a9c2d173485fd19488844d55276ed4f42240e1e2073ce5"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -430,7 +446,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.1/libjpeg-turbo-2.1.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.1/libjpeg-turbo-2.1.1.tar.gz",
+        "sha256": "b76aaedefb71ba882cbad4e9275b30c2ae493e3195be0a099425b5c6b99bd510"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -451,7 +468,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.0/libjpeg-turbo-2.1.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.1.0/libjpeg-turbo-2.1.0.tar.gz",
+        "sha256": "bef89803e506f27715c5627b1e3219c95b80fc31465d4452de2a909d382e4444"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -472,7 +490,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.90/libjpeg-turbo-2.0.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.90/libjpeg-turbo-2.0.90.tar.gz",
+        "sha256": "9d99cce08e84f05d9430e5cd73308437197a11165840aa69a01274b2b1a72fe6"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -493,7 +512,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.8-esr/libjpeg-turbo-2.0.8-esr.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/archive/refs/tags/2.0.8-esr.tar.gz",
+        "sha256": "e536592f8729d1f16c2523c09c3753a64bb8870c75f73ce4451c84a55c5d9852"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -514,7 +534,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.7-esr/libjpeg-turbo-2.0.7-esr.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/archive/refs/tags/2.0.7-esr.tar.gz",
+        "sha256": "5b46bfc9e0e7588c8ad7c325d3b6e09157a0e87c1c3ba3fc4bfee9fb4822d21c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -535,7 +556,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.6/libjpeg-turbo-2.0.6.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.6/libjpeg-turbo-2.0.6.tar.gz",
+        "sha256": "d74b92ac33b0e3657123ddcf6728788c90dc84dcb6a52013d758af3c4af481bb"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -556,7 +578,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.5/libjpeg-turbo-2.0.5.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.5/libjpeg-turbo-2.0.5.tar.gz",
+        "sha256": "16f8f6f2715b3a38ab562a84357c793dd56ae9899ce130563c72cd93d8357b5d"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -577,7 +600,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.4/libjpeg-turbo-2.0.4.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.4/libjpeg-turbo-2.0.4.tar.gz",
+        "sha256": "33dd8547efd5543639e890efbf2ef52d5a21df81faf41bb940657af916a23406"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -598,7 +622,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.3/libjpeg-turbo-2.0.3.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.3/libjpeg-turbo-2.0.3.tar.gz",
+        "sha256": "4246de500544d4ee408ee57048aa4aadc6f165fc17f141da87669f20ed3241b7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -619,7 +644,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.2/libjpeg-turbo-2.0.2.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.2/libjpeg-turbo-2.0.2.tar.gz",
+        "sha256": "acb8599fe5399af114287ee5907aea4456f8f2c1cc96d26c28aebfdf5ee82fed"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -640,7 +666,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.1/libjpeg-turbo-2.0.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.1/libjpeg-turbo-2.0.1.tar.gz",
+        "sha256": "e5f86cec31df1d39596e0cca619ab1b01f99025a27dafdfc97a30f3a12f866ff"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -661,7 +688,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.0/libjpeg-turbo-2.0.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/2.0.0/libjpeg-turbo-2.0.0.tar.gz",
+        "sha256": "778876105d0d316203c928fd2a0374c8c01f755d0a00b12a1c8934aeccff8868"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -682,7 +710,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.90/libjpeg-turbo-1.5.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.90/libjpeg-turbo-1.5.90.tar.gz",
+        "sha256": "0d9e0000747a77c19d5a01349c202913bb393737bec26fc2f831a9d2d6ccc3df"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -703,7 +732,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.3/libjpeg-turbo-1.5.3.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.3/libjpeg-turbo-1.5.3.tar.gz",
+        "sha256": "b24890e2bb46e12e72a79f7e965f409f4e16466d00e1dd15d93d73ee6b592523"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -724,7 +754,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.2/libjpeg-turbo-1.5.2.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.2/libjpeg-turbo-1.5.2.tar.gz",
+        "sha256": "9098943b270388727ae61de82adec73cf9f0dbb240b3bc8b172595ebf405b528"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -745,7 +776,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.1/libjpeg-turbo-1.5.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.1/libjpeg-turbo-1.5.1.tar.gz",
+        "sha256": "41429d3d253017433f66e3d472b8c7d998491d2f41caa7306b8d9a6f2a2c666c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -766,7 +798,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.0/libjpeg-turbo-1.5.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.5.0/libjpeg-turbo-1.5.0.tar.gz",
+        "sha256": "9f397c31a67d2b00ee37597da25898b03eb282ccd87b135a50a69993b6a2035f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -787,7 +820,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.4.90/libjpeg-turbo-1.4.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.4.90/libjpeg-turbo-1.4.90.tar.gz",
+        "sha256": "aaa01266e9ca7fabb286502d325f44c552123171e4e478f1fd4dda40bcc4b6f7"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -808,7 +842,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.4.2/libjpeg-turbo-1.4.2.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.4.2/libjpeg-turbo-1.4.2.tar.gz",
+        "sha256": "521bb5d3043e7ac063ce3026d9a59cc2ab2e9636c655a2515af5f4706122233e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -829,7 +864,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.4.1/libjpeg-turbo-1.4.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.4.1/libjpeg-turbo-1.4.1.tar.gz",
+        "sha256": "4bf5bad4ce85625bffbbd9912211e06790e00fb982b77724af7211034efafb08"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -850,7 +886,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.4.0/libjpeg-turbo-1.4.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.4.0/libjpeg-turbo-1.4.0.tar.gz",
+        "sha256": "d93ad8546b510244f863b39b4c0da0fa4c0d53a77b61a8a3880f258c232bbbee"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -871,7 +908,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.3.90/libjpeg-turbo-1.3.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.3.90/libjpeg-turbo-1.3.90.tar.gz",
+        "sha256": "41d3d8dcf34e61d6df1a20e6603ee612f617d834b82c96acca6260616e95a6a0"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -892,7 +930,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.3.1/libjpeg-turbo-1.3.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.3.1/libjpeg-turbo-1.3.1.tar.gz",
+        "sha256": "c132907417ddc40ed552fe53d6b91d5fecbb14a356a60ddc7ea50d6be9666fb9"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -913,7 +952,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.3.0/libjpeg-turbo-1.3.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.3.0/libjpeg-turbo-1.3.0.tar.gz",
+        "sha256": "2657008cfc08aadbaca065bd9f8964b8a2c0abd03e73da5b5f09c1216be31234"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -934,7 +974,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.2.90/libjpeg-turbo-1.2.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.2.90/libjpeg-turbo-1.2.90.tar.gz",
+        "sha256": "e42f3bdacaced1cbc3313ea33e0ec1f6e7247b9a15ca8faa532803f0b55756da"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -955,7 +996,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.2.1/libjpeg-turbo-1.2.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.2.1/libjpeg-turbo-1.2.1.tar.gz",
+        "sha256": "cb3323f054a02cedad193bd0ca418d46934447f995d19e678ea64f78e4903770"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -976,7 +1018,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.2.0/libjpeg-turbo-1.2.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.2.0/libjpeg-turbo-1.2.0.tar.gz",
+        "sha256": "629db2a9b1295a1b0e5fa8dddda36c5da61a90536bef8295e0b209cbcd50f98e"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -997,7 +1040,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.1.90/libjpeg-turbo-1.1.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.1.90/libjpeg-turbo-1.1.90.tar.gz",
+        "sha256": "78e3a07380a1f26f4887604e7f9f19566c7fa1399d5ffa022640404162647b93"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1018,7 +1062,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.1.1/libjpeg-turbo-1.1.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.1.1/libjpeg-turbo-1.1.1.tar.gz",
+        "sha256": "553b1f5a968fb9efc089623ed99be2aa6bc21586be92eb04848489c91a63f1e2"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1039,7 +1084,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.1.0/libjpeg-turbo-1.1.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.1.0/libjpeg-turbo-1.1.0.tar.gz",
+        "sha256": "1e24fd7c58b64f4c0f5f559d88d43bbe40e47000a573ad215e47f75da88ac244"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1060,7 +1106,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.0.90/libjpeg-turbo-1.0.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.0.90/libjpeg-turbo-1.0.90.tar.gz",
+        "sha256": "6d62e4200829fa08c826417afef2c0bc40f690a86621c8d051b424e9982cc26c"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1081,7 +1128,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.0.1/libjpeg-turbo-1.0.1.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.0.1/libjpeg-turbo-1.0.1.tar.gz",
+        "sha256": "0effd8d28bfecfc6dacda80749d6ef34d24fcd897dfc7a20ac7fe1153fde9224"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1102,7 +1150,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.0.0/libjpeg-turbo-1.0.0.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/1.0.0/libjpeg-turbo-1.0.0.tar.gz",
+        "sha256": "d2cdbabbfc90e8d3e7842365e26a55050393c0336f908856ca99e92527f3fb9f"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1123,7 +1172,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/0.0.93/libjpeg-turbo-0.0.93.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/0.0.93/libjpeg-turbo-0.0.93.tar.gz",
+        "sha256": "edc0b678310986251fe074567e6f72eddd8004132af9a2a868a9cc28491904b3"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1144,7 +1194,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/0.0.91/libjpeg-turbo-0.0.91.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/0.0.91/libjpeg-turbo-0.0.91.tar.gz",
+        "sha256": "ee0adce6d65669e18e50e54fc43a214530f6d785f44bbc3a81c2331a2c2f1789"
       },
       "dependencies": [],
       "build_dependencies": [
@@ -1165,7 +1216,8 @@
       "description": "JPEG image codec library",
       "source": {
         "type": "tarball",
-        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/0.0.90/libjpeg-turbo-0.0.90.tar.gz"
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/0.0.90/libjpeg-turbo-0.0.90.tar.gz",
+        "sha256": "25d8c70e2cfa439bf4e4570456c6ea17d880622f78b2dbda5c3fe009b56ed085"
       },
       "dependencies": [],
       "build_dependencies": [

@@ -16,7 +16,9 @@
         "libpng",
         "libwebp",
         "libtiff",
-        "lcms2"
+        "lcms2",
+        "libexif",
+        "highway"
       ],
       "build_dependencies": [
         "meson",
@@ -29,7 +31,15 @@
         "-Dmodules=disabled",
         "-Dcplusplus=true",
         "-Ddeprecated=false",
-        "-Dexamples=false"
+        "-Dexamples=false",
+        "-Dauto_features=disabled",
+        "-Djpeg=enabled",
+        "-Dpng=enabled",
+        "-Dwebp=enabled",
+        "-Dtiff=enabled",
+        "-Dlcms=enabled",
+        "-Dexif=enabled",
+        "-Dhighway=enabled"
       ],
       "env": {
         "CFLAGS": "-O2 -g -std=gnu17 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_76 -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_76",
@@ -51,7 +61,9 @@
         "libpng",
         "libwebp",
         "libtiff",
-        "lcms2"
+        "lcms2",
+        "libexif",
+        "highway"
       ],
       "build_dependencies": [
         "meson",
@@ -64,7 +76,15 @@
         "-Dmodules=disabled",
         "-Dcplusplus=true",
         "-Ddeprecated=false",
-        "-Dexamples=false"
+        "-Dexamples=false",
+        "-Dauto_features=disabled",
+        "-Djpeg=enabled",
+        "-Dpng=enabled",
+        "-Dwebp=enabled",
+        "-Dtiff=enabled",
+        "-Dlcms=enabled",
+        "-Dexif=enabled",
+        "-Dhighway=enabled"
       ],
       "env": {
         "CFLAGS": "-O2 -g -std=gnu17 -DGLIB_VERSION_MIN_REQUIRED=GLIB_VERSION_2_76 -DGLIB_VERSION_MAX_ALLOWED=GLIB_VERSION_2_76",

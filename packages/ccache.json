@@ -10,7 +10,8 @@
         "sha256": "0f07db5da857f9aec867069799f643c8c44f11318521bfcaeb5633159f57310b"
       },
       "dependencies": [
-        "zstd"
+        "zstd",
+        "xxhash"
       ],
       "build_dependencies": [
         "cmake",
@@ -22,7 +23,10 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DENABLE_TESTING=OFF",
         "-DENABLE_DOCUMENTATION=OFF",
-        "-DREDIS_STORAGE_BACKEND=OFF"
+        "-DREDIS_STORAGE_BACKEND=OFF",
+        "-DDEPS=LOCAL",
+        "-DDEP_BLAKE3=BUNDLED",
+        "-DDEP_FMT=BUNDLED"
       ],
       "env": {}
     },
@@ -35,7 +39,8 @@
         "sha256": "0feb2707d9cb48885abb950e5d629e85f57fa79a2439cbbdfa681d6c3dc5f0dc"
       },
       "dependencies": [
-        "zstd"
+        "zstd",
+        "xxhash"
       ],
       "build_dependencies": [
         "cmake",
@@ -47,7 +52,10 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DENABLE_TESTING=OFF",
         "-DENABLE_DOCUMENTATION=OFF",
-        "-DREDIS_STORAGE_BACKEND=OFF"
+        "-DREDIS_STORAGE_BACKEND=OFF",
+        "-DDEPS=LOCAL",
+        "-DDEP_BLAKE3=BUNDLED",
+        "-DDEP_FMT=BUNDLED"
       ],
       "env": {}
     },
@@ -60,7 +68,8 @@
         "sha256": "29f10de481ac2c41c91bfabead63d803bd2fe823e09752aade5b0b8704cc4f30"
       },
       "dependencies": [
-        "zstd"
+        "zstd",
+        "xxhash"
       ],
       "build_dependencies": [
         "cmake",
@@ -72,7 +81,10 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DENABLE_TESTING=OFF",
         "-DENABLE_DOCUMENTATION=OFF",
-        "-DREDIS_STORAGE_BACKEND=OFF"
+        "-DREDIS_STORAGE_BACKEND=OFF",
+        "-DDEPS=LOCAL",
+        "-DDEP_BLAKE3=BUNDLED",
+        "-DDEP_FMT=BUNDLED"
       ],
       "env": {}
     },
@@ -85,7 +97,8 @@
         "sha256": "b093ac5d38204cb4d9f29b0bbd570675aa5a592a78e6675b2c506dbe045234e7"
       },
       "dependencies": [
-        "zstd"
+        "zstd",
+        "xxhash"
       ],
       "build_dependencies": [
         "cmake",
@@ -97,7 +110,10 @@
         "-DCMAKE_BUILD_TYPE=Release",
         "-DENABLE_TESTING=OFF",
         "-DENABLE_DOCUMENTATION=OFF",
-        "-DREDIS_STORAGE_BACKEND=OFF"
+        "-DREDIS_STORAGE_BACKEND=OFF",
+        "-DDEPS=LOCAL",
+        "-DDEP_BLAKE3=BUNDLED",
+        "-DDEP_FMT=BUNDLED"
       ],
       "env": {}
     }

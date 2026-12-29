@@ -13,7 +13,7 @@
       "build_dependencies": [],
       "build_system": "custom",
       "build_commands": [
-        "make MALLOC=libc",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\" MALLOC=libc",
         "make MALLOC=libc install PREFIX=$TSI_INSTALL_DIR"
       ],
       "env": {}
@@ -30,7 +30,7 @@
       "build_dependencies": [],
       "build_system": "custom",
       "build_commands": [
-        "make MALLOC=libc",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\" MALLOC=libc",
         "make MALLOC=libc install PREFIX=$TSI_INSTALL_DIR"
       ],
       "env": {}
@@ -47,7 +47,7 @@
       "build_dependencies": [],
       "build_system": "custom",
       "build_commands": [
-        "make",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
         "make install PREFIX=$TSI_INSTALL_DIR"
       ],
       "env": {}
@@ -64,7 +64,7 @@
       "build_dependencies": [],
       "build_system": "custom",
       "build_commands": [
-        "make",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
         "make install PREFIX=$TSI_INSTALL_DIR"
       ],
       "env": {}
@@ -81,7 +81,7 @@
       "build_dependencies": [],
       "build_system": "custom",
       "build_commands": [
-        "make",
+        "make -j\"${TSI_JOBS:-$(getconf _NPROCESSORS_ONLN)}\"",
         "make install PREFIX=$TSI_INSTALL_DIR"
       ],
       "env": {}

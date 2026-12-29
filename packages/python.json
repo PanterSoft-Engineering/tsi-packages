@@ -16,25 +16,33 @@
     "bzip2",
     "xz",
     "readline",
-    "ncurses"
+    "ncurses",
+    "libb2",
+    "libxcrypt"
   ],
   "build_dependencies": [
     "make",
-    "coreutils"
+    "coreutils",
+    "pkg-config"
   ],
   "build_system": "autotools",
   "configure_args": [
     "--enable-optimizations",
     "--with-openssl=$TSI_INSTALL_DIR",
-    "--enable-shared"
+    "--enable-shared",
+    "py_cv_module__gdbm=n/a",
+    "py_cv_module__dbm=n/a"
   ],
   "configure_args_darwin": [
     "--with-openssl=$TSI_INSTALL_DIR",
-    "--enable-shared"
+    "--enable-shared",
+    "py_cv_module__gdbm=n/a"
   ],
   "env": {},
   "env_darwin": {
     "ac_cv_func_uuid_generate_time_safe": "no",
-    "ac_cv_lib_uuid_uuid_generate_time_safe": "no"
+    "ac_cv_lib_uuid_uuid_generate_time_safe": "no",
+    "ac_cv_header_libintl_h": "no",
+    "ac_cv_lib_intl_textdomain": "no"
   }
 }

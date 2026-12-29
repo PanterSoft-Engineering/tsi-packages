@@ -10,6 +10,7 @@ name: Package Validation
 
 on:
   push:
+    branches: [ main ]
     paths:
       - 'packages/**/*.json'
       - 'scripts/**'
@@ -23,6 +24,11 @@ on:
 
 permissions:
   contents: read
+
+# A new push to a pull request replaces the run of the previous one.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 
 jobs:
   validate:
@@ -61,6 +67,7 @@ jobs:
           python3 scripts/test_discover_versions.py
           python3 scripts/test_dependents.py
           bash scripts/test_check_linkage.sh
+          bash scripts/test_changed_packages.sh
 
       - name: Shellcheck
         run: |

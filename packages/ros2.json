@@ -35,7 +35,10 @@
       "env": {
         "ROS_DOMAIN_ID": "0",
         "ROS_DISTRO": "jazzy"
-      }
+      },
+      "platforms": [
+        "none"
+      ]
     },
     {
       "version": "iron",
@@ -71,7 +74,10 @@
       "env": {
         "ROS_DOMAIN_ID": "0",
         "ROS_DISTRO": "iron"
-      }
+      },
+      "platforms": [
+        "none"
+      ]
     },
     {
       "version": "humble",
@@ -107,7 +113,10 @@
       "env": {
         "ROS_DOMAIN_ID": "0",
         "ROS_DISTRO": "humble"
-      }
+      },
+      "platforms": [
+        "none"
+      ]
     }
   ]
 }
