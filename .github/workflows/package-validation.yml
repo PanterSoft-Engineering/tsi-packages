@@ -66,6 +66,7 @@ jobs:
           python3 scripts/test_add_checksums.py
           python3 scripts/test_discover_versions.py
           python3 scripts/test_dependents.py
+          python3 scripts/test_check_undeclared.py
           bash scripts/test_check_linkage.sh
           bash scripts/test_changed_packages.sh
 

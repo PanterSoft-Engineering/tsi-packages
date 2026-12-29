@@ -3,6 +3,7 @@
 import http.server
 import importlib.util
 import json
+import os
 import sys
 import tempfile
 import threading
@@ -98,8 +99,14 @@ def main():
         assert versions == ["1.3.0", "1.2.0", "1.1.0"], versions
 
         # A version whose file is not at the generated address is left out, not recorded with a dead link.
-        dv.is_missing = lambda url: "1.5.0" in url
+        # The package is reported: its archive was probably renamed.
+        report = Path(d) / "missing.txt"
+        os.environ["MISSING_REPORT"] = str(report)
+        dv.is_missing = lambda url: "1.5.0" in url or "1.0.5" in url
+        assert dv.add_versions_to_package(f, ["1.0.5"]) == (0, 1)
+        assert not report.exists(), "an old version is no news"
         assert dv.add_versions_to_package(f, ["1.5.0", "1.4.0"]) == (1, 1)
+        assert report.read_text() == "pkg\n"
         assert [v["version"] for v in json.loads(f.read_text())["versions"]][0] == "1.4.0"
 
     print("discover-versions self-check passed")
