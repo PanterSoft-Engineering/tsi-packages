@@ -472,6 +472,7 @@ def add_versions_to_package(package_file: Path, new_versions: List[str], dry_run
 
     added_count = 0
     skipped_count = 0
+    missing = []
     new_version_defs = []
 
     for version in new_versions:
@@ -485,7 +486,7 @@ def add_versions_to_package(package_file: Path, new_versions: List[str], dry_run
         source = new_def.get('source') or {}
         if source.get('type') != 'git' and is_missing(source.get('url') or ''):
             print(f"Skipped {version}: no file at {source['url']}")
-            skipped_count += 1
+            missing.append(version)
             continue
         new_version_defs.append(new_def)
         added_count += 1
@@ -506,7 +507,14 @@ def add_versions_to_package(package_file: Path, new_versions: List[str], dry_run
     if skipped_count > 0:
         print(f"Skipped {skipped_count} version(s) (already exist)")
 
-    return added_count, skipped_count
+    # A newer release that cannot be found is news: the project renamed or moved its archive.
+    report = os.environ.get('MISSING_REPORT')
+    newest = version_key(base_version.get('version', ''))
+    if report and any(version_key(v) > newest for v in missing):
+        with open(report, 'a', encoding='utf-8') as out:
+            out.write(f"{package_file.stem}\n")
+
+    return added_count, skipped_count + len(missing)
 
 
 def check_and_add_version(package_file: Path, target_version: str, token: Optional[str] = None) -> bool:

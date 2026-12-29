@@ -85,6 +85,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PACKAGE: ${{ inputs.package }}
           BACKFILL: ${{ inputs.backfill }}
+          MISSING_REPORT: ${{ runner.temp }}/missing.txt
         run: |
           ARGS=(--packages-dir packages --max-versions 100)
           [ "$BACKFILL" = 'true' ] && ARGS+=(--backfill)
@@ -107,7 +108,8 @@ jobs:
         id: verify
         run: |
           KEPT=""
-          DROPPED=""
+          # Newer releases whose archive is not where the last one was.
+          DROPPED=$(sort -u "$RUNNER_TEMP/missing.txt" 2>/dev/null | xargs || true)
           for pkg in $(git diff --name-only -- packages/ | sed -n 's|^packages/||; s|\.json$||p'); do
             if python3 scripts/add-checksums.py --all-versions "$pkg" \
                && python3 scripts/add-checksums.py --check "$pkg" \
