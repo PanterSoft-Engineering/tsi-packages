@@ -140,10 +140,10 @@ jobs:
     steps:
       - uses: actions/checkout@v5.0.1
 
-      # Hosted runners need sudo; the container legs run as root and start
-      # bare, so they also get what the hosted image has preinstalled and
-      # packages lean on without declaring it: OpenSSL (cmake), zlib, ncurses,
-      # yacc (tmux) and a Go toolchain to bootstrap go. Results then match hosted runners.
+      # Hosted runners need sudo; the container legs run as root. Only the
+      # compiler and the tools the scripts use: what a package needs beyond that
+      # it declares, and the container legs prove it (hosted images still have
+      # OpenSSL, zlib and more preinstalled).
       - name: Install build essentials (Linux)
         if: runner.os == 'Linux'
         env:
@@ -153,8 +153,7 @@ jobs:
           # Retried: a mirror caught mid-sync fails the update with a size
           # mismatch for a minute or two.
           for try in 1 2 3; do $SUDO apt-get update && break; [ "$try" = 3 ] && exit 1; sleep 60; done
-          $SUDO apt-get install -y build-essential curl ca-certificates git python3 file xz-utils bzip2 unzip \
-            libssl-dev zlib1g-dev libncurses-dev golang-go bison
+          $SUDO apt-get install -y build-essential curl ca-certificates git python3 file xz-utils bzip2 unzip
 
       - uses: dtolnay/rust-toolchain@stable
 
